@@ -1,0 +1,946 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U20",
+        "mercado": "TO(4.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U20",
+        "mercado": "TO(4.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U20",
+        "mercado": "Both to score",
+        "cuota": 2.72,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U20",
+        "mercado": "Both to score",
+        "cuota": 2.72,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Shanghai Second - Rizhao Yuqi",
+        "mercado": "TO(0.5)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 37.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 22.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 22.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 22.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 13.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 13.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Eastern District SA U22 - Kowloon City District SA U22",
+        "mercado": "1X",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 13.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 18.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 18.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 18.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(-0.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "12",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.82,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.82,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.82,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.88,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.88,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TO(0.5)",
+        "cuota": 2.88,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 21.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Orgryte IS U21 - BK Häcken U21",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 21.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Estudiantes Río Cuarto - Instituto",
+        "mercado": "TO(6) - Corners",
+        "cuota": 2.68,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Estudiantes Río Cuarto - Instituto",
+        "mercado": "TO(6) - Corners",
+        "cuota": 2.68,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Estudiantes Río Cuarto - Instituto",
+        "mercado": "TO(6) - Corners",
+        "cuota": 2.68,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "San Marcos de Arica - Deportes Recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "San Marcos de Arica - Deportes Recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "San Marcos de Arica - Deportes Recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "San Marcos de Arica - Deportes Recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "CD Santo Domingo - LDU Portoviejo",
+        "mercado": "TO(3.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "CD Santo Domingo - LDU Portoviejo",
+        "mercado": "TO(3.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "CD Santo Domingo - LDU Portoviejo",
+        "mercado": "TO(3.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-8.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 43.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-8.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 43.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-8.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 43.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Deportes Concepción - Huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 42.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 42.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.55,
+        "tiempo_activo_seg": 42.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "AH1(-9.5)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "TO(9)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "LD Alajuelense Women - Municipal Pococ (W)",
+        "mercado": "TO(9)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "duelbits",
+        "evento": "Sunrise Club Orissa - Sikkim Brotherhood FC",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "20bet",
+        "evento": "Sunrise Club Orissa - Sikkim Brotherhood FC",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tonybet",
+        "evento": "Sunrise Club Orissa - Sikkim Brotherhood FC",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 8.0
+    }
+]

@@ -1,0 +1,4938 @@
+[
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.16,
+        "tiempo_activo_seg": 164.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.16,
+        "tiempo_activo_seg": 2942.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "Buffalo Sabres - Montreal Canadiens",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 170.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 48.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 48.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.36,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 12.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 12.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 11.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 11.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 11.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "1",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 1.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "1",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 1.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "1",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 1.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(4.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(4.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(4.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 29.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 1.24,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 1.24,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 1.24,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 1.24,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.43,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.43,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.43,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.13,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.84,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.61,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.61,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.61,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.13,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.48,
+        "tiempo_activo_seg": 5.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(3.5)",
+        "cuota": 1.71,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Atlanta Gladiators ⇄ South Carolina Stingrays",
+        "mercado": "TO(3.5)",
+        "cuota": 1.71,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(2.5) for Team2",
+        "cuota": 2.54,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.74,
+        "tiempo_activo_seg": 10.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.71,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.88,
+        "tiempo_activo_seg": 12.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 3.92,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(5.5)",
+        "cuota": 3.37,
+        "tiempo_activo_seg": 1.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "1",
+        "cuota": 3.93,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(-0.5)",
+        "cuota": 3.9,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 2.18,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "1",
+        "cuota": 4.03,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(-0.5)",
+        "cuota": 4.04,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(5.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 2.34,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "1",
+        "cuota": 4.3,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH1(0)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "AH2(0)",
+        "cuota": 2.58,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "TO(4.5)",
+        "cuota": 2.88,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.71,
+        "tiempo_activo_seg": 4.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.71,
+        "tiempo_activo_seg": 4.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.71,
+        "tiempo_activo_seg": 4.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.24,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.24,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.24,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 1.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 1.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 1.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.19,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.19,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bwin",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.53,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1)",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5)",
+        "cuota": 1.74,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5)",
+        "cuota": 1.74,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5)",
+        "cuota": 1.74,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team2 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.54,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.54,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.04,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 47.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 47.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 12.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 10.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 17.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 17.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 5.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 0.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 0.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 12.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.61,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 16.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 24.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 24.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 29.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 13.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 66.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 34.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 3.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 9.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 68.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 68.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 68.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.13,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.11,
+        "tiempo_activo_seg": 185.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.13,
+        "tiempo_activo_seg": 23.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.13,
+        "tiempo_activo_seg": 4.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 36.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 36.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 36.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.39,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.39,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.39,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-2.5)",
+        "cuota": 4.56,
+        "tiempo_activo_seg": 1.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-2.5)",
+        "cuota": 4.56,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.13,
+        "tiempo_activo_seg": 85.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.13,
+        "tiempo_activo_seg": 94.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.54,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.54,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.54,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 0.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 0.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bwin",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.81,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 60.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 21.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 21.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 21.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 9.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.47,
+        "tiempo_activo_seg": 14.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.47,
+        "tiempo_activo_seg": 14.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.47,
+        "tiempo_activo_seg": 14.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.51,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 58.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.09,
+        "tiempo_activo_seg": 22.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 10.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 10.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 10.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-2.5)",
+        "cuota": 4.84,
+        "tiempo_activo_seg": 5.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.03,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.03,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.03,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-2.5)",
+        "cuota": 4.89,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 0.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 40.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 112.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bwin",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-2.5)",
+        "cuota": 4.06,
+        "tiempo_activo_seg": 0.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 12.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 70.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 70.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 70.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 70.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 70.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2)",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 1.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 30.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.49,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.49,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.49,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5)",
+        "cuota": 1.27,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.64,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.54,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.82,
+        "tiempo_activo_seg": 30.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.82,
+        "tiempo_activo_seg": 30.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.66,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.57,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.57,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.57,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.57,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5) for Team1",
+        "cuota": 2.57,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.69,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.69,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.66,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.66,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.66,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 0.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 0.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5)",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 0.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.62,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.62,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.56,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.56,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.47,
+        "tiempo_activo_seg": 1.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(1.5)",
+        "cuota": 3.47,
+        "tiempo_activo_seg": 1.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "2",
+        "cuota": 36.27,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.49,
+        "tiempo_activo_seg": 17.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.41,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 29.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 62.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 11.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 51.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 51.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 51.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.89,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.89,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 3.89,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 0.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.71,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5) for Team1",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 0.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.72,
+        "tiempo_activo_seg": 32.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(2.5) for Team1",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 20.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.28,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.28,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.28,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.96,
+        "tiempo_activo_seg": 28.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 1.99,
+        "tiempo_activo_seg": 37.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.47,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.62,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.62,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(1.5) for Team2",
+        "cuota": 4.62,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 12.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH1(-1.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(4.5)",
+        "cuota": 3.09,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bwin",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(3.5)",
+        "cuota": 2.69,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(3.5)",
+        "cuota": 2.69,
+        "tiempo_activo_seg": 38.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 0.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "Team1 Win",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "Team1 Win",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "Team1 Win",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team1",
+        "cuota": 2.83,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team1",
+        "cuota": 2.83,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team1",
+        "cuota": 2.83,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team2",
+        "cuota": 2.61,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team2",
+        "cuota": 2.61,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team2",
+        "cuota": 2.61,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team2",
+        "cuota": 2.61,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "TO(3.5) for Team2",
+        "cuota": 2.61,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(3.5) for Team2",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 27.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(1.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 20.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 20.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 20.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 20.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 60.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.27,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Henderson Silver Knights - Colorado Eagles",
+        "mercado": "AH1(0)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(1.5)",
+        "cuota": 1.48,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.97,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.97,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.97,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(6.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(2.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 35.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(2.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 35.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(2.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 35.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "1",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.73,
+        "tiempo_activo_seg": 38.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.73,
+        "tiempo_activo_seg": 38.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.73,
+        "tiempo_activo_seg": 38.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 17.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 17.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 17.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 17.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 17.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 17.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 40.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 40.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.59,
+        "tiempo_activo_seg": 40.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(5.5)",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 15.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 15.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 15.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 15.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 15.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.51,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.51,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.51,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.39,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.39,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.39,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.28,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.28,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Romania - Korea Republic",
+        "mercado": "TU(4.5)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 3.5
+    }
+]

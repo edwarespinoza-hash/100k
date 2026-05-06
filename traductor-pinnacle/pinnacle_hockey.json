@@ -1,0 +1,26 @@
+{
+  "tiempos": {
+    "default": " – Tiempo complementario incluido",
+    "(WITH OT)": " – Tiempo complementario incluido",
+    "(regular time)": " – Tiempo reglamentario",
+    "(1st period)": " – 1.er periodo",
+    "(2nd period)": " – 2.º periodo",
+    "(3rd period)": " – 3.er periodo"
+  },
+  "mercados": {
+    "1": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "X": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_centro", "texto_auxiliar": "Empate", "forzar_tiempo": "(regular time)" },
+    "2": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "AH1": { "header_base": "Hándicap", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "AH2": { "header_base": "Hándicap", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "TO": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Más de" },
+    "TU_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Menos de" },
+    "TO_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Más de" },
+    "TU_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Menos de" }
+  }
+}

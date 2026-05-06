@@ -1,0 +1,33 @@
+{
+  "tiempos": {
+    "default": " – Partido",
+    "(WITH OT)": " – Partido",
+    "(regular time)": " – Partido",
+    "(1st half)": " – 1.ª parte",
+    "1st Inning": " – 1.ª entrada",
+    "2nd Inning": " – 2.ª entrada",
+    "3rd Inning": " – 3.ª entrada",
+    "4th Inning": " – 4.ª entrada",
+    "5th Inning": " – 5.ª entrada",
+    "6th Inning": " – 6.ª entrada",
+    "7th Inning": " – 7.ª entrada",
+    "8th Inning": " – 8.ª entrada",
+    "9th Inning": " – 9.ª entrada"
+  },
+  "mercados": {
+    "1": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "X": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_centro", "texto_auxiliar": "Empate" },
+    "2": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "AH1": { "header_base": "Hándicap", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "AH2": { "header_base": "Hándicap", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "TO": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Más de" },
+    "TU_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Menos de" },
+    "TO_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Más de" },
+    "TU_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Menos de" }
+  }
+}

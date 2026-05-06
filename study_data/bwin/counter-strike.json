@@ -1,0 +1,242 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.77,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(3.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 0.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(4.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 1.09,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 4.75,
+        "tiempo_activo_seg": 6.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 4.75,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 4.6,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.6,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 3.6,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 3.6,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(22.5)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 10.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(23.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 37.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 9.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 12.7
+    }
+]

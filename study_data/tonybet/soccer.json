@@ -1,0 +1,4130 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(0.75)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 32.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(0.75)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 32.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(0.75)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 32.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 37.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 37.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 37.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 18.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 18.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 18.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 30.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 30.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(1)",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 30.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Shanghai Second - Lanzhou Longyuan Athletic",
+        "mercado": "TU(2)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 43.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 43.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 43.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.75)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 35.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 35.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 35.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 4.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 4.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 4.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "TU(2)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "AH2(2)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "AH2(2)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "AH2(2)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - Psim Yogyakarta",
+        "mercado": "EH2(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "PSM Makassar - Bhayangkara Presisi Indonesia FC",
+        "mercado": "EH2(1)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 13.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "PSM Makassar - Bhayangkara Presisi Indonesia FC",
+        "mercado": "EH2(1)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "1",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U23 Selangor FC II - Kedah FA",
+        "mercado": "AH2(0)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 37.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 37.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Vitebsk 2 - FC Maxline-2 Vitebsk",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 37.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "1",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "1",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "1",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "PSM Makassar - Bhayangkara Presisi Indonesia FC",
+        "mercado": "AH2(1)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 26.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "PSM Makassar - Bhayangkara Presisi Indonesia FC",
+        "mercado": "AH2(1)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 26.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Presisi Indonesia FC",
+        "mercado": "AH2(1)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 26.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(-2)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(-2)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(-2)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U22 Eastern District - U22 Kowloon City",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Khelaghar Samaj Kalyan Samiti - Wari Club",
+        "mercado": "TU(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 31.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 31.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 31.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 14.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 14.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 14.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(3)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 11.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 19.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 19.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 19.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 36.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.16,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.16,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 1.16,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat (W) - FC Ordabasy (W)",
+        "mercado": "AH1(0)",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 33.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(1)",
+        "cuota": 2.55,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(2)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(2)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(2)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(1.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Beijing Institute of Technology - Qingdao Red Lions",
+        "mercado": "TU(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhetysu Taldykorgan (W) - FC Atyrau (W)",
+        "mercado": "EH1(1)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 35.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(5.25)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 14.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(5.25)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 14.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(5.25)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 14.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "AH2(0.5) - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 34.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "AH2(0.5) - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 34.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "AH2(0.5) - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 34.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 48.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 48.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 48.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 32.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 32.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 32.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 58.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 58.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TU(1.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 58.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(2.5) for Team1",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(2.5) for Team1",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(2.5) for Team1",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 36.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 36.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-1)",
+        "cuota": 5.2,
+        "tiempo_activo_seg": 36.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "X2",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH1(0)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Albirex Niigata (S) - Young Lions FC",
+        "mercado": "TU(0.5)",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 7.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-0.25)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-0.25)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(-0.25)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.25)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.25)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.25)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 37.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 35.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 19.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "EH1(1)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Slavia Mozyr 2 - FC Baranovichi 2",
+        "mercado": "EH1(1)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "AH1(1)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "AH1(1)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "AH1(1)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(1)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(2)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 30.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(2)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 30.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Dire Dawa Ketema SC (W) - Commercial Bank Ethiopia FC (W)",
+        "mercado": "TU(2)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 30.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 37.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 37.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 37.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3.75)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 42.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3.75)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 42.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "U21 Orgryte IS - U21 BK Hacken",
+        "mercado": "TO(3.75)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 42.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(7.5)",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 42.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(7.5)",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 42.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Hindustan FC - Northern United FC (IND)",
+        "mercado": "TU(7.5)",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 42.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "TU(8.5) - Corners",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 43.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "TU(8.5) - Corners",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 43.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa WFC (w) - West Ham United FC (w)",
+        "mercado": "TU(8.5) - Corners",
+        "cuota": 1.55,
+        "tiempo_activo_seg": 43.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1.25)",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 21.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1.25)",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 21.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(1.25)",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 21.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "DSD Santo Domingo - LDU Portoviejo",
+        "mercado": "TU(3.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "DSD Santo Domingo - LDU Portoviejo",
+        "mercado": "TU(3.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-4.5)",
+        "cuota": 2.9,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-4.5)",
+        "cuota": 2.9,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-4.5)",
+        "cuota": 2.9,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TO(4.5) for Team1",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "FC Universitario de Vinto - Blooming Santa Cruz",
+        "mercado": "TU(2.5)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "FC Universitario de Vinto - Blooming Santa Cruz",
+        "mercado": "AH2(0.25)",
+        "cuota": 1.27,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "TU(3.5)",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 30.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "TU(0.5) for Team2",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "One scoreless",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-7)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-7)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-7)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "EH1(-8)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "EH1(-8)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "EH1(-8)",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-8)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-8)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "LD Alajuelense (w) - ADFF Pococi (W)",
+        "mercado": "AH1(-8)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Gimnasia Y Tiro de Salta - Agropecuario Argentino",
+        "mercado": "AH2(-1)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Sunrise Club Orissa - Sikkim Brotherhood FC",
+        "mercado": "AH2(0.5)",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(-1.5)",
+        "cuota": 4.0,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(-1.5)",
+        "cuota": 4.0,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(-1.5)",
+        "cuota": 4.0,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 6.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 3.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 3.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Mungyeong Sangmu Wfc (W) - Suwon WFC (W)",
+        "mercado": "AH1(0.5)",
+        "cuota": 1.14,
+        "tiempo_activo_seg": 3.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Bucheon FC 1995 - Jeju United FC",
+        "mercado": "AH1(0.0)/Draw No Bet",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 5.7
+    }
+]

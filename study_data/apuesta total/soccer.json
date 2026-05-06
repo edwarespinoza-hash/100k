@@ -1,0 +1,1666 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "psm makassar - bhayangkara fc",
+        "mercado": "AH1(0.25)",
+        "cuota": 1.47,
+        "tiempo_activo_seg": 11.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "psm makassar - bhayangkara fc",
+        "mercado": "AH1(-0.25)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "bunga raya fc - johor darul takzim fc ii",
+        "mercado": "TU(4.5)",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 15.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "bunga raya fc - johor darul takzim fc ii",
+        "mercado": "TU(3.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "bunga raya fc - johor darul takzim fc ii",
+        "mercado": "TU(3.5)",
+        "cuota": 1.97,
+        "tiempo_activo_seg": 26.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "psm makassar - bhayangkara fc",
+        "mercado": "AH2(0.75)",
+        "cuota": 4.05,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "persib bandung - psim yogyakarta",
+        "mercado": "TO(11.5) - Corners",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 29.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "persib bandung - psim yogyakarta",
+        "mercado": "TO(11.5) - Corners",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 23.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "persib bandung - psim yogyakarta",
+        "mercado": "TO(11.5) - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 31.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 107.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "beijing institute of technology fc - qingdao red lions",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 2.8,
+        "tiempo_activo_seg": 34.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 15.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 40.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.64,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.64,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 24.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 14.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 27.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 27.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 48.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 41.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 57.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 57.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 28.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "chengdu rongcheng b - guangdong mingtu",
+        "mercado": "TO(1.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 25.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "Both to score",
+        "cuota": 3.5,
+        "tiempo_activo_seg": 11.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.67,
+        "tiempo_activo_seg": 30.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.67,
+        "tiempo_activo_seg": 32.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 3.33,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.67,
+        "tiempo_activo_seg": 1.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 14.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 14.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 38.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "chengdu rongcheng b - guangdong mingtu",
+        "mercado": "TO(1.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 29.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "chengdu rongcheng b - guangdong mingtu",
+        "mercado": "TO(1.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 21.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 107.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 38.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 38.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 3.67,
+        "tiempo_activo_seg": 31.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 16.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 16.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 4.75,
+        "tiempo_activo_seg": 16.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "12",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 16.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 21.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 21.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "chengdu rongcheng b - guangdong mingtu",
+        "mercado": "TO(1.5)",
+        "cuota": 2.33,
+        "tiempo_activo_seg": 21.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 13.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 13.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "chengdu rongcheng b - guangdong mingtu",
+        "mercado": "TO(1.5)",
+        "cuota": 2.33,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 23.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 23.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 19.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 19.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(1)",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-1)",
+        "cuota": 5.5,
+        "tiempo_activo_seg": 21.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 32.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 32.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.17,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.17,
+        "tiempo_activo_seg": 19.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "AH1(-0.5)",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 17.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "1",
+        "cuota": 2.43,
+        "tiempo_activo_seg": 17.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TU(10.5) - Corners",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.17,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5)",
+        "cuota": 2.17,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 45.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "aston villa lfc women - west ham united lfc women",
+        "mercado": "TU(5.5) for Team2 - Corners",
+        "cuota": 1.76,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "aston villa lfc women - west ham united lfc women",
+        "mercado": "TU(5.5) for Team2 - Corners",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 41.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TU(9.5) - Corners",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 22.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TU(9.5) - Corners",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TU(3.5) - Corners",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TU(3.5) - Corners",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(3)",
+        "cuota": 3.67,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "wuhan three towns b - hubei istar f.c.",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 1.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "TO(2.5) - Corners",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "aston villa lfc women - west ham united lfc women",
+        "mercado": "TO(7.5) - Corners",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "aston villa lfc women - west ham united lfc women",
+        "mercado": "TO(8.5) - Corners",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "beijing institute of technology fc - qingdao red lions",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.33,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "beijing institute of technology fc - qingdao red lions",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.33,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.27,
+        "tiempo_activo_seg": 20.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(3)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "AH2(0)",
+        "cuota": 1.27,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "persijap jepara - persija jakarta",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.27,
+        "tiempo_activo_seg": 8.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "beijing institute of technology fc - qingdao red lions",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "beijing institute of technology fc - qingdao red lions",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "albirex niigata singapore fc - young lions fc",
+        "mercado": "TO(3)",
+        "cuota": 3.2,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(7.5) for Team2 - Corners",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(7.5) for Team2 - Corners",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team2",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(7.5) for Team2 - Corners",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(3)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(3.5) for Team1 - Corners",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH2(-1)",
+        "cuota": 1.21,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "TU(2.5) for Team1",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "TU(2.5) for Team1",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 32.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TU(1.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "AH2(2)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 23.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "AH2(2)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 11.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "AH2(2)",
+        "cuota": 1.86,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "san marcos de arica - deportes recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "san marcos de arica - deportes recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "san marcos de arica - deportes recoleta",
+        "mercado": "TO(1.5) for Team1",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "san marcos de arica - deportes recoleta",
+        "mercado": "TO(2.5)",
+        "cuota": 4.1,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TU(10.5) - Corners",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TO(0.5) for Team2",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "democrata fc - vitoria fc es (Brasil)",
+        "mercado": "TU(2.5)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "democrata fc - vitoria fc es (Brasil)",
+        "mercado": "TU(2.5)",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TU(9.5) - Corners",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "liga deportiva alajuelense women - adff pococi women",
+        "mercado": "TU(6.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 33.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "liga deportiva alajuelense women - adff pococi women",
+        "mercado": "TU(6.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "liga deportiva alajuelense women - adff pococi women",
+        "mercado": "TU(6.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "liga deportiva alajuelense women - adff pococi women",
+        "mercado": "TU(6.5)",
+        "cuota": 1.97,
+        "tiempo_activo_seg": 33.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "liga deportiva alajuelense women - adff pococi women",
+        "mercado": "TU(6.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 20.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "Both to score",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(0.5) for Team1",
+        "cuota": 4.2,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "TU(13.5) - Corners",
+        "cuota": 1.76,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "TU(13.5) - Corners",
+        "cuota": 1.76,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "TU(13.5) - Corners",
+        "cuota": 1.76,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "X",
+        "cuota": 1.21,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "universitario de vinto - blooming",
+        "mercado": "X",
+        "cuota": 1.18,
+        "tiempo_activo_seg": 2.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(5.5) for Team2 - Corners",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(5.5) for Team2 - Corners",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(3.5) - Corners",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(5.5) for Team2 - Corners",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TO(2.5) for Team1 - Corners",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(3)",
+        "cuota": 1.26,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 2.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 2.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5) for Team2",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.75)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.76,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TO(6.5) - Corners",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH1(1)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 9.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.29,
+        "tiempo_activo_seg": 11.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.29,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "EH1(3)",
+        "cuota": 1.29,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 28.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "estudiantes río cuarto - instituto ac cordoba",
+        "mercado": "TU(2.5)",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH2(-1)",
+        "cuota": 2.9,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "AH2(-1)",
+        "cuota": 2.9,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "gimnasia y tiro - agropecuario argentino",
+        "mercado": "TU(5.5)",
+        "cuota": 1.24,
+        "tiempo_activo_seg": 1.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "deportes concepción - huachipato",
+        "mercado": "TO(6.5) - Corners",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "inter san carlos - cd escorpiones belen",
+        "mercado": "TU(0.5)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 28.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "bucheon fc - jeju united fc",
+        "mercado": "TU(2)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 55.3
+    }
+]

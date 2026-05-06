@@ -1,0 +1,986 @@
+[
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH1(-1)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH1(-1)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH1(-1)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Helios Domzale - KK Sencur",
+        "mercado": "Team1 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Helios Domzale - KK Sencur",
+        "mercado": "Team1 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Helios Domzale - KK Sencur",
+        "mercado": "Team1 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 29.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 19.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 19.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 5.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 5.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 94.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 94.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "NH Ostrava - CEZ Nymburk",
+        "mercado": "AH2(-11.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 235.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "NH Ostrava - CEZ Nymburk",
+        "mercado": "AH2(-11.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 235.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(2.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 31.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(2.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 0.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(2.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 103.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 163.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 163.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 163.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 54.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 54.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 156.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 529.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 529.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 529.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 117.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "AH2(0.5)",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 117.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 121.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 121.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 121.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 4059.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 4059.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 399.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 399.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 1469.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 1294.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 1294.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 85.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 85.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 125.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 51.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 39.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Zlatorog Lasko - Rogaska Crystal",
+        "mercado": "Team1 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 39.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 31.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-6.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 72.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-6.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 72.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-4.5)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-4.5)",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 80.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-1.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 80.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 80.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 80.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 97.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 97.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-6.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 84.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 84.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betsson",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-7.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 84.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-2.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 117.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-2.5)",
+        "cuota": 1.43,
+        "tiempo_activo_seg": 117.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "apuesta total",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-9.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 287.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "ecuabet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-9.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 287.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "doradobet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-9.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 287.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssonco",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-9.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 287.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "goldenpalace",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-9.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 287.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 51.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 51.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-3.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-8.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-8.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH2(-8.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 19.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 37.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 37.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 100.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 100.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 100.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 100.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 105.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(4.5)",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 523.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 25.5
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 469.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 469.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(7.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 200.5
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(7.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 200.5
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(5.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 1203.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(9.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 88.5
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 49.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "Team2 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 49.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 680.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 680.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Team FOG Naestved - Svendborg Rabbits",
+        "mercado": "AH1(-2)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 75.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Team FOG Naestved - Svendborg Rabbits",
+        "mercado": "Team1 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 666.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 666.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(5.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 309.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(5.5)",
+        "cuota": 2.4,
+        "tiempo_activo_seg": 59.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(3.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 2591.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(3.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 2591.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(7.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 2301.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(7.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 2301.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 194.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Panathinaikos - Valencia Basket",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 194.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(9.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 403.6
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(14.5)",
+        "cuota": 1.4,
+        "tiempo_activo_seg": 189.8
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(4.5)",
+        "cuota": 3.05,
+        "tiempo_activo_seg": 25.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "AS Monaco - Olympiacos",
+        "mercado": "AH1(4.5)",
+        "cuota": 3.05,
+        "tiempo_activo_seg": 46.3
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Atenas Cordoba - Argentino de Junin",
+        "mercado": "Team1 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 280.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Atenas Cordoba - Argentino de Junin",
+        "mercado": "Team1 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 280.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Atenas Cordoba - Argentino de Junin",
+        "mercado": "Team1 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 58.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Atenas Cordoba - Argentino de Junin",
+        "mercado": "Team1 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 58.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Khasiin Khuleguud - South China",
+        "mercado": "Team1 Win",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 5.6
+    }
+]

@@ -1,0 +1,31 @@
+{
+  "tiempos": {
+    "default": "",
+    "[1 set]": " – 1.º set",
+    "[2 set]": " – 2.º set",
+    "[3 set]": " – 3.º set",
+    "[4 set]": " – 4.º set",
+    "[5 set]": " – 5.º set"
+  },
+  "mercados": {
+    "1": { "header_base": "Línea de dinero", "header_alt_partido": "Ganador del partido", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "2": { "header_base": "Línea de dinero", "header_alt_partido": "Ganador del partido", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "AH1": { "header_base": "Hándicap (Juegos)", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "AH2": { "header_base": "Hándicap (Juegos)", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "AH1_sets": { "header_base": "Hándicap (Sets)", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "AH2_sets": { "header_base": "Hándicap (Sets)", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "TO": { "header_base": "Total (Juegos)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU": { "header_base": "Total (Juegos)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_sets": { "header_base": "Total (Sets)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU_sets": { "header_base": "Total (Sets)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_team1": { "header_base": "Total del equipo (Juegos)", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Más de" },
+    "TU_team1": { "header_base": "Total del equipo (Juegos)", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Menos de" },
+    "TO_team2": { "header_base": "Total del equipo (Juegos)", "tipo_busqueda": "columna_der", "texto_auxiliar": "Más de" },
+    "TU_team2": { "header_base": "Total del equipo (Juegos)", "tipo_busqueda": "columna_der", "texto_auxiliar": "Menos de" }
+  }
+}

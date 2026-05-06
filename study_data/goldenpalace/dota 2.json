@@ -1,0 +1,162 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "dark tamplars - stormriders",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 4.23,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "dark tamplars - stormriders",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 4.23,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "dark tamplars - stormriders",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 4.23,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "dark tamplars - stormriders",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 4.23,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 4.46,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 4.46,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.79,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 13.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 13.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.29,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.29,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "peacekeepers team - dark tamplars",
+        "mercado": "Team1 Win",
+        "cuota": 1.97,
+        "tiempo_activo_seg": 30.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "peacekeepers team - dark tamplars",
+        "mercado": "Team1 Win",
+        "cuota": 1.97,
+        "tiempo_activo_seg": 30.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 4.75,
+        "tiempo_activo_seg": 41.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "zero tenacity - rekonix",
+        "mercado": "Team1 Win",
+        "cuota": 4.75,
+        "tiempo_activo_seg": 41.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "project achilles - prime legion",
+        "mercado": "Team2 Win",
+        "cuota": 2.19,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "project achilles - prime legion",
+        "mercado": "Team2 Win",
+        "cuota": 2.19,
+        "tiempo_activo_seg": 15.2
+    }
+]

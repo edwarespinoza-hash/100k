@@ -1,0 +1,47 @@
+{
+  "tiempos": {
+    "estandar": {
+      "default": " – Partido",
+      "(regular time)": " – Partido",
+      "(1st half)": " – 1.ª parte",
+      "(2nd half)": " – 2.ª parte"
+    },
+    "pegados": {
+      "default": "Partido",
+      "(regular time)": "Partido",
+      "(1st half)": "1.ª parte",
+      "(2nd half)": "2.ª parte"
+    }
+  },
+  "mercados": {
+    "1": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "X": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_centro", "texto_auxiliar": "Empate" },
+    "2": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "1x": { "header_base": "Doble Oportunidad", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Or Draw" },
+    "2x": { "header_base": "Doble Oportunidad", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Draw Or" },
+    "12": { "header_base": "Doble Oportunidad", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Or" },
+    
+    "AH1": { "header_base": "Hándicap", "tipo_busqueda": "columna_izq", "texto_auxiliar": null },
+    "AH2": { "header_base": "Hándicap", "tipo_busqueda": "columna_der", "texto_auxiliar": null },
+    
+    "TO": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Más de" },
+    "TU_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Menos de" },
+    "TO_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Más de" },
+    "TU_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Menos de" },
+    
+    "TO_corners": { "header_base": "Total (Córneres)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de", "usa_sufijo_especial": true },
+    "TU_corners": { "header_base": "Total (Córneres)", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de", "usa_sufijo_especial": true },
+    "AH1_corners": { "header_base": "Hándicap (Córneres)", "tipo_busqueda": "columna_izq", "texto_auxiliar": null, "usa_sufijo_especial": true },
+    "AH2_corners": { "header_base": "Hándicap (Córneres)", "tipo_busqueda": "columna_der", "texto_auxiliar": null, "usa_sufijo_especial": true },
+    
+    "BTTS_Yes": { "header_base": "¿Anotarán los dos equipos?", "header_alt_1st_half": "Both Teams To Score? 1st Half", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Sí" },
+    "BTTS_No": { "header_base": "¿Anotarán los dos equipos?", "header_alt_1st_half": "Both Teams To Score? 1st Half", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "No" },
+    
+    "Odd": { "header_base": "Total Goals Odd/Even", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Odd" },
+    "Even": { "header_base": "Total Goals Odd/Even", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Even" }
+  }
+}

@@ -1,0 +1,810 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "TU(1.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 15.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "TU(1.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 19.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "TU(1.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 18.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 22.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 30.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 6.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Jiangxi Lushan (U20) - Shanghai Port (U20)",
+        "mercado": "X2",
+        "cuota": 1.12,
+        "tiempo_activo_seg": 12.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 27.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 17.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 20.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Qingdao Red Lions (U20) - Beijing Guoan (U20)",
+        "mercado": "TO(2.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.37,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "EH1(1)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Taian Tiankuang - Shanghai Port FC B",
+        "mercado": "1X",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 43.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 108.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 17.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 27.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 28.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Wolaita Dicha - Hadiya Hosahina",
+        "mercado": "Exact (0)",
+        "cuota": 1.49,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Wolaita Dicha - Hadiya Hosahina",
+        "mercado": "TU(0.5)",
+        "cuota": 1.49,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 87.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Randers FC (Reserves) - AGF (Reserves)",
+        "mercado": "1X",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 56.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "FK Graficar Beograd (U19) - Borac 1926 Cacak (U19)",
+        "mercado": "X2",
+        "cuota": 2.55,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "FK Graficar Beograd (U19) - Borac 1926 Cacak (U19)",
+        "mercado": "X2",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "FK Graficar Beograd (U19) - Borac 1926 Cacak (U19)",
+        "mercado": "X2",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 12.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Albirex Niigata FC (SGP) - Young Lions FC",
+        "mercado": "Both to score",
+        "cuota": 3.5,
+        "tiempo_activo_seg": 11.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Albirex Niigata FC (SGP) - Young Lions FC",
+        "mercado": "Both to score",
+        "cuota": 3.5,
+        "tiempo_activo_seg": 20.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 36.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(2.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(3.5)",
+        "cuota": 1.33,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Universitario de Vinto - Blooming",
+        "mercado": "EH1(1)",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Universitario de Vinto - Blooming",
+        "mercado": "1X",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(2.5)",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(3.5) for Team1 - Corners",
+        "cuota": 1.88,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(2.5)",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(2.5)",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(2.5)",
+        "cuota": 1.38,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Florida Premier FC - Clearwater Chargers",
+        "mercado": "TU(1.5)",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 24.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 29.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 50.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(6.5)",
+        "cuota": 1.68,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "LD Alajuelense (W) - Adff Pococi (Women)",
+        "mercado": "TU(7.5)",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 17.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Estudiantes de Rio Cuarto - Instituto AC Cordoba",
+        "mercado": "TU(2.5) for Team1 - Corners",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 2.9
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.86,
+        "cuota_tinbet": 2.19,
+        "tiempo_activo_seg": 25.0,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.86,
+        "cuota_tinbet": 2.19,
+        "tiempo_activo_seg": 3.8,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.85,
+        "cuota_tinbet": 2.21,
+        "tiempo_activo_seg": 77.2,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.18,
+        "tiempo_activo_seg": 12.1,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.16,
+        "tiempo_activo_seg": 21.1,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.84,
+        "cuota_tinbet": 2.2,
+        "tiempo_activo_seg": 9.0,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.8,
+        "cuota_tinbet": 2.26,
+        "tiempo_activo_seg": 24.2,
+        "_deporte_origen": "soccer"
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.79,
+        "cuota_tinbet": 2.31,
+        "tiempo_activo_seg": 20.8,
+        "_deporte_origen": "soccer"
+    }
+]

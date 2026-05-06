@@ -1,0 +1,42 @@
+[
+    {
+        "canal": "prematch",
+        "otra_casa": "apuesta total",
+        "evento": "Manly Warringah Sea Eagles - Brisbane Broncos",
+        "mercado": "EH1(-4)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 119.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "ecuabet",
+        "evento": "Manly Warringah Sea Eagles - Brisbane Broncos",
+        "mercado": "EH1(-4)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 119.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "doradobet",
+        "evento": "Manly Warringah Sea Eagles - Brisbane Broncos",
+        "mercado": "EH1(-4)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 119.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssonco",
+        "evento": "Manly Warringah Sea Eagles - Brisbane Broncos",
+        "mercado": "EH1(-4)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 119.9
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "goldenpalace",
+        "evento": "Manly Warringah Sea Eagles - Brisbane Broncos",
+        "mercado": "EH1(-4)",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 119.9
+    }
+]

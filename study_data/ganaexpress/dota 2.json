@@ -1,0 +1,810 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 33.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.85,
+        "tiempo_activo_seg": 9.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.45,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 35.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 4.5,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 4.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.37,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 1.2,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 5.3,
+        "tiempo_activo_seg": 0.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(44.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team1 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 35.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(43) - Duration",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(43) - Duration",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(43) - Duration",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team2 Win",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(22.5) for Team1 - Kills",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 12.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(22.5) for Team1 - Kills",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 253.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(23.5) for Team1 - Kills",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 69.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(23.5) for Team1 - Kills",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 68.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 31.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(55.5) - Kills",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 96.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 31.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 31.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 142.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 41.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(23.5) for Team1 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(42) - Duration",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(24.5) for Team1 - Kills",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(23.5) for Team1 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(24.5) for Team1 - Kills",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(23.5) for Team1 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-7.5) - Kills",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-8.5) - Kills",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-7.5) - Kills",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-8.5) - Kills",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-8.5) - Kills",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-7.5) - Kills",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 501.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 120.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(41) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 53.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 29.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 8.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 40.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team2 Win",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 40.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 40.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 51.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(30.5) for Team2 - Kills",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 134.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(69.5) - Kills",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 12.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team2 Win",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(2.5) - Maps",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(70.5) - Kills",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 19.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(40) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 39.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(40) - Duration",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 39.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(51.5) - Kills",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(15.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 27.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team1 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team1 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(57.5) - Kills",
+        "cuota": 1.73,
+        "tiempo_activo_seg": 31.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(57.5) - Kills",
+        "cuota": 1.73,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(60.5) - Kills",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 62.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(60.5) - Kills",
+        "cuota": 1.98,
+        "tiempo_activo_seg": 98.8
+    }
+]

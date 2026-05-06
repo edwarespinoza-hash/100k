@@ -1,0 +1,306 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(7.5)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(7.5)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 25.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 25.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(21.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 25.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(21.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 25.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(21.5)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 21.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(21.5)",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 21.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 511.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 511.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 30.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.42,
+        "tiempo_activo_seg": 30.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-8.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-8.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(17.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TU(17.5)",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 15.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TO(18.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "TO(18.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH2(7.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH2(7.5)",
+        "cuota": 3.7,
+        "tiempo_activo_seg": 19.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 581.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 581.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 44.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 44.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 5.55,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 5.55,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(22.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(22.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 472.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 472.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 95.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 95.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 560.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Ursa - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 2.95,
+        "tiempo_activo_seg": 560.7
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 12.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 2.12,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 3.0,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH1(15.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 54.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 15.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 2.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 9.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 14.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 192.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 35.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(28.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 16.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(27.5) - Kills",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 127.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 38.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 22.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 2.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 22.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 2.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 1.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 15.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 14.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 17.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 22.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 16.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 81.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 19.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 74.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 36.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 46.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 11.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 3.05,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 18.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 13.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 33.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.22,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 133.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 3.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 28.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 13.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 64.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 35.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 10.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 26.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 16.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 28.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 39.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 40.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "T1 Esports Academy - Hanwha Life Esports Challengers",
+        "mercado": "AH1(-8.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "KT Rolster - FearX",
+        "mercado": "Team1 Win",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 52.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 23.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 17.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - FearX",
+        "mercado": "AH2(4.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 15.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 163.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 27.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - FearX",
+        "mercado": "AH2(4.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 34.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 64.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - FearX",
+        "mercado": "AH2(4.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 20.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 86.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 30.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 13.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 28.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 38.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(32.5) - Kills",
+        "cuota": 1.57,
+        "tiempo_activo_seg": 83.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "KT Rolster - FearX",
+        "mercado": "TU(29.5) - Kills",
+        "cuota": 2.02,
+        "tiempo_activo_seg": 5.5
+    }
+]

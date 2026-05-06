@@ -1,0 +1,1362 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 28.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 71.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 13.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TU(8.5) for Team2",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 1.73,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TU(7.5) for Team2",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 7.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(21.5)",
+        "cuota": 2.31,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 2.91,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "TO(22.5)",
+        "cuota": 3.14,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 4.37,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 56.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "Team1 Win",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 3.25,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.05,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.05,
+        "tiempo_activo_seg": 3.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.56,
+        "tiempo_activo_seg": 1.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 1.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.56,
+        "tiempo_activo_seg": 1.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 2.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 4.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(3.5)",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 13.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team1 Win",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH2(-3.5)",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 12.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 4.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 5.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 8.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 13.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 8.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 1.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 3.25,
+        "tiempo_activo_seg": 14.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.93,
+        "tiempo_activo_seg": 5.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 6.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 25.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.53,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-2.5)",
+        "cuota": 1.73,
+        "tiempo_activo_seg": 23.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 22.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-2.5)",
+        "cuota": 1.89,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.5,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 61.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 15.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.63,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 4.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-6.5)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.5,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-5.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 20.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-7.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 42.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-7.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-7.5)",
+        "cuota": 2.35,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-9.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 4.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "URSA - HyperSpirit",
+        "mercado": "AH1(-9.5)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.35,
+        "tiempo_activo_seg": 7.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.4,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 3.6,
+        "tiempo_activo_seg": 7.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 4.6,
+        "tiempo_activo_seg": 16.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team1 Win",
+        "cuota": 2.65,
+        "tiempo_activo_seg": 14.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 4.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "BIG Academy - Imperial Academy",
+        "mercado": "Team2 Win",
+        "cuota": 1.2,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 183.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 161.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 2.38,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "Team2 Win",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH2(-2.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 22.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH2(-2.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 10.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Fire Flux Esports ⇄ ALGO",
+        "mercado": "AH2(2.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 16.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(20.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 4.5,
+        "tiempo_activo_seg": 32.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(20.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(5.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 52.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(20.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 20.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 4.5,
+        "tiempo_activo_seg": 20.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(20.5)",
+        "cuota": 1.73,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 4.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 29.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(20.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 4.5,
+        "tiempo_activo_seg": 1.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 37.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "AaB - aAa",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 8.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "AaB - aAa",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 4.0,
+        "tiempo_activo_seg": 17.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 60.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "AaB - aAa",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.01,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 10.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.75,
+        "tiempo_activo_seg": 2.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 8.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 3.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team1 Win",
+        "cuota": 1.58,
+        "tiempo_activo_seg": 71.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 32.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "AaB - aAa",
+        "mercado": "Team2 Win",
+        "cuota": 3.15,
+        "tiempo_activo_seg": 29.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-6.5)",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 32.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 20.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(22.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "TO(22.5)",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 8.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team1 Win",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 82.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "INFURITY Gaming - BIG Academy",
+        "mercado": "AH1(3.5)",
+        "cuota": 2.24,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(7.5)",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 9.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team1 Win",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 12.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-5.5)",
+        "cuota": 1.74,
+        "tiempo_activo_seg": 42.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(3.5)",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 285.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(6.5)",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(4.5)",
+        "cuota": 2.08,
+        "tiempo_activo_seg": 26.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-4.5)",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "INFURITY Gaming - BIG Academy",
+        "mercado": "Team1 Win",
+        "cuota": 6.26,
+        "tiempo_activo_seg": 47.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.26,
+        "tiempo_activo_seg": 24.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.26,
+        "tiempo_activo_seg": 29.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.56,
+        "tiempo_activo_seg": 29.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "INFURITY Gaming - BIG Academy",
+        "mercado": "TO(19.5)",
+        "cuota": 2.03,
+        "tiempo_activo_seg": 22.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 5.5,
+        "tiempo_activo_seg": 22.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-3.5)",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 7.0,
+        "tiempo_activo_seg": 16.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 2.25,
+        "tiempo_activo_seg": 31.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 7.0,
+        "tiempo_activo_seg": 14.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 7.0,
+        "tiempo_activo_seg": 12.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team2 Win",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 10.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 51.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team1 Win",
+        "cuota": 2.62,
+        "tiempo_activo_seg": 19.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 31.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 1.25,
+        "tiempo_activo_seg": 33.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(-2.5)",
+        "cuota": 2.19,
+        "tiempo_activo_seg": 15.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.64,
+        "tiempo_activo_seg": 30.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.83,
+        "tiempo_activo_seg": 8.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(1.5) - Maps",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 1.44,
+        "tiempo_activo_seg": 9.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "AH1(2.5)",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 25.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team1 Win",
+        "cuota": 1.91,
+        "tiempo_activo_seg": 9.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team2 Win",
+        "cuota": 2.31,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "TNC - Unity Esports",
+        "mercado": "Team2 Win",
+        "cuota": 5.0,
+        "tiempo_activo_seg": 16.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(-4.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 46.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.78,
+        "tiempo_activo_seg": 46.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "Team2 Win",
+        "cuota": 2.66,
+        "tiempo_activo_seg": 31.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "HAVU Gaming ⇄ Rebels Gaming",
+        "mercado": "AH2(-4.5)",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 10.9
+    }
+]

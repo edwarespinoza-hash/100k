@@ -1,0 +1,314 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 3.02,
+        "tiempo_activo_seg": 23.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.64,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 3.02,
+        "tiempo_activo_seg": 17.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.64,
+        "tiempo_activo_seg": 39.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 2.67,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.59,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 2.92,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.45,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 2.52,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.35,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 37.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH2(-1.5) - Maps",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 37.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 37.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 22.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "AH2(-1.5) - Maps",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 22.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - Kiwoom DRX Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 1.72,
+        "tiempo_activo_seg": 22.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "AH2(5.5) - Kills",
+        "cuota": 2.28,
+        "tiempo_activo_seg": 7.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(17.5) for Team1 - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 54.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "AH1(-4.5) - Kills",
+        "cuota": 2.28,
+        "tiempo_activo_seg": 10.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "TU(17.5) for Team1 - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 34.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "AH1(-4.5) - Kills",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Kiwoom DRX - DN SOOPers",
+        "mercado": "AH1(-4.5) - Kills",
+        "cuota": 2.22,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "TU(11.5) - Towers",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 26.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "TU(11.5) - Towers",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "TU(11.5) - Towers",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 10.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 185.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "bet365",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "Team1 Win",
+        "cuota": 1.46,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 9.1,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "T1 Esports Academy - Hanwha Life Challengers",
+        "mercado": "Team2 Win",
+        "cuota": 9.1,
+        "tiempo_activo_seg": 20.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "AH2(-1.5) - Maps",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "Team2 Win",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 2.29,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "AH2(6.5) - Kills",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 31.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "AH2(5.5) - Kills",
+        "cuota": 1.94,
+        "tiempo_activo_seg": 8.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "AH2(6.5) - Kills",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 64.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "AH2(6.5) - Kills",
+        "cuota": 1.87,
+        "tiempo_activo_seg": 47.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "KT Rolster - BNK FearX",
+        "mercado": "Team1 Win",
+        "cuota": 2.14,
+        "tiempo_activo_seg": 8.5
+    }
+]

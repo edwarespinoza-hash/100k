@@ -1,0 +1,38 @@
+{
+  "tiempos": {
+    "default": " – Partido",
+    "(WITH OT)": " – Partido",
+    "(regular time)": " – Tiempo reglamentario",
+    "(1st half)": " – 1.ª parte",
+    "(2nd half)": " – 2.ª parte",
+    "(1st qtr)": " – 1.er cuarto",
+    "(2nd qtr)": " – 2.º cuarto",
+    "(3rd qtr)": " – 3.er cuarto",
+    "(4th qtr)": " – 4.º cuarto"
+  },
+  "mercados": {
+    "1": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_izq" },
+    "2": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_der" },
+    "X": { "header_base": "Línea de dinero", "tipo_busqueda": "columna_centro", "texto_auxiliar": "Empate" },
+    
+    "1x": { "header_base": "Doble oportunidad", "tipo_busqueda": "columna_izq" },
+    "2x": { "header_base": "Doble oportunidad", "tipo_busqueda": "columna_der" },
+    
+    "AH1": { "header_base": "Hándicap", "tipo_busqueda": "columna_izq" },
+    "AH2": { "header_base": "Hándicap", "tipo_busqueda": "columna_der" },
+    
+    "EH1": { "header_base": "Hándicap", "tipo_busqueda": "columna_izq" },
+    "EH2": { "header_base": "Hándicap", "tipo_busqueda": "columna_der" },
+    
+    "TO": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Más de" },
+    "TU": { "header_base": "Total", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Menos de" },
+    
+    "TO_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Más de" },
+    "TU_team1": { "header_base": "Total del equipo", "tipo_busqueda": "columna_izq", "texto_auxiliar": "Menos de" },
+    "TO_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Más de" },
+    "TU_team2": { "header_base": "Total del equipo", "tipo_busqueda": "columna_der", "texto_auxiliar": "Menos de" },
+    
+    "Odd": { "header_base": "Par / Impar", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Impar" },
+    "Even": { "header_base": "Par / Impar", "tipo_busqueda": "texto_exacto", "texto_auxiliar": "Par" }
+  }
+}

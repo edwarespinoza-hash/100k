@@ -1,0 +1,106 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "EH1(1)",
+        "cuota": 1.15,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Carolina Hurricanes - Philadelphia Flyers",
+        "mercado": "Team1 Win",
+        "cuota": 1.67,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "2",
+        "cuota": 3.75,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TU(2.5)",
+        "cuota": 2.7,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "EH2(3)",
+        "cuota": 1.33,
+        "tiempo_activo_seg": 0.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "EH1(-1)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "EH1(-1)",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "1",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 0.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "pinnacle",
+        "evento": "Vegas Golden Knights - Anaheim Ducks",
+        "mercado": "TO(3.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 8.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Colorado Eagles ⇄ Henderson Silver Knights",
+        "mercado": "2",
+        "cuota": 3.6,
+        "tiempo_activo_seg": 2.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Colorado Eagles ⇄ Henderson Silver Knights",
+        "mercado": "2",
+        "cuota": 3.9,
+        "tiempo_activo_seg": 3.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "Romania - South Korea",
+        "mercado": "TU(2.5)",
+        "cuota": 1.34,
+        "tiempo_activo_seg": 21.5
+    }
+]

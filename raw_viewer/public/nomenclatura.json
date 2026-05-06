@@ -1,0 +1,114 @@
+{
+  "1.RESULTADO FINAL": {
+    "1": "El equipo local gana el partido.",
+    "2": "Equipo visitante gana el partido.",
+    "X2": "Equipo visitante gana o empata.",
+    "X": "Empatan.",
+    "Team 1 win": "Gana equipo 1.",
+    "Team 2 win": "Gana equipo 2."
+  },
+  "2.DOBLE OPORTUNIDAD": {
+    "1x": "El equipo local gana o empatan.",
+    "2x": "El equipo visitante gana o empatan.",
+    "1 2": "El equipo local gana o Equipo Visitante gana."
+  },
+  "3.TOTAL OVER / TOTAL UNDER": {
+    "TU(1.5)": "menos de 1,5 goles / puntos al partido.",
+    "TU(2.5)": "menos de 2,5 goles / puntos al partido.",
+    "TU(2)": "menos de 2 goles / puntos al partido.",
+    "TU(168)": "menos de 168 puntos al partido.",
+    "TO(2)": "mas de 2 goles / puntos al partido.",
+    "TO(2.5)": "mas de 2,5 goles / puntos al partido.",
+    "TO(1.5)": "mas de 1,5 goles / puntos al partido.",
+    "TO(168)": "mas de 168 puntos al partido."
+  },
+  "3.1 por equipos": {
+    "TO(1,5) for team1": "mas de 1,5 goles del equipo local.",
+    "TU(1,5) for team1": "menos de 1,5 goles del equipo local.",
+    "TO(1,5) for team2": "mas de 1,5 goles del equipo visitante.",
+    "TU(1,5) fro team2": "menos de 1,5 goles del equipo visitante."
+  },
+  "3.2 de corners": {
+    "TO(6,5)": "mas de 6,5 corners en el partido.",
+    "TO(10,5)": "mas de 10,5 corners en el partido.",
+    "TO(12)": "mas de 12 corners en el partido.",
+    "TU(6,5)": "menos de 6,5 corners en el partido.",
+    "TU(10,5)": "menos de 10,5 corners en el partido.",
+    "TU(12)": "menos de 12 corners en el partido."
+  },
+  "3.3 de tarjetas": {
+    "TO(4,5) Yellow cards": "mas de 4,5 tarjeta amarillas en el partido.",
+    "TU(4,5) Yellow cards": "menos de 4,5 tarjetas amarillas en el partido."
+  },
+  "4. HANDICAPS": {
+    "4.1 asiatico": {
+      "AH1(0)": "El equipo local gana.",
+      "AH1(+0,5)": "El equipo local se le suma 0,5 goles/puntos para que gane.",
+      "AH1(+1,5)": "Al equipo local se le suma 1,5 goles/puntos para que gane.",
+      "AH1(-0,5)": "Al equipo local se le resta 0,5 goles/puntos para que gane.",
+      "AH1(-1,5)": "Al equipo local se le resta 1,5 goles /puntos para que gane.",
+      "AH1(0,0)/DNB": "Apuesta sin empate.",
+      "AH2(0)": "El equipo visitante gana.",
+      "AH2(+0,5)": "El equipo visitante se le suma 0,5 goles/puntos para que gane.",
+      "AH2(+1,5)": "Al equipo visitante se le suma 1,5 goles /puntos para que gane.",
+      "AH2(-0,5)": "Al equipo visitante se le resta 0,5 goles /puntos para que gane.",
+      "AH2(-1,5)": "Al equipo visitante se le resta 1,5 goles /puntos para que gane.",
+      "AH2(0,0)/DNB": "Apuesta sin empate."
+    },
+    "4.2 europeo": {
+      "EH1(-1)": "Se le resta un gol/punto al equipo local para que gane.",
+      "EH1(-2)": "Se le resta 2 goles/puntos al equipo local para que gane.",
+      "EH1(+1)": "Al equipo local se le suma un gol/punto para que gane.",
+      "EH1(+2)": "Al equipo local se le suma dos goles/puntos para que gane.",
+      "EH2(-1)": "Se le resta un gol/punto al equipo visitante para que gane.",
+      "EH2(-2)": "Se le resta 2 goles/puntos al equipo visitante para que gane.",
+      "EH2(+1)": "Al equipo visitante se le suma un gol/punto para que gane.",
+      "EH2(+2)": "Al equipo visitante se le suma dos goles/puntos para que gane."
+    },
+    "4.3 de corners": {
+      "1-corner": "Mayor cantidad de corner del equipo local.",
+      "2-corner": "Mayor cantidad de corner para el equipo visitante.",
+      "AH1(+1)-corner": "Handicap aumenta un corner para equipo local.",
+      "AH2(-2)-corner": "Handicap disminuye dos corners para equipo visitante."
+    }
+  },
+  "5.BOTH THE SCORE / AMBOS EQUIPOS MARCAN": {
+    "Both to Score": "Ambos Equipos marcan.",
+    "One Scoreless": "Uno o ambos equipo no marcarán."
+  },
+  "6.PAR/IMPAR": {
+    "Odd": "Impar.",
+    "Even": "Par."
+  },
+  "7. JUEGOS POR SET Y SET T": {
+    "[1 set, 1 game]": "Primer Set, primer juego.",
+    "[1 set, 2 game]": "Primer Set, segundo juego.",
+    "[1 set, 3 game]": "Primer Set, tercer juego.",
+    "[1 set, 4 game]": "Primer Set, cuarto juego.",
+    "[2 set, 5 game]": "Segundo Set, quinto juego.",
+    "[2 set, 6 game]": "Segundo Set, sexto juego."
+  },
+  "8. SET TOTAL": {
+    "[1 set]": "Primer set.",
+    "[2 set]": "Segundo set.",
+    "[3 set]": "Tercer set.",
+    "[4 set]": "Cuarto set."
+  },
+  "9. EN TIEMPOS DEL EVENTO": {
+    "(1st qtr)": "Primero cuarto.",
+    "(2nd qtr)": "Segundo cuarto.",
+    "(3rd qtr)": "Tercer cuarto.",
+    "(4th qtr)": "Cuarto cuarto.",
+    "(1nd per)": "Primero periodo.",
+    "(2nd per)": "Segundo periodo.",
+    "(1st half)": "Primer Tiempo.",
+    "(WITH OT)": "Todo el partido.",
+    "(regular time)": "90 minutos / no incluye prorroga."
+  },
+  "10. MARCADOR EXACTO EN SETS (ANOMALÍAS DEL ESCÁNER)": {
+    "Sets (2)": "Marcador Exacto 2-0. Anomalía de lectura: el escáner resta el marcador (2 menos 0).",
+    "Sets (1)": "Marcador Exacto 2-1. Anomalía de lectura: el escáner resta el marcador (2 menos 1).",
+    "Sets (-1)": "Marcador Exacto 1-2. Anomalía de lectura: el escáner resta el marcador (1 menos 2).",
+    "Sets (-2)": "Marcador Exacto 0-2. Anomalía de lectura: el escáner resta el marcador (0 menos 2)."
+  }
+}

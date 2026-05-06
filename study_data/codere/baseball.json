@@ -1,0 +1,58 @@
+[
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Yomiuri Giants - Tokyo Yakult Swallows",
+        "mercado": "AH2(1.5)",
+        "cuota": 1.6,
+        "tiempo_activo_seg": 21.4
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 131.1
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 74.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 74.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "unibet",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 11.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 212.2
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "bet365",
+        "evento": "Saitama Seibu Lions - Fukuoka Softbank Hawks",
+        "mercado": "Team2 Win",
+        "cuota": 1.69,
+        "tiempo_activo_seg": 92.6
+    }
+]

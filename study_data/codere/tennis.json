@@ -1,0 +1,74 @@
+[
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team2 Win",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 32.5
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betssones",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team2 Win",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "vbet",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team2 Win",
+        "cuota": 1.7,
+        "tiempo_activo_seg": 36.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "pinnacle",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team2 Win",
+        "cuota": 1.75,
+        "tiempo_activo_seg": 59.0
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "duelbits",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "20bet",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "tonybet",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "betano",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 29.7
+    },
+    {
+        "canal": "prematch",
+        "otra_casa": "stoiximan",
+        "evento": "Gagliardo, Lorenzo - de Marchi, Andrea",
+        "mercado": "Team1 Win",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 29.7
+    }
+]

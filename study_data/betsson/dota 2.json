@@ -1,0 +1,954 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 27.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssones",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "vbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.65,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.62,
+        "tiempo_activo_seg": 27.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 18.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team1 Win",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 5.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 3.1,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 2.15,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 1.82,
+        "tiempo_activo_seg": 6.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 3.8,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 6.3,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 6.3,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Satan666 - Carstensz Esports",
+        "mercado": "Team2 Win",
+        "cuota": 6.3,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 2.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(43) - Duration",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "retabet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team2 Win",
+        "cuota": 1.92,
+        "tiempo_activo_seg": 7.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 31.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 31.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 31.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 142.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 142.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 142.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 26.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 41.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 41.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 41.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 27.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(23.5) for Team1 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(23.5) for Team1 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(23.5) for Team1 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(24.5) for Team1 - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(24.5) for Team1 - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(24.5) for Team1 - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 42.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(8.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(8.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(8.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 44.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH1(7.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(41) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 14.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 120.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 120.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 120.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 7.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 41.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 134.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 134.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TU(30.5) for Team2 - Kills",
+        "cuota": 2.0,
+        "tiempo_activo_seg": 134.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(2.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "Team1 Win",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "AH1(-1.5) - Maps",
+        "cuota": 2.6,
+        "tiempo_activo_seg": 18.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(70.5) - Kills",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 19.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(70.5) - Kills",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 19.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TO(70.5) - Kills",
+        "cuota": 1.52,
+        "tiempo_activo_seg": 19.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(40) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 39.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(40) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 39.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(40) - Duration",
+        "cuota": 2.2,
+        "tiempo_activo_seg": 39.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(51.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(51.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "TO(51.5) - Kills",
+        "cuota": 2.1,
+        "tiempo_activo_seg": 43.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 6.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(60.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 62.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(60.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 62.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "Team Nemesis - Ilbirs eSports",
+        "mercado": "TU(60.5) - Kills",
+        "cuota": 2.05,
+        "tiempo_activo_seg": 62.5
+    }
+]

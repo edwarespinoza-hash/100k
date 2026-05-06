@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T-Money Surebet Scanner</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- HEADER -->
+    <header class="top-bar">
+      <div class="logo">⚡ T-Money Scanner</div>
+
+      <div class="filters-area">
+        <button id="btn-test-event" class="filter-btn" style="background:#f59e0b;color:white;border:none;">Simular Test</button>
+        <button id="btn-pause-study" class="filter-btn" style="background:#b91c1c;color:white;border:none;">Pausar
+          Estudio</button>
+        <button id="btn-results" class="filter-btn"
+          style="background:#2563eb;color:white;border:none;">Resultados</button>
+        <details class="filter-drop">
+          <summary class="filter-btn">
+            🏦 Casas <span id="active-count-badge" class="badge">5 activas</span>
+            <span class="arrow">▾</span>
+          </summary>
+          <div class="filter-panel" id="bookie-checklist"></div>
+        </details>
+      </div>
+
+      <div class="top-stats">
+        <span class="stat live-color"><span id="cnt-live">0</span> Live</span>
+      </div>
+
+      <span id="ws-dot" class="ws-dot off"></span>
+    </header>
+
+    <!-- BODY: dos secciones independientes -->
+    <div id="body">
+
+      <!-- RESERVED (EN ANÁLISIS) -->
+      <section class="board-section" id="section-reserved" style="flex: 0 0 auto; max-height: 280px;">
+        <div class="section-header reserved-hdr" style="color: #10b981;">
+          <span class="section-dot" style="background: #10b981; box-shadow: 0 0 8px #10b981;"></span>
+          EN ANÁLISIS
+          <span class="section-badge" id="reserved-badge">0 / 6</span>
+        </div>
+        <div class="slot-grid" id="grid-reserved"></div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- LIVE -->
+      <section class="board-section" id="section-live">
+        <div class="section-header live-hdr">
+          <span class="section-dot"></span>
+          LIVE
+          <span class="section-badge" id="live-badge">0 / 24</span>
+        </div>
+        <div class="slot-grid" id="grid-live"></div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- MODAL DE RESULTADOS -->
+  <dialog id="results-modal" class="modal">
+    <div class="modal-header">
+      <h2 style="display:flex;align-items:center;gap:10px;">
+        📊 Resultados del Estudio
+        <button id="btn-export-pdf"
+          style="background:#dc2626;color:white;border:none;padding:4px 10px;border-radius:4px;font-size:0.8rem;cursor:pointer;font-weight:600;">📥
+          Descargar PDF</button>
+      </h2>
+      <button class="btn-close" id="btn-close-modal">&times;</button>
+    </div>
+    <div class="modal-tabs">
+      <button class="tab-btn active" data-tab="live">LIVE</button>
+    </div>
+    <div class="modal-body" id="modal-body-content">
+      <!-- Content injected here -->
+    </div>
+  </dialog>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

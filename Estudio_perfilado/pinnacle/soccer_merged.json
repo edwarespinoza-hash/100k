@@ -1,0 +1,1442 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(0.5)",
+        "cuota_pinnacle": 1.75,
+        "cuota_tinbet": 2.38,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(0.5)",
+        "cuota_pinnacle": 1.75,
+        "cuota_tinbet": 2.38,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(0.5)",
+        "cuota_pinnacle": 1.74,
+        "cuota_tinbet": 2.38,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(0.5)",
+        "cuota_pinnacle": 1.74,
+        "cuota_tinbet": 2.38,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.86,
+        "cuota_tinbet": 2.19,
+        "tiempo_activo_seg": 25.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.86,
+        "cuota_tinbet": 2.19,
+        "tiempo_activo_seg": 3.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.85,
+        "cuota_tinbet": 2.21,
+        "tiempo_activo_seg": 77.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.18,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.16,
+        "tiempo_activo_seg": 21.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.84,
+        "cuota_tinbet": 2.2,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(1.5)",
+        "cuota_pinnacle": 2.16,
+        "cuota_tinbet": 1.87,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(2)",
+        "cuota_pinnacle": 1.54,
+        "cuota_tinbet": 2.89,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(2.25)",
+        "cuota_pinnacle": 1.75,
+        "cuota_tinbet": 2.34,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang U20 - Guangdong U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.8,
+        "cuota_tinbet": 2.26,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(1.5)",
+        "cuota_pinnacle": 2.31,
+        "cuota_tinbet": 1.79,
+        "tiempo_activo_seg": 2.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(1.5)",
+        "cuota_pinnacle": 2.31,
+        "cuota_tinbet": 1.79,
+        "tiempo_activo_seg": 65.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(2)",
+        "cuota_pinnacle": 1.53,
+        "cuota_tinbet": 2.9,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(1.75)",
+        "cuota_pinnacle": 1.93,
+        "cuota_tinbet": 2.09,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "AH2(1)",
+        "cuota_pinnacle": 1.79,
+        "cuota_tinbet": 2.31,
+        "tiempo_activo_seg": 20.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.54,
+        "cuota_tinbet": 2.92,
+        "tiempo_activo_seg": 29.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.52,
+        "cuota_tinbet": 2.95,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.52,
+        "cuota_tinbet": 2.95,
+        "tiempo_activo_seg": 21.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.49,
+        "cuota_tinbet": 3.05,
+        "tiempo_activo_seg": 5.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.49,
+        "cuota_tinbet": 3.05,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.49,
+        "cuota_tinbet": 3.1,
+        "tiempo_activo_seg": 29.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(2.75)",
+        "cuota_pinnacle": 1.92,
+        "cuota_tinbet": 2.11,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "AH1(1)",
+        "cuota_pinnacle": 2.15,
+        "cuota_tinbet": 1.87,
+        "tiempo_activo_seg": 6.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(0.5) for Team1",
+        "cuota_pinnacle": 2.17,
+        "cuota_tinbet": 1.87,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(2)",
+        "cuota_pinnacle": 1.8,
+        "cuota_tinbet": 2.3,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(0.5) for Team1",
+        "cuota_pinnacle": 2.17,
+        "cuota_tinbet": 1.87,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(2)",
+        "cuota_pinnacle": 1.8,
+        "cuota_tinbet": 2.3,
+        "tiempo_activo_seg": 9.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(1.5)",
+        "cuota_pinnacle": 1.66,
+        "cuota_tinbet": 2.58,
+        "tiempo_activo_seg": 9.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.41,
+        "cuota_tinbet": 3.45,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.41,
+        "cuota_tinbet": 3.5,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(0.5) for Team1",
+        "cuota_pinnacle": 3.58,
+        "cuota_tinbet": 1.4,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(1)",
+        "cuota_pinnacle": 1.39,
+        "cuota_tinbet": 3.6,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.41,
+        "cuota_tinbet": 3.5,
+        "tiempo_activo_seg": 6.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(2.75)",
+        "cuota_pinnacle": 1.83,
+        "cuota_tinbet": 2.26,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(2.75)",
+        "cuota_pinnacle": 1.81,
+        "cuota_tinbet": 2.26,
+        "tiempo_activo_seg": 4.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.41,
+        "cuota_tinbet": 3.55,
+        "tiempo_activo_seg": 8.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.43,
+        "cuota_tinbet": 3.35,
+        "tiempo_activo_seg": 12.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.4,
+        "cuota_tinbet": 3.55,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(1.5)",
+        "cuota_pinnacle": 2.08,
+        "cuota_tinbet": 1.94,
+        "tiempo_activo_seg": 135.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(0.5) for Team1",
+        "cuota_pinnacle": 3.7,
+        "cuota_tinbet": 1.38,
+        "tiempo_activo_seg": 45.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Jiangxi Lushan U20 - Shanghai Port U20",
+        "mercado": "TO(0.5) for Team1",
+        "cuota_pinnacle": 3.53,
+        "cuota_tinbet": 1.4,
+        "tiempo_activo_seg": 3.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(4.25)",
+        "cuota_pinnacle": 2.25,
+        "cuota_tinbet": 1.82,
+        "tiempo_activo_seg": 3.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(4.75)",
+        "cuota_pinnacle": 1.73,
+        "cuota_tinbet": 2.38,
+        "tiempo_activo_seg": 5.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(4.25)",
+        "cuota_pinnacle": 2.25,
+        "cuota_tinbet": 1.82,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(3.75)",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.17,
+        "tiempo_activo_seg": 3.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "1",
+        "cuota_pinnacle": 2.14,
+        "cuota_tinbet": 1.89,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "1",
+        "cuota_pinnacle": 2.14,
+        "cuota_tinbet": 1.89,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "AH1(-0.5)",
+        "cuota_pinnacle": 2.13,
+        "cuota_tinbet": 1.89,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Zhejiang Professional U-20 - Guangdong GZ-Power U20",
+        "mercado": "AH1(-0.5)",
+        "cuota_pinnacle": 2.13,
+        "cuota_tinbet": 1.89,
+        "tiempo_activo_seg": 3.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TU(4)",
+        "cuota_pinnacle": 2.22,
+        "cuota_tinbet": 1.84,
+        "tiempo_activo_seg": 7.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(3.5)",
+        "cuota_pinnacle": 2.18,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "AH1(3.5)",
+        "cuota_pinnacle": 2.18,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-0.5)",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 2.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-0.5)",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-0.5)",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 11.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-0.5)",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota_pinnacle": 2.16,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 4.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota_pinnacle": 2.16,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 8.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(0.5)",
+        "cuota_pinnacle": 2.16,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 3.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH1(1)",
+        "cuota_pinnacle": 1.43,
+        "cuota_tinbet": 3.4,
+        "tiempo_activo_seg": 7.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TO(1.5) for Team1",
+        "cuota_pinnacle": 4.48,
+        "cuota_tinbet": 1.3,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TO(1.5) for Team1",
+        "cuota_pinnacle": 4.48,
+        "cuota_tinbet": 1.3,
+        "tiempo_activo_seg": 7.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TO(1.5) for Team1",
+        "cuota_pinnacle": 4.38,
+        "cuota_tinbet": 1.31,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Qingdao Red Lions U20 - Beijing Guoan U-20",
+        "mercado": "TO(1.5) for Team1",
+        "cuota_pinnacle": 4.38,
+        "cuota_tinbet": 1.31,
+        "tiempo_activo_seg": 5.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "AH2(0.25)",
+        "cuota_pinnacle": 2.21,
+        "cuota_tinbet": 1.86,
+        "tiempo_activo_seg": 11.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota_pinnacle": 2.85,
+        "cuota_tinbet": 1.56,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "AH2(0.0)/Draw No Bet",
+        "cuota_pinnacle": 2.85,
+        "cuota_tinbet": 1.56,
+        "tiempo_activo_seg": 3.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4) - Corners",
+        "cuota_pinnacle": 1.75,
+        "cuota_tinbet": 2.37,
+        "tiempo_activo_seg": 1.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TU(11) - Corners",
+        "cuota_pinnacle": 1.63,
+        "cuota_tinbet": 2.66,
+        "tiempo_activo_seg": 14.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team1 - Corners",
+        "cuota_pinnacle": 1.77,
+        "cuota_tinbet": 2.35,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(1.5) for Team1 - Corners",
+        "cuota_pinnacle": 1.74,
+        "cuota_tinbet": 2.4,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota_pinnacle": 3.22,
+        "cuota_tinbet": 1.46,
+        "tiempo_activo_seg": 5.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "AH2(0) - Corners",
+        "cuota_pinnacle": 3.26,
+        "cuota_tinbet": 1.45,
+        "tiempo_activo_seg": 6.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "TO(2.5) for Team2 - Corners",
+        "cuota_pinnacle": 1.93,
+        "cuota_tinbet": 2.1,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota_pinnacle": 3.22,
+        "cuota_tinbet": 1.46,
+        "tiempo_activo_seg": 16.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "AH2(0) - Corners",
+        "cuota_pinnacle": 3.25,
+        "cuota_tinbet": 1.45,
+        "tiempo_activo_seg": 5.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota_pinnacle": 3.29,
+        "cuota_tinbet": 1.44,
+        "tiempo_activo_seg": 4.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "TO(2.5) for Team2 - Corners",
+        "cuota_pinnacle": 1.84,
+        "cuota_tinbet": 2.23,
+        "tiempo_activo_seg": 28.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "TO(2.5) for Team2 - Corners",
+        "cuota_pinnacle": 1.93,
+        "cuota_tinbet": 2.1,
+        "tiempo_activo_seg": 3.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(3.5) for Team2 - Corners",
+        "cuota_pinnacle": 1.61,
+        "cuota_tinbet": 2.7,
+        "tiempo_activo_seg": 18.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(3.5) for Team2 - Corners",
+        "cuota_pinnacle": 1.65,
+        "cuota_tinbet": 2.59,
+        "tiempo_activo_seg": 16.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "Exact (0)",
+        "cuota_pinnacle": 1.15,
+        "cuota_tinbet": 8.0,
+        "tiempo_activo_seg": 5.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Taian Tiankuang - Shanghai Port B",
+        "mercado": "AH2(-1)",
+        "cuota_pinnacle": 3.13,
+        "cuota_tinbet": 1.49,
+        "tiempo_activo_seg": 11.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "Exact (0)",
+        "cuota_pinnacle": 1.13,
+        "cuota_tinbet": 9.0,
+        "tiempo_activo_seg": 8.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(3.75)",
+        "cuota_pinnacle": 1.79,
+        "cuota_tinbet": 2.3,
+        "tiempo_activo_seg": 11.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(1)",
+        "cuota_pinnacle": 2.86,
+        "cuota_tinbet": 1.56,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(3.5)",
+        "cuota_pinnacle": 1.75,
+        "cuota_betano": 2.37,
+        "tiempo_activo_seg": 4.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(9.5) - Corners",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.55,
+        "tiempo_activo_seg": 33.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(3.5)",
+        "cuota_pinnacle": 2.01,
+        "cuota_tinbet": 2.0,
+        "tiempo_activo_seg": 23.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(3.5)",
+        "cuota_pinnacle": 2.05,
+        "cuota_tinbet": 1.97,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TO(3)",
+        "cuota_pinnacle": 1.61,
+        "cuota_tinbet": 2.69,
+        "tiempo_activo_seg": 52.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "TO(8) - Corners",
+        "cuota_pinnacle": 1.79,
+        "cuota_tinbet": 2.32,
+        "tiempo_activo_seg": 8.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team1 - Corners",
+        "cuota_pinnacle": 1.79,
+        "cuota_tinbet": 2.3,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.14,
+        "cuota_tinbet": 1.91,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(9.5) - Corners",
+        "cuota_pinnacle": 1.76,
+        "cuota_tinbet": 2.35,
+        "tiempo_activo_seg": 9.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "AH1(3.5)",
+        "cuota_pinnacle": 1.6,
+        "cuota_tinbet": 2.7,
+        "tiempo_activo_seg": 19.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "AH1(3.5)",
+        "cuota_pinnacle": 1.61,
+        "cuota_tinbet": 2.7,
+        "tiempo_activo_seg": 58.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team2 - Corners",
+        "cuota_pinnacle": 2.13,
+        "cuota_tinbet": 1.9,
+        "tiempo_activo_seg": 15.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team2 - Corners",
+        "cuota_pinnacle": 2.15,
+        "cuota_tinbet": 1.9,
+        "tiempo_activo_seg": 11.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TU(4)",
+        "cuota_pinnacle": 1.83,
+        "cuota_tinbet": 2.25,
+        "tiempo_activo_seg": 17.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team2 - Corners",
+        "cuota_pinnacle": 2.16,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 5.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team2 - Corners",
+        "cuota_pinnacle": 2.21,
+        "cuota_tinbet": 1.85,
+        "tiempo_activo_seg": 28.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(4.5) for Team2 - Corners",
+        "cuota_pinnacle": 2.29,
+        "cuota_tinbet": 1.8,
+        "tiempo_activo_seg": 10.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 1.88,
+        "cuota_tinbet": 2.16,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(11) - Corners",
+        "cuota_pinnacle": 3.48,
+        "cuota_tinbet": 1.41,
+        "tiempo_activo_seg": 15.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Bunga Raya FC - Johor Darul Takzim B",
+        "mercado": "TU(4.5)",
+        "cuota_pinnacle": 2.21,
+        "cuota_tinbet": 1.85,
+        "tiempo_activo_seg": 12.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TO(11) - Corners",
+        "cuota_pinnacle": 2.32,
+        "cuota_tinbet": 1.77,
+        "tiempo_activo_seg": 29.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TU(1.5) for Team2",
+        "cuota_pinnacle": 1.32,
+        "cuota_tinbet": 4.25,
+        "tiempo_activo_seg": 10.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TU(1.5) for Team2",
+        "cuota_pinnacle": 1.32,
+        "cuota_tinbet": 4.25,
+        "tiempo_activo_seg": 14.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "TU(1.5) for Team2",
+        "cuota_pinnacle": 1.32,
+        "cuota_tinbet": 4.25,
+        "tiempo_activo_seg": 3.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat Women - Ordabasy Women",
+        "mercado": "TU(2.25)",
+        "cuota_pinnacle": 2.1,
+        "cuota_tinbet": 1.94,
+        "tiempo_activo_seg": 21.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "PSM Makassar - Bhayangkara Surabaya United",
+        "mercado": "AH1(-1)",
+        "cuota_pinnacle": 1.72,
+        "cuota_tinbet": 2.43,
+        "tiempo_activo_seg": 62.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persib Bandung - PSIM  Yogyakarta",
+        "mercado": "AH1(-1)",
+        "cuota_pinnacle": 1.38,
+        "cuota_tinbet": 3.8,
+        "tiempo_activo_seg": 15.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat Women - Ordabasy Women",
+        "mercado": "TO(3.25)",
+        "cuota_pinnacle": 2.34,
+        "cuota_tinbet": 1.76,
+        "tiempo_activo_seg": 35.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "FC Kairat Women - Ordabasy Women",
+        "mercado": "TO(3)",
+        "cuota_pinnacle": 2.0,
+        "cuota_tinbet": 2.03,
+        "tiempo_activo_seg": 41.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "RTC Royal Thimphu College - Tensung",
+        "mercado": "TU(2)",
+        "cuota_pinnacle": 2.33,
+        "cuota_tinbet": 1.78,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Randers FC Reserves - AGF Aarhus Reserves",
+        "mercado": "AH2(-2)",
+        "cuota_pinnacle": 1.64,
+        "cuota_tinbet": 2.61,
+        "tiempo_activo_seg": 22.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "RTC Royal Thimphu College - Tensung",
+        "mercado": "TU(3)",
+        "cuota_pinnacle": 1.76,
+        "cuota_tinbet": 2.33,
+        "tiempo_activo_seg": 16.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Chengdu Rongcheng B - Guangdong Mingtu",
+        "mercado": "TO(1.75)",
+        "cuota_pinnacle": 1.99,
+        "cuota_tinbet": 2.05,
+        "tiempo_activo_seg": 14.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.65,
+        "cuota_tinbet": 1.63,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.68,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 18.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.65,
+        "cuota_tinbet": 1.63,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.68,
+        "cuota_tinbet": 2.5,
+        "tiempo_activo_seg": 11.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(11) - Corners",
+        "cuota_pinnacle": 2.81,
+        "cuota_tinbet": 1.57,
+        "tiempo_activo_seg": 28.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(5) - Corners",
+        "cuota_pinnacle": 2.14,
+        "cuota_tinbet": 1.91,
+        "tiempo_activo_seg": 17.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(9.5) - Corners",
+        "cuota_pinnacle": 1.94,
+        "cuota_tinbet": 2.1,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(4.5) - Corners",
+        "cuota_pinnacle": 1.86,
+        "cuota_tinbet": 2.2,
+        "tiempo_activo_seg": 39.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(10.5) - Corners",
+        "cuota_pinnacle": 2.59,
+        "cuota_tinbet": 1.65,
+        "tiempo_activo_seg": 14.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.37,
+        "cuota_tinbet": 1.75,
+        "tiempo_activo_seg": 24.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "TO(10.5) - Corners",
+        "cuota_pinnacle": 2.73,
+        "cuota_tinbet": 1.6,
+        "tiempo_activo_seg": 17.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 1.58,
+        "cuota_tinbet": 2.76,
+        "tiempo_activo_seg": 26.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9.5) - Corners",
+        "cuota_pinnacle": 1.85,
+        "cuota_tinbet": 2.2,
+        "tiempo_activo_seg": 28.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(4) - Corners",
+        "cuota_pinnacle": 1.65,
+        "cuota_tinbet": 2.58,
+        "tiempo_activo_seg": 1.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.21,
+        "cuota_tinbet": 1.85,
+        "tiempo_activo_seg": 26.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 1.8,
+        "cuota_tinbet": 2.29,
+        "tiempo_activo_seg": 12.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 1.83,
+        "cuota_tinbet": 2.24,
+        "tiempo_activo_seg": 24.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(10) - Corners",
+        "cuota_pinnacle": 2.64,
+        "cuota_tinbet": 1.63,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.67,
+        "cuota_tinbet": 2.55,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Beijing Ligong Institute Technology - Qingdao Red Lions",
+        "mercado": "TU(1)",
+        "cuota_pinnacle": 1.38,
+        "cuota_tinbet": 3.7,
+        "tiempo_activo_seg": 19.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 1.91,
+        "cuota_tinbet": 2.14,
+        "tiempo_activo_seg": 25.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.72,
+        "cuota_tinbet": 2.4,
+        "tiempo_activo_seg": 18.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 1.93,
+        "cuota_tinbet": 2.11,
+        "tiempo_activo_seg": 61.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(9) - Corners",
+        "cuota_pinnacle": 2.11,
+        "cuota_tinbet": 1.93,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.83,
+        "cuota_tinbet": 2.25,
+        "tiempo_activo_seg": 13.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(8) - Corners",
+        "cuota_pinnacle": 1.58,
+        "cuota_tinbet": 2.77,
+        "tiempo_activo_seg": 44.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "TO(8.5) - Corners",
+        "cuota_pinnacle": 1.85,
+        "cuota_tinbet": 2.2,
+        "tiempo_activo_seg": 24.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(0.5) - Corners",
+        "cuota_pinnacle": 4.45,
+        "cuota_tinbet": 1.3,
+        "tiempo_activo_seg": 38.7
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(2.5) - Corners",
+        "cuota_pinnacle": 2.14,
+        "cuota_tinbet": 1.88,
+        "tiempo_activo_seg": 17.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(3.5) - Corners",
+        "cuota_pinnacle": 1.7,
+        "cuota_tinbet": 2.44,
+        "tiempo_activo_seg": 85.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Huddersfield Town U21 - Bournemouth U21",
+        "mercado": "AH2(1.75)",
+        "cuota_pinnacle": 2.75,
+        "cuota_tinbet": 1.59,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "AH2(0.5) - Corners",
+        "cuota_pinnacle": 2.28,
+        "cuota_tinbet": 1.8,
+        "tiempo_activo_seg": 24.1
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Aston Villa Women - West Ham United Women",
+        "mercado": "AH2(0.5) - Corners",
+        "cuota_pinnacle": 2.28,
+        "cuota_tinbet": 1.8,
+        "tiempo_activo_seg": 28.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betano",
+        "evento": "Peterborough United U21 - Nottingham Forest U21",
+        "mercado": "AH2(0.5)",
+        "cuota_pinnacle": 1.59,
+        "cuota_betano": 2.75,
+        "tiempo_activo_seg": 67.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(3.5) - Corners",
+        "cuota_pinnacle": 1.6,
+        "cuota_tinbet": 2.69,
+        "tiempo_activo_seg": 25.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(3.5) - Corners",
+        "cuota_pinnacle": 1.6,
+        "cuota_tinbet": 2.69,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "Persijap Jepara - Persija Jakarta",
+        "mercado": "AH1(3.5) - Corners",
+        "cuota_pinnacle": 2.06,
+        "cuota_tinbet": 1.97,
+        "tiempo_activo_seg": 24.2
+    }
+]

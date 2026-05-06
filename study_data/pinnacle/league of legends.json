@@ -1,0 +1,74 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "unibet",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team1 Win",
+        "cuota": 1.56,
+        "tiempo_activo_seg": 5.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "apuesta total",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ecuabet",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "doradobet",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betssonco",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.95,
+        "tiempo_activo_seg": 13.2
+    },
+    {
+        "canal": "live",
+        "otra_casa": "ganaexpress",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 8.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "tinbet",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 8.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "totogaming",
+        "evento": "KT Rolster Challengers - FearX",
+        "mercado": "Team2 Win",
+        "cuota": 1.9,
+        "tiempo_activo_seg": 8.5
+    }
+]

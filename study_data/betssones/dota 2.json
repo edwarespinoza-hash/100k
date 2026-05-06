@@ -1,0 +1,106 @@
+[
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.55,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "betsson",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team1 Win",
+        "cuota": 2.55,
+        "tiempo_activo_seg": 2.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Dark Tamplars - STORMRIDERS",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 24.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Dark Tamplars - STORMRIDERS",
+        "mercado": "AH2(1.5) - Maps",
+        "cuota": 1.32,
+        "tiempo_activo_seg": 28.0
+    },
+    {
+        "canal": "live",
+        "otra_casa": "stoiximan",
+        "evento": "Satan666 - Carstensz",
+        "mercado": "Team2 Win",
+        "cuota": 4.9,
+        "tiempo_activo_seg": 3.8
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.3,
+        "tiempo_activo_seg": 9.3
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-1.5) - Maps",
+        "cuota": 2.3,
+        "tiempo_activo_seg": 10.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.8,
+        "tiempo_activo_seg": 11.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 3.3,
+        "tiempo_activo_seg": 13.4
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "AH2(-1.5) - Maps",
+        "cuota": 4.57,
+        "tiempo_activo_seg": 6.6
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Peacekeepers Team - Dark Tamplars",
+        "mercado": "Team2 Win",
+        "cuota": 2.07,
+        "tiempo_activo_seg": 30.9
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Zero Tenacity - REKONIX",
+        "mercado": "Team2 Win",
+        "cuota": 1.28,
+        "tiempo_activo_seg": 41.5
+    },
+    {
+        "canal": "live",
+        "otra_casa": "goldenpalace",
+        "evento": "Project Achilles - Prime Legion",
+        "mercado": "Team1 Win",
+        "cuota": 1.85,
+        "tiempo_activo_seg": 15.2
+    }
+]
