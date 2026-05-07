@@ -5,14 +5,14 @@
     "bookie": "pinnacle",
     "evento": "Macara vs CA Tigre",
     "search_keyword": "Macara",
-    "mercado": "AH2(0.25)",
-    "cuota": 1.523
+    "mercado": "TO(1.5) - Team 1",
+    "cuota": 2.000
   },
   "leg_2": {
     "bookie": "tinbet",
     "evento": "Macara vs CA Tigre",
     "search_keyword": "Macara",
-    "mercado": "AH1(-0.25)",
-    "cuota": 2.580
+    "mercado": "TU(1.5) - Team 1",
+    "cuota": 1.819
   }
 }

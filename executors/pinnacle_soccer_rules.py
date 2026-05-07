@@ -23,9 +23,10 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
         return {
             "section_name": "Total del equipo (Córneres)Partido",
             "requires_more_info": True,
-            "column_name": f"Team {team_num}", # Esto probablemente deba ser el nombre real del equipo, que lo podemos extraer del evento
-            "team_index": int(team_num), # Guardamos el índice (1 o 2) para resolver el nombre real del equipo después
-            "button_text": f"Más de {x}" if is_over else f"Menos de {x}"
+            "column_name": f"Team {team_num}",
+            "team_index": int(team_num),
+            "button_text": f"Más de {x}" if is_over else f"Menos de {x}",
+            "button_index": 0 if int(team_num) == 1 else 1,
         }
 
     # 2. TO(x) / TU(x) para Corners Global
@@ -42,8 +43,9 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
         }
 
     # 3. TO(x) / TU(x) para el Equipo
-    # Ej: "TO(1.5) for Team1"
-    m = re.match(r"T([OU])\(([^)]+)\)\s+for\s+Team(\d+)", market_str, re.IGNORECASE)
+    # Ej: "TO(1.5) for Team1" o "TO(1.5) - Team 2"
+    # Soporta ambos formatos: "for TeamN" y "- Team N"
+    m = re.match(r"T([OU])\(([^)]+)\)\s+(?:for\s+|-\s*)Team\s*(\d+)", market_str, re.IGNORECASE)
     if m:
         is_over = m.group(1).upper() == "O"
         x = m.group(2)
@@ -53,7 +55,8 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
             "requires_more_info": True,
             "column_name": f"Team {team_num}",
             "team_index": int(team_num),
-            "button_text": f"Más de {x}" if is_over else f"Menos de {x}"
+            "button_text": f"Más de {x}" if is_over else f"Menos de {x}",
+            "button_index": 0 if int(team_num) == 1 else 1,
         }
 
     # 4. TO(x) / TU(x) Global
