@@ -3,16 +3,16 @@
   "deporte": "Soccer",
   "leg_1": {
     "bookie": "pinnacle",
-    "evento": "Macara vs CA Tigre",
-    "search_keyword": "Macara",
-    "mercado": "TO(1.5) - Team 1",
-    "cuota": 2.000
+    "evento": "Independiente Santa Fe vs Corinthians",
+    "search_keyword": "Independiente Santa Fe",
+    "mercado": "TU(6) for Team 2 - Corners",
+    "cuota": 2.150
   },
   "leg_2": {
     "bookie": "tinbet",
-    "evento": "Macara vs CA Tigre",
-    "search_keyword": "Macara",
-    "mercado": "TU(1.5) - Team 1",
-    "cuota": 1.819
+    "evento": "Independiente Santa Fe vs Corinthians",
+    "search_keyword": "Independiente Santa Fe",
+    "mercado": "TU(6) for Team 2 - Corners",
+    "cuota": 1.609
   }
 }

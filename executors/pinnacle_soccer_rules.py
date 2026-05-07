@@ -14,8 +14,8 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
     """
     
     # 1. TO(x) / TU(x) para Corners del Equipo
-    # Ej: "TO(4.5) for Team2 - Corners"
-    m = re.match(r"T([OU])\(([^)]+)\)\s+for\s+Team(\d+)\s*-\s*Corners", market_str, re.IGNORECASE)
+    # Ej: "TO(4.5) for Team2 - Corners" o "TO(4.5) for Team 2 - Corners"
+    m = re.match(r"T([OU])\(([^)]+)\)\s+for\s+Team\s*(\d+)\s*-\s*Corners", market_str, re.IGNORECASE)
     if m:
         is_over = m.group(1).upper() == "O"
         x = m.group(2)
