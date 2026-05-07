@@ -3,16 +3,16 @@
   "deporte": "Soccer",
   "leg_1": {
     "bookie": "pinnacle",
-    "evento": "Jelgava vs Super Nova",
-    "search_keyword": "Jelgava",
-    "mercado": "TU(2)",
-    "cuota": 1.534
+    "evento": "Macara vs CA Tigre",
+    "search_keyword": "Macara",
+    "mercado": "AH2(0.25)",
+    "cuota": 1.523
   },
   "leg_2": {
     "bookie": "tinbet",
-    "evento": "Jelgava vs Super Nova",
-    "search_keyword": "Jelgava",
-    "mercado": "TO(2)",
-    "cuota": 2.460
+    "evento": "Macara vs CA Tigre",
+    "search_keyword": "Macara",
+    "mercado": "AH1(-0.25)",
+    "cuota": 2.580
   }
 }

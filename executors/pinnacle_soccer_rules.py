@@ -70,17 +70,23 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
         }
 
     # 5. AHx(y) para el Equipo
-    # Ej: "AH1(1.5)" o "AH2(-1)"
+    # Ej: "AH1(1.5)" → busca "+1.5", "AH2(-1)" → busca "-1"
+    # Lógica: si empieza con "-" buscar tal cual, si no, agregar "+"
+    # Ambos equipos comparten la misma fila (buttonRow) con el mismo title,
+    # así que usamos button_index: 0=Local(Team1), 1=Visitante(Team2)
     m = re.match(r"AH(\d+)\(([^)]+)\)", market_str, re.IGNORECASE)
     if m:
         team_num = m.group(1)
         y = m.group(2)
+        # Si NO empieza con "-", agregar "+"
+        search_value = y if y.startswith("-") else "+" + y
         return {
             "section_name": "Hándicap – Partido",
             "requires_more_info": True,
             "column_name": f"Team {team_num}",
             "team_index": int(team_num),
-            "button_text": y
+            "button_text": search_value,
+            "button_index": 0 if int(team_num) == 1 else 1,
         }
 
     return None

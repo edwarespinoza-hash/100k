@@ -345,58 +345,89 @@ class PinnacleExecutor:
             if bottom_y is None:
                 bottom_y = 999999
 
-            # Buscar sub-desplegable via JS — retorna el elemento directamente
-            handle = await self.page.evaluate_handle(
-                """
-                ([topY, bottomY]) => {
-                    // 'Ver menos' = ya expandido (no necesita click)
-                    // 'Mas informacion' = colapsado (necesita click)
-                    const expandLabels   = ['M\u00e1s informaci\u00f3n', 'More information', 'Mostrar todo'];
-                    const alreadyLabels  = ['Ver menos', 'Show less'];
-                    const all = document.querySelectorAll('button, a, span, div');
-                    for (const el of all) {
-                        const t = el.innerText?.trim();
-                        if (!t) continue;
-                        const isExpand  = expandLabels.includes(t);
-                        const isAlready = alreadyLabels.includes(t);
-                        if (!isExpand && !isAlready) continue;
-                        const box = el.getBoundingClientRect();
-                        const midY = box.top + window.scrollY + box.height / 2;
-                        if (midY >= topY && midY < bottomY) {
-                            el.__btn_text   = t;
-                            el.__needs_click = isExpand;  // solo click si es Mas informacion
-                            return el;
+            log(f"[PINNACLE][MORE_INFO] Buscando 'Más información' entre Y={top_y:.0f} y Y={bottom_y:.0f}")
+
+            # Intentar hasta 2 veces (con espera entre intentos por si tarda en renderizar)
+            for attempt in range(1, 3):
+                # Buscar sub-desplegable via JS — retorna el elemento directamente
+                handle = await self.page.evaluate_handle(
+                    """
+                    ([topY, bottomY]) => {
+                        // 'Ver menos' = ya expandido (no necesita click)
+                        // 'Mas informacion' = colapsado (necesita click)
+                        const expandLabels   = ['M\u00e1s informaci\u00f3n', 'More information', 'Mostrar todo'];
+                        const alreadyLabels  = ['Ver menos', 'Show less'];
+                        const all = document.querySelectorAll('button, a, span, div');
+                        for (const el of all) {
+                            const t = el.innerText?.trim();
+                            if (!t) continue;
+                            const isExpand  = expandLabels.includes(t);
+                            const isAlready = alreadyLabels.includes(t);
+                            if (!isExpand && !isAlready) continue;
+                            const box = el.getBoundingClientRect();
+                            const midY = box.top + window.scrollY + box.height / 2;
+                            if (midY >= topY && midY < bottomY) {
+                                el.__btn_text   = t;
+                                el.__needs_click = isExpand;  // solo click si es Mas informacion
+                                return el;
+                            }
                         }
+                        return null;
                     }
-                    return null;
-                }
-                """,
-                [top_y, bottom_y],
-            )
+                    """,
+                    [top_y, bottom_y],
+                )
 
-            is_null = await self.page.evaluate("(el) => el === null || el === undefined", handle)
-            if not is_null:
-                btn_text    = await self.page.evaluate("(el) => el.__btn_text || ''", handle)
-                needs_click = await self.page.evaluate("(el) => el.__needs_click === true", handle)
+                is_null = await self.page.evaluate("(el) => el === null || el === undefined", handle)
+                if not is_null:
+                    btn_text    = await self.page.evaluate("(el) => el.__btn_text || ''", handle)
+                    needs_click = await self.page.evaluate("(el) => el.__needs_click === true", handle)
 
-                if needs_click:
-                    log(f"[PINNACLE] Encontrado '{btn_text}' — dando click para expandir...")
-                    try:
-                        el = handle.as_element()
-                        if el:
-                            await el.scroll_into_view_if_needed()
-                            await el.click(force=True)
-                            await asyncio.sleep(0.1)
-                    except Exception as e:
-                        log(f"[PINNACLE] Error al clicar '{btn_text}': {e}")
-                else:
-                    log(f"[PINNACLE] Encontrado '{btn_text}' — seccion ya expandida, sin click.")
+                    if needs_click:
+                        log(f"[PINNACLE] Encontrado '{btn_text}' — dando click para expandir...")
+                        try:
+                            el = handle.as_element()
+                            if el:
+                                await el.scroll_into_view_if_needed()
+                                await el.click(force=True)
+                                await asyncio.sleep(0.1)
+                        except Exception as e:
+                            log(f"[PINNACLE] Error al clicar '{btn_text}': {e}")
+                    else:
+                        log(f"[PINNACLE] Encontrado '{btn_text}' — seccion ya expandida, sin click.")
+
+                    await handle.dispose()
+                    return True
 
                 await handle.dispose()
-                return True
 
-            await handle.dispose()
-            log("[PINNACLE] No hay sub-desplegable en esta seccion.")
+                # Diagnóstico: buscar TODOS los "Más información" en la página para entender por qué no se encontró
+                if attempt == 1:
+                    all_more_info = await self.page.evaluate("""
+                        () => {
+                            const expandLabels = ['M\u00e1s informaci\u00f3n', 'More information', 'Mostrar todo', 'Ver menos', 'Show less'];
+                            const results = [];
+                            for (const el of document.querySelectorAll('button, a, span, div')) {
+                                const t = el.innerText?.trim();
+                                if (!t || !expandLabels.includes(t)) continue;
+                                const box = el.getBoundingClientRect();
+                                const absY = box.top + window.scrollY;
+                                results.push({ text: t, y: Math.round(absY), tag: el.tagName });
+                            }
+                            return results;
+                        }
+                    """)
+                    if all_more_info:
+                        for mi in all_more_info:
+                            in_range = "✓ EN RANGO" if top_y <= mi["y"] < bottom_y else "✗ FUERA DE RANGO"
+                            log(f"[PINNACLE][MORE_INFO][DIAG] '{mi['text']}' en Y={mi['y']} ({mi['tag']}) {in_range}")
+                    else:
+                        log("[PINNACLE][MORE_INFO][DIAG] No existe NINGÚN 'Más información' en toda la página.")
+
+                    log(f"[PINNACLE][MORE_INFO] Reintento {attempt+1}/2 — esperando 1s...")
+                    await asyncio.sleep(1.0)
+
+            log("[PINNACLE] No hay sub-desplegable en esta seccion (2 intentos).")
             return False
 
 
@@ -458,10 +489,18 @@ class PinnacleExecutor:
                 """, target_header)
 
                 if all_titles:
-                    next_y = all_titles[0]["y"]
-                    next_txt = all_titles[0]["text"]
-                    log(f"[PINNACLE][NEXT] Siguiente acordeón en y={next_y:.0f} | '{next_txt}'")
-                    self._next_section_y = next_y
+                    # Ignorar secciones como TEASERS que no son límites reales
+                    skip_labels = ["TEASERS"]
+                    valid = [t for t in all_titles if not any(s in t["text"].upper() for s in skip_labels)]
+                    if valid:
+                        next_y = valid[0]["y"]
+                        next_txt = valid[0]["text"]
+                        log(f"[PINNACLE][NEXT] Siguiente acordeón en y={next_y:.0f} | '{next_txt}'")
+                        self._next_section_y = next_y
+                    else:
+                        skipped = [t["text"] for t in all_titles]
+                        log(f"[PINNACLE][NEXT] Todos los acordeones ignorados ({skipped}) — límite inferior = fin de página")
+                        self._next_section_y = 999999
                 else:
                     log("[PINNACLE][NEXT] No hay acordeón siguiente — límite inferior = fin de página")
                     self._next_section_y = 999999
@@ -492,15 +531,20 @@ class PinnacleExecutor:
                             const box = el.getBoundingClientRect();
                             const absY = box.top + window.scrollY;
                             if (absY > targetAbsY + 30) {
-                                results.push({ y: absY });
+                                results.push({ y: absY, text: (el.innerText||'').trim().slice(0,60) });
                             }
                         }
                         results.sort((a, b) => a.y - b.y);
-                        return results.slice(0, 1);
+                        return results.slice(0, 5);
                     }
                 """, target_header)
                 if all_titles_recalc:
-                    self._next_section_y = all_titles_recalc[0]["y"]
+                    skip_labels = ["TEASERS"]
+                    valid = [t for t in all_titles_recalc if not any(s in t["text"].upper() for s in skip_labels)]
+                    if valid:
+                        self._next_section_y = valid[0]["y"]
+                    else:
+                        self._next_section_y = 999999
                 else:
                     self._next_section_y = 999999
 
@@ -510,30 +554,64 @@ class PinnacleExecutor:
                 log("[PINNACLE] Sin button_text definido — fin.")
                 return True
 
-            log(f"[PINNACLE] Buscando botón de cuota: '{button_text}'")
+            button_index = regla.get("button_index")
+            pos_label = {0: "izq", 1: "der"}.get(button_index, "único") if button_index is not None else "auto"
+            log(f"[PINNACLE] Buscando botón de cuota: '{button_text}' [posición: {pos_label}]")
             top_y = await self.page.evaluate("(el) => el ? el.getBoundingClientRect().top + window.scrollY : 0", target_header)
             bottom_y = self._next_section_y
 
             btn_handle = await self.page.evaluate_handle("""
-                ([targetText, topY, bottomY]) => {
-                    let fallback = null;
-                    for (const el of document.querySelectorAll('button, span, div, a')) {
+                ([targetText, topY, bottomY, btnIdx]) => {
+                    // ── Estrategia: encontrar TODOS los botones que coincidan ──
+                    // Luego decidir cuál clicar según cantidad y posición:
+                    //   1 resultado  → ese único
+                    //   2+ resultados → btnIdx=0 (izquierda) o btnIdx=1 (derecha)
+
+                    const candidates = [];
+
+                    // PASO 1: Buscar <button> cuyo innerText EMPIECE con targetText
+                    for (const el of document.querySelectorAll('button')) {
                         const t = el.innerText?.trim();
-                        const title = el.getAttribute('title')?.trim();
-                        
-                        if (t === targetText || title === targetText) {
+                        if (t && t.startsWith(targetText)) {
                             const box = el.getBoundingClientRect();
                             const absY = box.top + window.scrollY;
                             if (absY >= topY && absY < bottomY) {
-                                const btn = el.closest('button') || el;
-                                return btn;
+                                candidates.push({ el, x: box.left + box.width / 2, y: absY });
                             }
-                            if (!fallback) fallback = el.closest('button') || el;
                         }
                     }
-                    return fallback;
+
+                    // PASO 2: Si no hay candidatos, búsqueda exacta por title o innerText
+                    // (para mercados TO/TU donde el texto es exacto)
+                    if (candidates.length === 0) {
+                        for (const el of document.querySelectorAll('button, span, div, a')) {
+                            const t = el.innerText?.trim();
+                            const title = el.getAttribute('title')?.trim();
+                            if (t === targetText || title === targetText) {
+                                const box = el.getBoundingClientRect();
+                                const absY = box.top + window.scrollY;
+                                if (absY >= topY && absY < bottomY) {
+                                    const btn = el.closest('button') || el;
+                                    return btn;
+                                }
+                            }
+                        }
+                        return null;
+                    }
+
+                    // PASO 3: Seleccionar según cantidad de candidatos
+                    if (candidates.length === 1) {
+                        return candidates[0].el;
+                    }
+
+                    // Ordenar por posición X (izquierda → derecha)
+                    candidates.sort((a, b) => a.x - b.x);
+
+                    // btnIdx: 0 = izquierda (Team1/Local), 1 = derecha (Team2/Visitante)
+                    const idx = (btnIdx != null && btnIdx < candidates.length) ? btnIdx : 0;
+                    return candidates[idx].el;
                 }
-            """, [button_text, top_y, bottom_y])
+            """, [button_text, top_y, bottom_y, button_index])
 
             btn_null = await self.page.evaluate("(el) => el === null || el === undefined", btn_handle)
             if btn_null:

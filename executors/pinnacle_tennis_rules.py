@@ -17,31 +17,38 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
 
     # ------------------------------------------------------------------ #
     # 1. AH(x)(y) – Hándicap (Juegos) – Partido                         #
-    #    Ej: "AH1(-3.5)"  →  columna Team1, botón "-3.5"                #
+    #    Ej: "AH1(-3.5)" → busca "-3.5", "AH1(3.5)" → busca "+3.5"     #
+    # Lógica: si empieza con "-" buscar tal cual, si no, agregar "+"     #
     # DEBE ir antes del patrón genérico TO/TU para evitar falsos matches #
     # ------------------------------------------------------------------ #
     m = re.match(r"AH(\d+)\(([^)]+)\)\s*-\s*Sets", market_str, re.IGNORECASE)
     if m:
         team_num = m.group(1)
         y = m.group(2)
+        # Si NO empieza con "-", agregar "+"
+        search_value = y if y.startswith("-") else "+" + y
         return {
             "section_name": "Hándicap (Sets) – Partido",
             "requires_more_info": True,
             "column_name": f"Team {team_num}",
             "team_index": int(team_num),
-            "button_text": y,
+            "button_text": search_value,
+            "button_index": 0 if int(team_num) == 1 else 1,
         }
 
     m = re.match(r"AH(\d+)\(([^)]+)\)", market_str, re.IGNORECASE)
     if m:
         team_num = m.group(1)
         y = m.group(2)
+        # Si NO empieza con "-", agregar "+"
+        search_value = y if y.startswith("-") else "+" + y
         return {
             "section_name": "Hándicap (Juegos) – Partido",
             "requires_more_info": True,
             "column_name": f"Team {team_num}",
             "team_index": int(team_num),
-            "button_text": y,
+            "button_text": search_value,
+            "button_index": 0 if int(team_num) == 1 else 1,
         }
 
     # ------------------------------------------------------------------ #
