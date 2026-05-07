@@ -1,18 +1,18 @@
 {
   "canal": "live",
-  "deporte": "Soccer",
+  "deporte": "Tennis",
   "leg_1": {
     "bookie": "pinnacle",
-    "evento": "Independiente Santa Fe vs Corinthians",
-    "search_keyword": "Independiente Santa Fe",
-    "mercado": "TU(6) for Team 2 - Corners",
-    "cuota": 2.150
+    "evento": "Barbora Palicova vs Kristina Liutova",
+    "search_keyword": "Palicova",
+    "mercado": "Team(2) Win",
+    "cuota": 2.490
   },
   "leg_2": {
     "bookie": "tinbet",
-    "evento": "Independiente Santa Fe vs Corinthians",
-    "search_keyword": "Independiente Santa Fe",
-    "mercado": "TU(6) for Team 2 - Corners",
-    "cuota": 1.609
+    "evento": "Barbora Palicova vs Kristina Liutova",
+    "search_keyword": "Palicova",
+    "mercado": "Team(1) Win",
+    "cuota": 1.456
   }
 }

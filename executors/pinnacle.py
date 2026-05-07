@@ -1,6 +1,7 @@
 import asyncio
 import re
 import time
+import unicodedata
 from playwright.async_api import Page
 from . import pinnacle_soccer_rules
 from . import pinnacle_tennis_rules
@@ -25,9 +26,17 @@ class PinnacleExecutor:
     def __init__(self, page: Page):
         self.page = page
 
+    @staticmethod
+    def _normalize(s: str) -> str:
+        """Quita tildes y normaliza ñ→n, á→a, etc. para comparación."""
+        return ''.join(
+            c for c in unicodedata.normalize('NFD', s)
+            if unicodedata.category(c) != 'Mn'
+        )
+
     def _tokenize_text(self, s: str) -> set[str]:
-        """Tokens significativos (>= 3 chars) a partir de cualquier string."""
-        s = re.sub(r"[^\w\s]", " ", s.lower())
+        """Tokens significativos (>= 3 chars) con normalización de acentos."""
+        s = self._normalize(re.sub(r"[^\w\s]", " ", s.lower()))
         return {w for w in s.split() if len(w) >= 3}
 
     def _score_result(self, result_text: str, evento: str, canal: str) -> float:
@@ -550,68 +559,92 @@ class PinnacleExecutor:
 
             # 4. Localizar y clicar el botón de cuota
             button_text = regla.get("button_text", "")
-            if not button_text:
-                log("[PINNACLE] Sin button_text definido — fin.")
-                return True
-
             button_index = regla.get("button_index")
-            pos_label = {0: "izq", 1: "der"}.get(button_index, "único") if button_index is not None else "auto"
-            log(f"[PINNACLE] Buscando botón de cuota: '{button_text}' [posición: {pos_label}]")
             top_y = await self.page.evaluate("(el) => el ? el.getBoundingClientRect().top + window.scrollY : 0", target_header)
             bottom_y = self._next_section_y
 
-            btn_handle = await self.page.evaluate_handle("""
-                ([targetText, topY, bottomY, btnIdx]) => {
-                    // ── Estrategia: encontrar TODOS los botones que coincidan ──
-                    // Luego decidir cuál clicar según cantidad y posición:
-                    //   1 resultado  → ese único
-                    //   2+ resultados → btnIdx=0 (izquierda) o btnIdx=1 (derecha)
-
-                    const candidates = [];
-
-                    // PASO 1: Buscar <button> cuyo innerText EMPIECE con targetText
-                    for (const el of document.querySelectorAll('button')) {
-                        const t = el.innerText?.trim();
-                        if (t && t.startsWith(targetText)) {
+            # Caso especial: button_text vacío pero button_index definido
+            # (ej: Team Win → buscar TODOS los botones de la sección y elegir por posición)
+            if not button_text and button_index is not None:
+                pos_label = {0: "izq", 1: "der"}.get(button_index, "auto")
+                log(f"[PINNACLE] Buscando cuota por posición: [{pos_label}] (sin texto específico)")
+                btn_handle = await self.page.evaluate_handle("""
+                    ([topY, bottomY, btnIdx]) => {
+                        const candidates = [];
+                        for (const el of document.querySelectorAll('button')) {
                             const box = el.getBoundingClientRect();
                             const absY = box.top + window.scrollY;
                             if (absY >= topY && absY < bottomY) {
-                                candidates.push({ el, x: box.left + box.width / 2, y: absY });
+                                candidates.push({ el, x: box.left + box.width / 2 });
                             }
                         }
+                        if (candidates.length === 0) return null;
+                        candidates.sort((a, b) => a.x - b.x);
+                        const idx = (btnIdx != null && btnIdx < candidates.length) ? btnIdx : 0;
+                        return candidates[idx].el;
                     }
+                """, [top_y, bottom_y, button_index])
 
-                    // PASO 2: Si no hay candidatos, búsqueda exacta por title o innerText
-                    // (para mercados TO/TU donde el texto es exacto)
-                    if (candidates.length === 0) {
-                        for (const el of document.querySelectorAll('button, span, div, a')) {
+            elif not button_text:
+                log("[PINNACLE] Sin button_text definido — fin.")
+                return True
+
+            else:
+                pos_label = {0: "izq", 1: "der"}.get(button_index, "único") if button_index is not None else "auto"
+                log(f"[PINNACLE] Buscando botón de cuota: '{button_text}' [posición: {pos_label}]")
+
+                btn_handle = await self.page.evaluate_handle("""
+                    ([targetText, topY, bottomY, btnIdx]) => {
+                        // ── Estrategia: encontrar TODOS los botones que coincidan ──
+                        // Luego decidir cuál clicar según cantidad y posición:
+                        //   1 resultado  → ese único
+                        //   2+ resultados → btnIdx=0 (izquierda) o btnIdx=1 (derecha)
+
+                        const candidates = [];
+
+                        // PASO 1: Buscar <button> cuyo innerText EMPIECE con targetText
+                        for (const el of document.querySelectorAll('button')) {
                             const t = el.innerText?.trim();
-                            const title = el.getAttribute('title')?.trim();
-                            if (t === targetText || title === targetText) {
+                            if (t && t.startsWith(targetText)) {
                                 const box = el.getBoundingClientRect();
                                 const absY = box.top + window.scrollY;
                                 if (absY >= topY && absY < bottomY) {
-                                    const btn = el.closest('button') || el;
-                                    return btn;
+                                    candidates.push({ el, x: box.left + box.width / 2, y: absY });
                                 }
                             }
                         }
-                        return null;
+
+                        // PASO 2: Si no hay candidatos, búsqueda exacta por title o innerText
+                        // (para mercados TO/TU donde el texto es exacto)
+                        if (candidates.length === 0) {
+                            for (const el of document.querySelectorAll('button, span, div, a')) {
+                                const t = el.innerText?.trim();
+                                const title = el.getAttribute('title')?.trim();
+                                if (t === targetText || title === targetText) {
+                                    const box = el.getBoundingClientRect();
+                                    const absY = box.top + window.scrollY;
+                                    if (absY >= topY && absY < bottomY) {
+                                        const btn = el.closest('button') || el;
+                                        return btn;
+                                    }
+                                }
+                            }
+                            return null;
+                        }
+
+                        // PASO 3: Seleccionar según cantidad de candidatos
+                        if (candidates.length === 1) {
+                            return candidates[0].el;
+                        }
+
+                        // Ordenar por posición X (izquierda → derecha)
+                        candidates.sort((a, b) => a.x - b.x);
+
+                        // btnIdx: 0 = izquierda (Team1/Local), 1 = derecha (Team2/Visitante)
+                        const idx = (btnIdx != null && btnIdx < candidates.length) ? btnIdx : 0;
+                        return candidates[idx].el;
                     }
-
-                    // PASO 3: Seleccionar según cantidad de candidatos
-                    if (candidates.length === 1) {
-                        return candidates[0].el;
-                    }
-
-                    // Ordenar por posición X (izquierda → derecha)
-                    candidates.sort((a, b) => a.x - b.x);
-
-                    // btnIdx: 0 = izquierda (Team1/Local), 1 = derecha (Team2/Visitante)
-                    const idx = (btnIdx != null && btnIdx < candidates.length) ? btnIdx : 0;
-                    return candidates[idx].el;
-                }
-            """, [button_text, top_y, bottom_y, button_index])
+                """, [button_text, top_y, bottom_y, button_index])
 
             btn_null = await self.page.evaluate("(el) => el === null || el === undefined", btn_handle)
             if btn_null:

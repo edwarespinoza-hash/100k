@@ -2,5 +2,9 @@
     {
         "casas": ["pinnacle", "tinbet"],
         "deporte": "soccer"
+    },
+    {
+        "casas": ["pinnacle", "tinbet"],
+        "deporte": "tennis"
     }
 ]
