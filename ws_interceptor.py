@@ -383,13 +383,26 @@ async def playwright_loop():
                 browser = await pw.chromium.connect_over_cdp(ws_endpoint)
                 context = browser.contexts[0]
                 
-                page = context.pages[0] if context.pages else await context.new_page()
-
-                log(f"[NAV] Navegando a {TARGET_URL} ...")
-                try:
-                    await page.goto(TARGET_URL, wait_until="domcontentloaded", timeout=60_000)
-                except Exception as e:
-                    log(f"[WARN] goto: {e}")
+                # Buscar la pestaña de tmoneysport SIN cambiar ninguna URL
+                page = None
+                for p in context.pages:
+                    url_lower = p.url.lower()
+                    log(f"[TABS] Pestaña encontrada: {p.url}")
+                    if "tmoneysport" in url_lower:
+                        page = p
+                        log(f"[TABS] ✓ Pestaña tmoneysport identificada: {p.url}")
+                        break
+                
+                if not page:
+                    log("[TABS] ✗ No se encontró pestaña de tmoneysport. Creando nueva...")
+                    page = await context.new_page()
+                    log(f"[NAV] Navegando nueva pestaña a {TARGET_URL} ...")
+                    try:
+                        await page.goto(TARGET_URL, wait_until="domcontentloaded", timeout=60_000)
+                    except Exception as e:
+                        log(f"[WARN] goto: {e}")
+                else:
+                    log(f"[TABS] Usando pestaña existente (sin cambiar URL)")
 
                 # Inyectar DESPUÉS de que la página cargue (garantiza que el DOM existe)
                 await asyncio.sleep(1.5)

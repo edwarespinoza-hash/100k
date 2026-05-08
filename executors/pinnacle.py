@@ -5,6 +5,7 @@ import unicodedata
 from playwright.async_api import Page
 from . import pinnacle_soccer_rules
 from . import pinnacle_tennis_rules
+from . import pinnacle_baseball_rules
 
 def log(msg: str):
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -133,6 +134,10 @@ class PinnacleExecutor:
             regla = pinnacle_tennis_rules.parse_market_rule(mercado)
             if regla:
                 pinnacle_tennis_rules.apply_team_names(regla, team1, team2)
+        elif sport == "baseball":
+            regla = pinnacle_baseball_rules.parse_market_rule(mercado)
+            if regla:
+                pinnacle_baseball_rules.apply_team_names(regla, team1, team2)
 
         if not regla:
             log(f"[PINNACLE] No hay reglas para deporte='{sport}' mercado='{mercado}'. Solo se abrira el evento.")
