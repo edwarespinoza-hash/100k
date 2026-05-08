@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-E4F16045A826",
+  "status": "ERROR",
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[placeholder*='Buscar']\").first\n    - locator resolved to <input value=\"\" id=\"search\" type=\"search\" role=\"search\" maxlength=\"50\" autocomplete=\"off\" aria-label=\"Buscar\" placeholder=\"Buscar\" data-gtm-form-interact-field-id=\"3\" class=\"searchInput-MMC_sNe7Kh searchBg-LWBy0FuWi_\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+  "oportunidad": {
+    "id_oportunidad": "SB-E4F16045A826",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.76,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Bouzige, Moerani - Yamanaka, Taiyo",
+      "liga": "ITF Men Nakhon Pathom - QF",
+      "search_keyword": "Bouzige",
+      "mercado": "AH1(-2.5)",
+      "cuota": 1.79,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Moerani Bouzige - Taiyo Yamanaka",
+      "liga": "ITF. ITF 25. Nakhon Pathom. Hard. Thailand",
+      "search_keyword": "Bouzige",
+      "mercado": "AH2(2.5)",
+      "cuota": 2.3,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778217721607,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778217721607,
+    "inicio_analisis": 1778217781744.3184,
+    "fin_analisis": 1778217811816.2017,
+    "duracion_ms": 30071
+  }
+}

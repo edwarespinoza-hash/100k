@@ -206,6 +206,15 @@ body {
   box-shadow: 0 0 25px rgba(16, 185, 129, 0.4);
 }
 
+.analyzed-card {
+  border: 4px solid #ef4444;
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.08) 0%, rgba(30, 41, 59, 0.03) 100%);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+.analyzed-card:hover {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.4);
+}
+
 .sb-head {
   display: flex; align-items: center; gap: 0.55rem;
   padding: 5px 9px;

@@ -16,6 +16,13 @@ class PinnacleExecutor:
     Contiene todo el flujo: buscar evento, seleccionar cuota y (futuro) apostar.
     """
     
+    # Mapeo de deporte → segmento URL en Pinnacle
+    _SPORT_URL_MAP = {
+        "soccer":   "soccer",
+        "tennis":   "tennis",
+        "baseball": "baseball",
+    }
+    
     _PREMATCH_MARKERS = {
         "hoy", "today",
         "mañana", "tomorrow",
@@ -144,7 +151,7 @@ class PinnacleExecutor:
 
         # Navegar al evento
         t0 = time.time()
-        nav_success = await self.radar_search(keyword, evento, canal)
+        nav_success = await self.radar_search(keyword, evento, canal, sport)
         log(f"[PINNACLE] Evento abierto en {time.time() - t0:.2f}s → {self.page.url}")
 
         if not nav_success:
@@ -671,18 +678,25 @@ class PinnacleExecutor:
             log(f"[PINNACLE] Error aplicando reglas de mercado: {e}")
             return False
 
-    async def radar_search(self, keyword: str, evento: str, canal: str) -> bool:
+    async def radar_search(self, keyword: str, evento: str, canal: str, sport: str = "") -> bool:
         """
+        Búsqueda única en Pinnacle:
         1. Trae la pestaña al frente
         2. Inyecta el keyword en el buscador
-        3. Parsea los resultados del DOM
-        4. Scoring de resultados
-        5. Clic nativo en el evento mejor puntuado
-        
-        Con mecanismo de reintentos (hasta 3 intentos) si no encuentra un buen candidato.
+        3. Espera resultados (detecta "Sin resultados")
+        4. Filtra por deporte via URL
+        5. Scoring y clic en el mejor candidato
         """
+        import time as _time
+
+        # Deporte esperado como segmento URL
+        expected_sport_url = self._SPORT_URL_MAP.get(sport.lower(), "")
+        if expected_sport_url:
+            log(f"[PINNACLE] Filtro de deporte URL: esperando '/{expected_sport_url}/' en href")
+
         await self.page.bring_to_front()
 
+        # ── Encontrar input de búsqueda ─────────────────────────────────
         SEARCH_SELECTORS = [
             "input[placeholder*='Search']",
             "input[placeholder*='Buscar']",
@@ -692,7 +706,6 @@ class PinnacleExecutor:
             "input[type='text']",
         ]
 
-        import time
         search_input = None
         for selector in SEARCH_SELECTORS:
             try:
@@ -712,53 +725,65 @@ class PinnacleExecutor:
             log("[PINNACLE] ⚠ No se pudo obtener bounding_box del input.")
             return False
 
-        # MECANISMO DE REINTENTOS: Hasta 3 intentos para encontrar el evento
-        max_attempts = 3
-        for attempt in range(1, max_attempts + 1):
-            log(f"[PINNACLE][RETRY] Intento {attempt}/{max_attempts} de búsqueda...")
-            
-            # Limpiar y preparar el buscador
-            cx = bbox["x"] + bbox["width"]  / 2
-            cy = bbox["y"] + bbox["height"] / 2
-            await self.page.mouse.move(cx, cy)
-            await search_input.click()
+        # ── Ejecutar búsqueda (UNA SOLA VEZ) ────────────────────────────
+        log(f"[PINNACLE][SEARCH] Buscando: '{keyword}'")
 
-            # Limpiar historial si aparece
-            try:
-                borrar_btn = self.page.locator("text='Borrar'").first
-                if await borrar_btn.is_visible(timeout=800):
-                    await borrar_btn.click()
-                    await asyncio.sleep(0.1)
-                    await search_input.click()
-            except Exception:
-                pass
+        cx = bbox["x"] + bbox["width"] / 2
+        cy = bbox["y"] + bbox["height"] / 2
+        await self.page.mouse.move(cx, cy)
+        await search_input.click()
 
-            await search_input.fill(keyword)
-            await self.page.keyboard.press("Enter")
-            await search_input.blur()
+        # Limpiar historial si aparece
+        try:
+            borrar_btn = self.page.locator("text='Borrar'").first
+            if await borrar_btn.is_visible(timeout=800):
+                await borrar_btn.click()
+                await asyncio.sleep(0.1)
+                await search_input.click()
+        except Exception:
+            pass
 
-            # Limpiar historial post-búsqueda si reaparece
-            try:
-                borrar_btn2 = self.page.locator("text='Borrar'").first
-                if await borrar_btn2.is_visible(timeout=500):
-                    await borrar_btn2.click()
-            except Exception:
-                pass
+        await search_input.fill(keyword)
+        await self.page.keyboard.press("Enter")
+        await search_input.blur()
 
-            # Bucle de espera para que carguen los resultados
-            start_wait = time.time()
+        # Limpiar historial post-búsqueda
+        try:
+            borrar_btn2 = self.page.locator("text='Borrar'").first
+            if await borrar_btn2.is_visible(timeout=500):
+                await borrar_btn2.click()
+        except Exception:
+            pass
+
+        # ── Esperar y evaluar resultados ────────────────────────────────
+        start_wait = _time.time()
+        best_item = None
+        best_score = -1.0
+        best_text = ""
+        found_results = False
+
+        while _time.time() - start_wait < 5.0:
             best_item = None
             best_score = -1.0
             best_text = ""
 
-            while time.time() - start_wait < 4.5:
-                best_item = None
-                best_score = -1.0
-                best_text = ""
+            # ── Detectar "Sin resultados" ───────────────────────────
+            try:
+                sin_resultados = self.page.locator("text='Sin resultados'").first
+                if await sin_resultados.is_visible(timeout=200):
+                    log(f"[PINNACLE][SEARCH] ✗ 'Sin resultados' detectado para '{keyword}'. Evento no existe.")
+                    return False
+            except Exception:
+                pass
 
+            # ── Buscar filas de resultados ──────────────────────────
+            row_loc = self.page.locator("div[data-test-id*='row-']")
+            row_count = await row_loc.count()
+
+            if row_count == 0:
+                # Fallback genérico
                 fallback_loc = self.page.locator(f"div:has-text('{keyword}')")
                 all_fallback = await fallback_loc.all()
-
                 valid_indices = await fallback_loc.evaluate_all("""els => {
                     return els.map((el, index) => {
                         const hasChildren = el.children.length > 0;
@@ -767,76 +792,104 @@ class PinnacleExecutor:
                     }).filter(i => i !== -1);
                 }""")
                 result_items = [all_fallback[i] for i in valid_indices]
-
-                if result_items:
-                    valid_items = []
-                    for item in result_items:
-                        try:
-                            is_valid = await item.evaluate("""el => {
-                                const badParent = el.closest('aside, header, nav, [class*="betslip"], [class*="BetSlip"], [class*="sidebar"]');
-                                return !badParent;
-                            }""")
-                            if is_valid:
-                                valid_items.append(item)
-                        except:
-                            pass
-                    result_items = valid_items
-
+                valid_items = []
                 for item in result_items:
                     try:
-                        text = (await item.inner_text()).strip()
-                        score = self._score_result(text, evento, canal)
-                        log(f"[PINNACLE][SCORE] {score:.3f} -> '{text.replace(chr(10), ' ')[:80]}...'")
-                        if score > best_score:
-                            best_score = score
-                            best_item = item
-                            best_text = text
-                    except:
+                        is_valid = await item.evaluate("""el => {
+                            const badParent = el.closest('aside, header, nav, [class*="betslip"], [class*="BetSlip"], [class*="sidebar"]');
+                            return !badParent;
+                        }""")
+                        if is_valid:
+                            valid_items.append(item)
+                    except Exception:
                         pass
-
-                if best_score >= 0.4:
-                    break
-
-                await asyncio.sleep(0.3)
-
-            # Si encontramos un buen candidato, proceder a navegar
-            if best_item and best_score >= 0.35:
-                log(f"[PINNACLE][RETRY] ✓ Candidato encontrado en intento {attempt}/{max_attempts} (score: {best_score:.3f})")
-                try:
-                    await best_item.scroll_into_view_if_needed()
-                    try:
-                        if search_input:
-                            await search_input.blur()
-                    except:
-                        pass
-
-                    link = best_item.locator("a").first
-                    target_to_click = link if await link.count() > 0 else best_item
-                    await target_to_click.click()
-
-                    try:
-                        await self.page.wait_for_url(lambda url: "/search/" not in url, timeout=3000)
-                    except:
-                        pass
-
-                    return True
-
-                except Exception as e:
-                    log(f"[PINNACLE][RETRY] Error al navegar al evento en intento {attempt}: {e}")
-                    # Continuar al siguiente intento
+                result_items = valid_items
             else:
-                log(f"[PINNACLE][RETRY] ✗ No se encontró buen candidato en intento {attempt}/{max_attempts}")
-                if attempt < max_attempts:
-                    log(f"[PINNACLE][RETRY] Esperando 1s antes de reintentar...")
-                    await asyncio.sleep(1.0)
-                    # Limpiar el buscador para el siguiente intento
-                    try:
-                        await search_input.click()
-                        await search_input.fill("")
-                    except:
-                        pass
+                result_items = await row_loc.all()
 
-        # Si llegamos aquí, agotamos todos los intentos sin éxito
-        log(f"[PINNACLE][RETRY] ✗ Agotados {max_attempts} intentos sin encontrar evento. Abortando.")
+            if result_items:
+                found_results = True
+                log(f"[PINNACLE][SEARCH] {len(result_items)} candidatos encontrados, evaluando...")
+
+            for item in result_items:
+                try:
+                    text = (await item.inner_text()).strip()
+
+                    # ── Validación de deporte por URL ──────────
+                    if expected_sport_url:
+                        href = (await item.evaluate("""el => {
+                            const link = el.querySelector('a[class*="rowLink"]') ||
+                                         el.querySelector('a[href]');
+                            return link ? link.getAttribute('href') : '';
+                        }""")).strip()
+                        if not href:
+                            continue
+
+                        href_lower = href.lower()
+                        sport_segment = f"/{expected_sport_url}/"
+
+                        # Filtro anti-eSports
+                        if expected_sport_url == "soccer" and "/esports/" in href_lower:
+                            log(f"[PINNACLE][SPORT] Descartado (eSports): '{href}'")
+                            continue
+
+                        if sport_segment not in href_lower:
+                            log(f"[PINNACLE][SPORT] Descartado: '{href}' no contiene '{sport_segment}'")
+                            continue
+                        else:
+                            log(f"[PINNACLE][SPORT] ✓ URL OK: '{href}'")
+
+                    score = self._score_result(text, evento, canal)
+                    log(f"[PINNACLE][SCORE] {score:.3f} -> '{text.replace(chr(10), ' ')[:80]}...'")
+                    if score > best_score:
+                        best_score = score
+                        best_item = item
+                        best_text = text
+                except Exception as e:
+                    log(f"[PINNACLE][SEARCH] Error evaluando candidato: {e}")
+
+            if best_score >= 0.4:
+                break
+
+            await asyncio.sleep(0.3)
+
+        # ── Verificar resultado final ───────────────────────────────────
+        if not found_results:
+            # Detección final de "Sin resultados"
+            try:
+                sin_resultados = self.page.locator("text='Sin resultados'").first
+                if await sin_resultados.is_visible(timeout=500):
+                    log(f"[PINNACLE][SEARCH] ✗ 'Sin resultados' para '{keyword}'. Evento no disponible.")
+                    return False
+            except Exception:
+                pass
+            log(f"[PINNACLE][SEARCH] ✗ No se encontraron resultados para '{keyword}'. Abortando.")
+            return False
+
+        if best_item and best_score >= 0.35:
+            log(f"[PINNACLE][SEARCH] ✓ Candidato encontrado (score: {best_score:.3f})")
+            try:
+                await best_item.scroll_into_view_if_needed()
+                try:
+                    await search_input.blur()
+                except Exception:
+                    pass
+
+                link = best_item.locator("a").first
+                target_to_click = link if await link.count() > 0 else best_item
+                await target_to_click.click()
+
+                try:
+                    await self.page.wait_for_url(lambda url: "/search/" not in url, timeout=3000)
+                except Exception:
+                    pass
+
+                return True
+
+            except Exception as e:
+                log(f"[PINNACLE][SEARCH] Error al navegar al evento: {e}")
+                return False
+
+        log(f"[PINNACLE][SEARCH] ✗ Ningún candidato superó el umbral (mejor score: {best_score:.3f}). Abortando.")
         return False
 

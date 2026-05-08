@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-94A4784767B5",
+  "status": "ERROR",
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[placeholder*='Buscar']\").first\n    - locator resolved to <input value=\"\" id=\"search\" type=\"search\" role=\"search\" maxlength=\"50\" autocomplete=\"off\" aria-label=\"Buscar\" placeholder=\"Buscar\" data-gtm-form-interact-field-id=\"3\" class=\"searchInput-MMC_sNe7Kh searchBg-LWBy0FuWi_\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+  "oportunidad": {
+    "id_oportunidad": "SB-94A4784767B5",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.6,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Lanlana Tararudee - Xinxin Yao",
+      "liga": "WTA. WTA 125. Jiujiang. Hard. China",
+      "search_keyword": "Tararudee",
+      "mercado": "AH1(-2.5)",
+      "cuota": 2.23,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Tararudee, Lanlana - Yao, Xinxin",
+      "liga": "WTA 125K Jiujiang - QF",
+      "search_keyword": "Tararudee",
+      "mercado": "AH2(2.5)",
+      "cuota": 1.83,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778217676804,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778217676804,
+    "inicio_analisis": 1778217721293.6086,
+    "fin_analisis": 1778217751348.9424,
+    "duracion_ms": 30055
+  }
+}

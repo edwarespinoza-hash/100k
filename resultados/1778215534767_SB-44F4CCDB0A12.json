@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-44F4CCDB0A12",
+  "status": "ERROR",
+  "error": "list index out of range",
+  "oportunidad": {
+    "id_oportunidad": "SB-44F4CCDB0A12",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.39,
+    "tiempo": "5 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Tararudee, Lanlana - Yao, Xinxin",
+      "liga": "WTA 125K Jiujiang - QF",
+      "search_keyword": "Tararudee",
+      "mercado": "AH1(-1.5) - Sets",
+      "cuota": 1.83,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Lanlana Tararudee - Xinxin Yao",
+      "liga": "WTA. WTA 125. Jiujiang. Hard. China",
+      "search_keyword": "Tararudee",
+      "mercado": "AH2(1.5) - Sets",
+      "cuota": 2.23,
+      "direccion_cuota": "stable"
+    },
+    "click_ts": 1778215527583,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778215527583,
+    "inicio_analisis": 1778215533303.2346,
+    "fin_analisis": 1778215534767.54,
+    "duracion_ms": 1464
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-831B70ABDE04",
+  "status": "NO_COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-831B70ABDE04",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.94,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Kalyakina, Maria - Tikhonova, Alina",
+      "liga": "ITF Women Luan - QF",
+      "search_keyword": "Kalyakina",
+      "mercado": "TO(20.5)",
+      "cuota": 1.77,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Maria Kalyakina - Alina Tikhonova",
+      "liga": "ITF. ITF 15. Woman. Luan. Hard. China",
+      "search_keyword": "Kalyakina",
+      "mercado": "TU(24.5)",
+      "cuota": 2.34,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778210691519,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778210691519,
+    "inicio_analisis": 1778210691741.228,
+    "fin_analisis": 1778210692046.6892,
+    "duracion_ms": 305
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-91F4F96AB88D",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-91F4F96AB88D",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.98,
+    "tiempo": "23 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Heather Watson - Xiaodi You",
+      "liga": "WTA. WTA 125. Jiujiang. Hard. China",
+      "search_keyword": "Heather",
+      "mercado": "TO(9.5)",
+      "cuota": 2.3,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Watson, Heather - You, Xiao-Di",
+      "liga": "WTA 125K Jiujiang - QF",
+      "search_keyword": "Heather",
+      "mercado": "TU(9.5)",
+      "cuota": 1.8,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778210634916,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778210634916,
+    "inicio_analisis": 1778210641092.3218,
+    "fin_analisis": 1778210645122.1323,
+    "duracion_ms": 4029
+  }
+}

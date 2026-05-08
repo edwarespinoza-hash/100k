@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-7DB35F2B5DA1",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-7DB35F2B5DA1",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.22,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Suha Lee - Kayo Nishimura",
+      "liga": "ITF. ITF 35. Women. Changwon. Hard. South Korea",
+      "search_keyword": "Suha",
+      "mercado": "AH1(-10.5)",
+      "cuota": 3.0,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Lee, Suha - Nishimura, Kayo",
+      "liga": "ITF Women Changwon - QF",
+      "search_keyword": "Suha",
+      "mercado": "AH2(10.5)",
+      "cuota": 1.5,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778220320958,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778220320958,
+    "inicio_analisis": 1778220321211.1272,
+    "fin_analisis": 1778220330025.6348,
+    "duracion_ms": 8814
+  }
+}

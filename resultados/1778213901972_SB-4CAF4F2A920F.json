@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-4CAF4F2A920F",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-4CAF4F2A920F",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.32,
+    "tiempo": "20 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Moerani Bouzige - Taiyo Yamanaka",
+      "liga": "ITF. ITF 25. Nakhon Pathom. Hard. Thailand",
+      "search_keyword": "Bouzige",
+      "mercado": "TO(8.5)",
+      "cuota": 1.4,
+      "direccion_cuota": "stable"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Bouzige, Moerani - Yamanaka, Taiyo",
+      "liga": "ITF Men Nakhon Pathom - QF",
+      "search_keyword": "Bouzige",
+      "mercado": "TU(8.5)",
+      "cuota": 3.54,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778213892581,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778213892581,
+    "inicio_analisis": 1778213898322.085,
+    "fin_analisis": 1778213901972.9924,
+    "duracion_ms": 3650
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-1C494484E188",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-1C494484E188",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.64,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Dayeon Back - Yuki Naito",
+      "liga": "ITF. ITF 35. Women. Changwon. Hard. South Korea",
+      "search_keyword": "Dayeon",
+      "mercado": "AH1(3.5)",
+      "cuota": 1.4,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Back, Dayeon - Naito, Yuki",
+      "liga": "ITF Women Changwon - QF",
+      "search_keyword": "Dayeon",
+      "mercado": "AH2(-3.5)",
+      "cuota": 3.58,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778213061264,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778213061264,
+    "inicio_analisis": 1778213061286.0042,
+    "fin_analisis": 1778213065807.1401,
+    "duracion_ms": 4521
+  }
+}

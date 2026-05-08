@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-73EB6DB0654D",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-73EB6DB0654D",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.83,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Mitsuki Wei Kang Leong - S D Prajwal Dev",
+      "liga": "ITF. ITF 25. Nakhon Pathom. Hard. Thailand",
+      "search_keyword": "Mitsuki",
+      "mercado": "AH1(-7.5)",
+      "cuota": 3.85,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Leong, Mitsuki Wei Kang - Dev, S D Prajwal",
+      "liga": "ITF Men Nakhon Pathom - QF",
+      "search_keyword": "Mitsuki",
+      "mercado": "AH2(7.5)",
+      "cuota": 1.37,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778216097757,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778216097757,
+    "inicio_analisis": 1778216104419.3113,
+    "fin_analisis": 1778216108479.065,
+    "duracion_ms": 4059
+  }
+}

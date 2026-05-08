@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-0984A58D2C62",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-0984A58D2C62",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.64,
+    "tiempo": "1 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Guo, Meiqi - Koike, Ena",
+      "liga": "ITF Women Changwon - QF",
+      "search_keyword": "Meiqi",
+      "mercado": "TO(22.5)",
+      "cuota": 1.9,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Meiqi Guo - Ena Koike",
+      "liga": "ITF. ITF 35. Women. Changwon. Hard. South Korea",
+      "search_keyword": "Meiqi",
+      "mercado": "TU(22.5)",
+      "cuota": 2.14,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778212654417,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778212654417,
+    "inicio_analisis": 1778212657329.7922,
+    "fin_analisis": 1778212661245.5076,
+    "duracion_ms": 3915
+  }
+}

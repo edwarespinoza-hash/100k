@@ -6,5 +6,9 @@
     {
         "casas": ["pinnacle", "tinbet"],
         "deporte": "tennis"
+    },
+    {
+        "casas": ["pinnacle", "tinbet"],
+        "deporte": "baseball"
     }
 ]

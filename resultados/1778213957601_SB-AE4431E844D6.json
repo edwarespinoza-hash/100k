@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-AE4431E844D6",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-AE4431E844D6",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.4,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Imamura, Masamichi - Dellavedova, Matthew",
+      "liga": "ITF Men Nakhon Pathom - QF",
+      "search_keyword": "Masamichi",
+      "mercado": "TO(7.5)",
+      "cuota": 2.92,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Masamichi Imamura - Matthew Dellavedova",
+      "liga": "ITF. ITF 25. Nakhon Pathom. Hard. Thailand",
+      "search_keyword": "Masamichi",
+      "mercado": "TU(8.5)",
+      "cuota": 1.53,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778213953294,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778213953294,
+    "inicio_analisis": 1778213953513.8472,
+    "fin_analisis": 1778213957601.8455,
+    "duracion_ms": 4087
+  }
+}

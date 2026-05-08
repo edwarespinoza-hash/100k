@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-17F660B926CA",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-17F660B926CA",
+    "canal": "live",
+    "deporte": "Baseball",
+    "profit_esperado": 0.87,
+    "tiempo": "5 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "San Diego Padres - St. Louis Cardinals",
+      "liga": "MLB",
+      "search_keyword": "Padres",
+      "mercado": "TU(0.5)",
+      "cuota": 1.74,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "St. Louis Cardinals ⇄ San Diego Padres",
+      "liga": "USA. USA. MLB",
+      "search_keyword": "Padres",
+      "mercado": "TO(0.5)",
+      "cuota": 2.4,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778212308501,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778212308501,
+    "inicio_analisis": 1778212308695.6938,
+    "fin_analisis": 1778212312543.9795,
+    "duracion_ms": 3848
+  }
+}

@@ -166,6 +166,7 @@ function renderReserved() {
 }
 
 let highlightRules: Array<{ casas: string[], deporte: string }> = []
+let analyzedIds: Set<string> = new Set()
 async function loadHighlightRules() {
   try {
     const res = await fetch('/highlight_rules.json')
@@ -370,7 +371,11 @@ function buildCard(item: Item, isReserved: boolean = false): HTMLElement {
   }
 
   if (isHighlighted) {
-    card.classList.add('highlighted-card')
+    if (item.id_oportunidad && analyzedIds.has(item.id_oportunidad)) {
+      card.classList.add('analyzed-card')
+    } else {
+      card.classList.add('highlighted-card')
+    }
   }
 
   const head = document.createElement('div')
@@ -541,6 +546,8 @@ function updateBadge() {
 }
 
 const btnPauseStudy = document.getElementById('btn-pause-study') as HTMLButtonElement;
+const btnAutoMode = document.getElementById('btn-auto-mode') as HTMLButtonElement;
+const btnResetStats = document.getElementById('btn-reset-stats') as HTMLButtonElement;
 const btnResults = document.getElementById('btn-results') as HTMLButtonElement;
 const resultsModal = document.getElementById('results-modal') as HTMLDialogElement;
 const btnCloseModal = document.getElementById('btn-close-modal') as HTMLButtonElement;
@@ -734,6 +741,20 @@ btnPauseStudy.onclick = () => {
   }
 };
 
+btnAutoMode.onclick = () => {
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ action: 'toggle_auto_mode' }));
+  }
+};
+
+if (btnResetStats) {
+  btnResetStats.onclick = () => {
+    if (ws && ws.readyState === WebSocket.OPEN) {
+      ws.send(JSON.stringify({ action: 'reset_stats' }));
+    }
+  };
+}
+
 btnResults.onclick = () => {
   if (ws && ws.readyState === WebSocket.OPEN) {
     ws.send(JSON.stringify({ action: 'get_results' }));
@@ -864,6 +885,14 @@ function connect() {
           btnPauseStudy.textContent = 'Pausar Estudio';
           btnPauseStudy.style.background = '#b91c1c'; // red
         }
+      } else if (p.type === 'auto_mode_status') {
+        if (p.auto_mode) {
+          btnAutoMode.textContent = '🤖 Auto ON';
+          btnAutoMode.style.background = '#059669'; // green
+        } else {
+          btnAutoMode.textContent = '🖐️ Manual';
+          btnAutoMode.style.background = '#6b7280'; // gray
+        }
       } else if (p.type === 'study_results') {
         renderResults(p.data);
       } else if (p.type === 'study_error') {
@@ -875,6 +904,43 @@ function connect() {
           reservedItems.unshift(p.item);
           localStorage.setItem('tmoney_reserved', JSON.stringify(reservedItems));
           renderReserved();
+        }
+      } else if (p.type === 'remove_reserve') {
+        const removeId = p.id_oportunidad;
+        if (removeId) {
+          analyzedIds.add(removeId);
+          reservedItems = reservedItems.filter(i => i.id_oportunidad !== removeId);
+          localStorage.setItem('tmoney_reserved', JSON.stringify(reservedItems));
+          renderReserved();
+          // Re-renderizar live para actualizar el color del card analizado
+          reconcileSection('live');
+          logDebug(`Removed from reserved (analyzed): ${removeId}`);
+        }
+      } else if (p.type === 'analysis_stats') {
+        const s = p.stats;
+        const elTotal = document.getElementById('stat-total');
+        const elCoinc = document.getElementById('stat-coincidieron');
+        const elNoCoinc = document.getElementById('stat-no-coincidieron');
+        const elErr = document.getElementById('stat-errores');
+        if (elTotal) elTotal.textContent = String(s.total || 0);
+        if (elCoinc) elCoinc.textContent = String(s.coincidieron || 0);
+        if (elNoCoinc) elNoCoinc.textContent = String(s.no_coincidieron || 0);
+        if (elErr) elErr.textContent = String(s.errores || 0);
+        // Si es un reset (total=0), limpiar IDs analizados
+        if (s.total === 0 && s.coincidieron === 0) {
+          analyzedIds.clear();
+          reconcileSection('live');
+        }
+        // Si viene con lista de IDs analizados, actualizar el set
+        if (s.analyzed_ids) {
+          for (const id of s.analyzed_ids) analyzedIds.add(id);
+          reconcileSection('live');
+        }
+      } else if (p.type === 'analyzed_ids') {
+        // Recibir lista completa de IDs ya analizados (al conectar)
+        if (p.ids && Array.isArray(p.ids)) {
+          for (const id of p.ids) analyzedIds.add(id);
+          reconcileSection('live');
         }
       } else if (p.items !== undefined) {
         if (p.channel === 'live') {

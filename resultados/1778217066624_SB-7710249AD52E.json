@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-7710249AD52E",
+  "status": "ERROR",
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[placeholder*='Buscar']\").first\n    - locator resolved to <input value=\"\" id=\"search\" type=\"search\" role=\"search\" maxlength=\"50\" autocomplete=\"off\" aria-label=\"Buscar\" placeholder=\"Buscar\" data-gtm-form-interact-field-id=\"3\" class=\"searchInput-MMC_sNe7Kh searchBg-LWBy0FuWi_\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+  "oportunidad": {
+    "id_oportunidad": "SB-7710249AD52E",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.25,
+    "tiempo": "4 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Shiho Tsujioka - Rina Saigo",
+      "liga": "ITF. ITF 35. Women. Fukuoka. Carpet. Japan",
+      "search_keyword": "Tsujioka",
+      "mercado": "TU(19.5)",
+      "cuota": 2.01,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Tsujioka, Shiho - Saigo, Rina",
+      "liga": "ITF Women Fukuoka - QF",
+      "search_keyword": "Tsujioka",
+      "mercado": "TO(19.5)",
+      "cuota": 2.0,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778217036514,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778217036514,
+    "inicio_analisis": 1778217036551.9697,
+    "fin_analisis": 1778217066624.232,
+    "duracion_ms": 30072
+  }
+}

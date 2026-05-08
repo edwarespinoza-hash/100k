@@ -70,6 +70,37 @@ async def ws_handler(websocket):
             "type": "study_status",
             "is_paused": getattr(study_extractor, 'is_paused', False)
         }))
+        # Enviar estado actual del modo automático
+        auto_path = Path("d:/100k/auto_mode.json")
+        try:
+            auto_mode = False
+            if auto_path.exists():
+                auto_mode = json.loads(auto_path.read_text(encoding="utf-8")).get("auto_mode", False)
+            await websocket.send(json.dumps({
+                "type": "auto_mode_status",
+                "auto_mode": auto_mode
+            }))
+        except Exception:
+            pass
+        # Enviar IDs ya analizados (para marcar en rojo en el frontend)
+        try:
+            analyzed = []
+            if RESULTADOS_DIR.exists():
+                for fp in RESULTADOS_DIR.glob("*.json"):
+                    try:
+                        d = json.loads(fp.read_text(encoding="utf-8"))
+                        aid = d.get("id_oportunidad")
+                        if aid:
+                            analyzed.append(aid)
+                    except Exception:
+                        pass
+            if analyzed:
+                await websocket.send(json.dumps({
+                    "type": "analyzed_ids",
+                    "ids": analyzed
+                }))
+        except Exception:
+            pass
         async for message in websocket:
             try:
                 data = json.loads(message)
@@ -158,6 +189,36 @@ async def ws_handler(websocket):
                         "is_paused": study_extractor.is_paused
                     })
                     log(f"[STUDY] Estudio pausado: {study_extractor.is_paused}")
+                elif data.get("action") == "toggle_auto_mode":
+                    auto_path = Path("d:/100k/auto_mode.json")
+                    try:
+                        current = False
+                        if auto_path.exists():
+                            current = json.loads(auto_path.read_text(encoding="utf-8")).get("auto_mode", False)
+                        new_val = not current
+                        auto_path.write_text(json.dumps({"auto_mode": new_val}), encoding="utf-8")
+                        await broadcast({
+                            "type": "auto_mode_status",
+                            "auto_mode": new_val
+                        })
+                        log(f"[AUTO] Modo automático: {'ACTIVADO' if new_val else 'DESACTIVADO'}")
+                    except Exception as e:
+                        log(f"[AUTO] Error toggling auto mode: {e}")
+                elif data.get("action") == "reset_stats":
+                    try:
+                        import shutil
+                        res_dir = Path("d:/100k/resultados")
+                        if res_dir.exists():
+                            shutil.rmtree(res_dir)
+                        res_dir.mkdir(parents=True, exist_ok=True)
+                        _result_processed.clear()
+                        await broadcast({
+                            "type": "analysis_stats",
+                            "stats": {"total": 0, "errores": 0, "coincidieron": 0, "no_coincidieron": 0}
+                        })
+                        log("[STATS] Contadores reiniciados y carpeta resultados/ limpiada.")
+                    except Exception as e:
+                        log(f"[STATS] Error reiniciando stats: {e}")
                 elif data.get("action") == "get_results":
                     import study_extractor
                     if not getattr(study_extractor, 'is_paused', False):
@@ -180,6 +241,154 @@ async def ws_handler(websocket):
         log(traceback.format_exc())
     finally:
         connected_clients.discard(websocket)
+
+# ── Modo automático ───────────────────────────────────────────────────
+AUTO_MODE_FILE = Path("auto_mode.json")
+HIGHLIGHT_FILE = Path("raw_viewer/public/highlight_rules.json")
+MAX_QUEUE_AUTO = 6
+
+def is_auto_mode() -> bool:
+    try:
+        if AUTO_MODE_FILE.exists():
+            return json.loads(AUTO_MODE_FILE.read_text(encoding="utf-8")).get("auto_mode", False)
+    except Exception:
+        pass
+    return False
+
+def load_highlight_rules() -> list[dict]:
+    try:
+        if HIGHLIGHT_FILE.exists():
+            return json.loads(HIGHLIGHT_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    return []
+
+def opp_matches_highlight(opp: dict) -> bool:
+    rules = load_highlight_rules()
+    if not rules:
+        return False
+    deporte = opp.get("deporte", "").lower()
+    bookies = set()
+    for leg_key in ("leg_1", "leg_2"):
+        leg = opp.get(leg_key, {})
+        bookie = leg.get("bookie", "").lower()
+        if bookie:
+            bookies.add(bookie)
+    for rule in rules:
+        rule_sport = rule.get("deporte", "").lower()
+        rule_casas = [c.lower() for c in rule.get("casas", [])]
+        if deporte == rule_sport and all(c in bookies for c in rule_casas):
+            return True
+    return False
+
+def norm_to_frontend_item(opp: dict) -> dict:
+    """Convierte un evento normalizado al formato que espera el frontend (force_reserve)."""
+    leg1 = opp.get("leg_1", {})
+    leg2 = opp.get("leg_2", {})
+    profit = opp.get("profit_esperado", 0)
+    return {
+        "id_oportunidad": opp.get("id_oportunidad", ""),
+        "header": {
+            "id": opp.get("id_oportunidad", ""),
+            "sportName": opp.get("deporte", ""),
+            "percent": f"{profit}%",
+            "percent_color": "green" if profit > 0 else "grey",
+            "time": opp.get("tiempo", "—"),
+            "channel": opp.get("canal", "live"),
+        },
+        "sections": [
+            {
+                "book_name": leg1.get("bookie", "").upper(),
+                "event_name": leg1.get("evento", ""),
+                "league_name": leg1.get("liga", ""),
+                "market": leg1.get("mercado", ""),
+                "odds": leg1.get("cuota", 0),
+                "arrowClass": leg1.get("direccion_cuota", "up"),
+            },
+            {
+                "book_name": leg2.get("bookie", "").upper(),
+                "event_name": leg2.get("evento", ""),
+                "league_name": leg2.get("liga", ""),
+                "market": leg2.get("mercado", ""),
+                "odds": leg2.get("cuota", 0),
+                "arrowClass": leg2.get("direccion_cuota", "down"),
+            },
+        ]
+    }
+
+async def auto_scanner():
+    """
+    Escanea normalized_events.jsonl cada 2s en modo automático.
+    Agrega oportunidades resaltadas a 'EN ANÁLISIS' (force_reserve)
+    y las encola en analysis_queue.jsonl para execution_brain.
+    """
+    log("[AUTO] Escáner automático iniciado.")
+    processed_ids: set[str] = set()
+
+    while True:
+        await asyncio.sleep(2)
+
+        if not is_auto_mode():
+            continue
+
+        if not EXPORT_FILE.exists():
+            continue
+
+        try:
+            lines = EXPORT_FILE.read_text(encoding="utf-8").splitlines()
+        except Exception:
+            continue
+
+        added = 0
+        for line in reversed(lines):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                opp = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+
+            opp_id = opp.get("id_oportunidad", "")
+            if not opp_id or opp_id in processed_ids:
+                continue
+
+            # Verificar si coincide con las reglas de resaltado
+            if not opp_matches_highlight(opp):
+                continue
+
+            # Verificar que tenga leg de Pinnacle
+            has_pinnacle = False
+            for leg_key in ("leg_1", "leg_2"):
+                leg = opp.get(leg_key, {})
+                if "pinnacle" in leg.get("bookie", "").lower():
+                    has_pinnacle = True
+                    break
+            if not has_pinnacle:
+                continue
+
+            # Convertir al formato del frontend y enviar force_reserve
+            frontend_item = norm_to_frontend_item(opp)
+            await broadcast({
+                "type": "force_reserve",
+                "item": frontend_item
+            })
+
+            # Encolar para execution_brain
+            opp["click_ts"] = int(time.time() * 1000)
+            opp["auto_enqueued"] = True
+            with open("analysis_queue.jsonl", "a", encoding="utf-8") as f:
+                f.write(json.dumps(opp, ensure_ascii=False, default=str) + "\n")
+
+            processed_ids.add(opp_id)
+            log(f"[AUTO] ✓ {opp_id} ({opp.get('deporte','')}) → EN ANÁLISIS + cola")
+            added += 1
+
+            if added >= MAX_QUEUE_AUTO:
+                break
+
+        if added > 0:
+            log(f"[AUTO] {added} oportunidades agregadas automáticamente.")
 
 async def broadcast(data: dict):
     if not connected_clients:
@@ -443,6 +652,79 @@ async def playwright_loop():
 
             await asyncio.sleep(5)
 
+# ── Result watcher: monitorea resultados y envía remove_reserve + stats ─
+RESULTADOS_DIR = Path("resultados")
+_result_processed: set[str] = set()
+
+def _calc_stats() -> dict:
+    """Calcula estadísticas desde los archivos en resultados/."""
+    stats = {"total": 0, "errores": 0, "coincidieron": 0, "no_coincidieron": 0}
+    try:
+        if not RESULTADOS_DIR.exists():
+            return stats
+        for fp in RESULTADOS_DIR.glob("*.json"):
+            try:
+                data = json.loads(fp.read_text(encoding="utf-8"))
+                stats["total"] += 1
+                st = data.get("status", "")
+                if st == "ERROR":
+                    stats["errores"] += 1
+                elif st == "COINCIDIO":
+                    stats["coincidieron"] += 1
+                elif st == "NO_COINCIDIO":
+                    stats["no_coincidieron"] += 1
+            except Exception:
+                pass
+    except Exception:
+        pass
+    return stats
+
+async def result_watcher():
+    """
+    Monitorea la carpeta resultados/ cada 1s.
+    Cuando aparece un nuevo resultado:
+    1. Envía 'remove_reserve' al frontend para sacarlo de EN ANÁLISIS
+    2. Calcula y envía estadísticas actualizadas
+    """
+    log("[RESULTS] Watcher de resultados iniciado.")
+    RESULTADOS_DIR.mkdir(parents=True, exist_ok=True)
+
+    while True:
+        await asyncio.sleep(1)
+        try:
+            new_results = []
+            for fp in RESULTADOS_DIR.glob("*.json"):
+                if fp.name not in _result_processed:
+                    _result_processed.add(fp.name)
+                    try:
+                        data = json.loads(fp.read_text(encoding="utf-8"))
+                        new_results.append(data)
+                    except Exception:
+                        pass
+
+            for data in new_results:
+                id_op = data.get("id_oportunidad", "")
+                status = data.get("status", "UNKNOWN")
+                log(f"[RESULTS] Completado: {id_op} → {status}")
+
+                # Enviar remove_reserve al frontend
+                if id_op:
+                    await broadcast({
+                        "type": "remove_reserve",
+                        "id_oportunidad": id_op
+                    })
+
+            # Si hubo nuevos resultados, enviar stats actualizadas
+            if new_results:
+                stats = _calc_stats()
+                await broadcast({
+                    "type": "analysis_stats",
+                    "stats": stats
+                })
+                log(f"[RESULTS] Stats: {stats}")
+        except Exception as e:
+            log(f"[RESULTS] Error en watcher: {e}")
+
 # ── Main ──────────────────────────────────────────────────────────────
 async def main():
     global frame_queue
@@ -450,7 +732,7 @@ async def main():
 
     async with websockets.serve(ws_handler, "localhost", 8765):
         log("[WS] Feed en ws://localhost:8765")
-        await asyncio.gather(queue_worker(), playwright_loop())
+        await asyncio.gather(queue_worker(), auto_scanner(), result_watcher(), playwright_loop())
 
 if __name__ == "__main__":
     try:

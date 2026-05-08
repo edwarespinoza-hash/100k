@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-4A76F3B9B241",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-4A76F3B9B241",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.08,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Ryser, Valentina - Ohashi, Remika",
+      "liga": "ITF Women Fukuoka - QF",
+      "search_keyword": "Valentina",
+      "mercado": "AH2(1.5) - Sets",
+      "cuota": 7.29,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Valentina Ryser - Remika Ohashi",
+      "liga": "ITF. ITF 35. Women. Fukuoka. Carpet. Japan",
+      "search_keyword": "Valentina",
+      "mercado": "AH1(-1.5) - Sets",
+      "cuota": 1.16,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778216264395,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778216264395,
+    "inicio_analisis": 1778216264556.3118,
+    "fin_analisis": 1778216269899.6995,
+    "duracion_ms": 5343
+  }
+}

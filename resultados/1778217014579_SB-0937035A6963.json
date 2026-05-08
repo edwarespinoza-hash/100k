@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-0937035A6963",
+  "status": "ERROR",
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[placeholder*='Buscar']\").first\n    - locator resolved to <input value=\"\" id=\"search\" type=\"search\" role=\"search\" maxlength=\"50\" autocomplete=\"off\" aria-label=\"Buscar\" placeholder=\"Buscar\" data-gtm-form-interact-field-id=\"3\" class=\"searchInput-MMC_sNe7Kh searchBg-LWBy0FuWi_\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div data-veil=\"true\" class=\"modalContainer-WD11ZCN8ya\">…</div> from <div id=\"modal\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+  "oportunidad": {
+    "id_oportunidad": "SB-0937035A6963",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.58,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Ryser, Valentina - Ohashi, Remika",
+      "liga": "ITF Women Fukuoka - QF",
+      "search_keyword": "Valentina",
+      "mercado": "TO(16.5)",
+      "cuota": 1.82,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Valentina Ryser - Remika Ohashi",
+      "liga": "ITF. ITF 35. Women. Fukuoka. Carpet. Japan",
+      "search_keyword": "Valentina",
+      "mercado": "TU(16.5)",
+      "cuota": 2.25,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778216953107,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778216953107,
+    "inicio_analisis": 1778216984497.3645,
+    "fin_analisis": 1778217014579.7617,
+    "duracion_ms": 30082
+  }
+}

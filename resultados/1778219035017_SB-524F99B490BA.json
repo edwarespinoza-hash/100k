@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-524F99B490BA",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-524F99B490BA",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.78,
+    "tiempo": "5 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Kinoshita, Hayu - Liang, En-Shuo",
+      "liga": "WTA 125K Jiujiang - QF",
+      "search_keyword": "Kinoshita",
+      "mercado": "AH1(2.5)",
+      "cuota": 1.81,
+      "direccion_cuota": "stable"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Hayu Kinoshita - En Shuo Liang",
+      "liga": "WTA. WTA 125. Jiujiang. Hard. China",
+      "search_keyword": "Kinoshita",
+      "mercado": "AH2(-2.5)",
+      "cuota": 2.28,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778219022216,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778219022216,
+    "inicio_analisis": 1778219031127.6125,
+    "fin_analisis": 1778219035017.7642,
+    "duracion_ms": 3890
+  }
+}

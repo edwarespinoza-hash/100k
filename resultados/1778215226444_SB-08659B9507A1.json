@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-08659B9507A1",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-08659B9507A1",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.55,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Kumasaka, Takuya - Hewitt, Cruz",
+      "liga": "ITF Men Nakhon Pathom - QF",
+      "search_keyword": "Kumasaka",
+      "mercado": "AH1(-3.5)",
+      "cuota": 1.36,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Takuya Kumasaka - Cruz Hewitt",
+      "liga": "ITF. ITF 25. Nakhon Pathom. Hard. Thailand",
+      "search_keyword": "Kumasaka",
+      "mercado": "AH2(3.5)",
+      "cuota": 3.85,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778215215277,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778215215277,
+    "inicio_analisis": 1778215223380.7617,
+    "fin_analisis": 1778215226444.3618,
+    "duracion_ms": 3063
+  }
+}

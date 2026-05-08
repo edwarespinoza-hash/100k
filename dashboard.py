@@ -178,6 +178,50 @@ with c4:
 
 st.markdown("<br>", unsafe_allow_html=True)
 
+# ── Toggle Modo Manual / Automático ──────────────────────────────────────────
+AUTO_MODE_FILE = Path("auto_mode.json")
+
+def get_auto_mode() -> bool:
+    try:
+        if AUTO_MODE_FILE.exists():
+            return json.loads(AUTO_MODE_FILE.read_text(encoding="utf-8")).get("auto_mode", False)
+    except Exception:
+        pass
+    return False
+
+def set_auto_mode(val: bool):
+    AUTO_MODE_FILE.write_text(json.dumps({"auto_mode": val}), encoding="utf-8")
+
+current_mode = get_auto_mode()
+
+# Status badge HTML
+if current_mode:
+    status_html = """
+    <div style="background:linear-gradient(135deg,#065f46,#047857);border:2px solid #10d97e;
+                border-radius:10px;padding:12px 20px;text-align:center;margin-bottom:10px">
+        <span style="font-size:1.2rem;font-weight:700;color:#10d97e">🤖 MODO AUTOMÁTICO ACTIVADO</span><br>
+        <span style="font-size:0.75rem;color:#6ee7b7">Escaneando oportunidades resaltadas automáticamente</span>
+    </div>"""
+else:
+    status_html = """
+    <div style="background:linear-gradient(135deg,#1e2a4a,#1a1f35);border:2px solid #3b4f7a;
+                border-radius:10px;padding:12px 20px;text-align:center;margin-bottom:10px">
+        <span style="font-size:1.2rem;font-weight:700;color:#94a3b8">🖐️ MODO MANUAL</span><br>
+        <span style="font-size:0.75rem;color:#64748b">Haz clic en oportunidades manualmente desde la tabla</span>
+    </div>"""
+
+st.markdown(status_html, unsafe_allow_html=True)
+
+mode_col1, mode_col2, mode_col3 = st.columns([1, 2, 1])
+with mode_col2:
+    btn_label = "⚙️ Cambiar a MODO MANUAL" if current_mode else "⚙️ Cambiar a MODO AUTOMÁTICO"
+    if st.button(btn_label, key="auto_toggle", use_container_width=True,
+                 help="Alterna entre modo manual y automático"):
+        set_auto_mode(not current_mode)
+        st.rerun()
+
+st.markdown("<br>", unsafe_allow_html=True)
+
 # ── Tabla de eventos ──────────────────────────────────────────────────────────
 if not events:
     st.info("⏳ Esperando frames... Asegúrate de que `ws_interceptor.py` y `normalizer.py` están corriendo.")

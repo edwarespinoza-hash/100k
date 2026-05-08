@@ -5,7 +5,9 @@ execution_brain.py — Cerebro de Ejecución (Fase 1: Radar Pinnacle)
 · Garantiza ejecutar cada id_oportunidad UNA SOLA VEZ
 · Se conecta al perfil AdsPower k1c4bb9v ya abierto (/api/v1/browser/active)
 · Mapea pestañas, trae Pinnacle al frente e inyecta el search_keyword
-· Handoff point tras Enter, esperando hardware (Arduino)
+· Modo automático: filtra oportunidades por deportes/casas resaltadas
+· Cola máxima de 6 oportunidades, procesamiento secuencial
+· Almacena resultados en carpeta resultados/
 """
 
 import asyncio
@@ -23,6 +25,11 @@ PROFILE_ID      = "k1c4bb9v"
 ADSPOWER_ACTIVE = f"http://local.adspower.net:50325/api/v1/browser/active?user_id={PROFILE_ID}"
 QUEUE_FILE      = Path("analysis_queue.jsonl")
 SIGNAL_INTERVAL = 0.3   # segundos entre checks de mtime (muy ligero)
+AUTO_MODE_FILE  = Path("auto_mode.json")
+HIGHLIGHT_FILE  = Path("raw_viewer/public/highlight_rules.json")
+NORM_FILE       = Path("normalized_events.jsonl")
+RESULTADOS_DIR  = Path("resultados")
+MAX_QUEUE       = 6
 
 # ── Logging ───────────────────────────────────────────────────────────
 def log(msg: str):
@@ -33,6 +40,74 @@ if sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
+
+# ── Modo automático ───────────────────────────────────────────────────
+def is_auto_mode() -> bool:
+    """Lee el flag de modo automático desde auto_mode.json."""
+    try:
+        if AUTO_MODE_FILE.exists():
+            data = json.loads(AUTO_MODE_FILE.read_text(encoding="utf-8"))
+            return data.get("auto_mode", False)
+    except Exception:
+        pass
+    return False
+
+def load_highlight_rules() -> list[dict]:
+    """Carga las reglas de resaltado desde highlight_rules.json."""
+    try:
+        if HIGHLIGHT_FILE.exists():
+            return json.loads(HIGHLIGHT_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    return []
+
+def opp_matches_highlight(opp: dict) -> bool:
+    """Verifica si una oportunidad coincide con las reglas de resaltado."""
+    rules = load_highlight_rules()
+    if not rules:
+        return False
+
+    deporte = opp.get("deporte", "").lower()
+    bookies = set()
+    for leg_key in ("leg_1", "leg_2"):
+        leg = opp.get(leg_key, {})
+        bookie = leg.get("bookie", "").lower()
+        if bookie:
+            bookies.add(bookie)
+
+    for rule in rules:
+        rule_sport = rule.get("deporte", "").lower()
+        rule_casas = [c.lower() for c in rule.get("casas", [])]
+        if deporte == rule_sport and all(c in bookies for c in rule_casas):
+            return True
+    return False
+
+# ── Resultados ────────────────────────────────────────────────────────
+def save_result(opp: dict, status: str, error: str = None, started_at: float = None):
+    """Guarda el resultado de una ejecución en la carpeta resultados/."""
+    try:
+        RESULTADOS_DIR.mkdir(parents=True, exist_ok=True)
+        id_op = opp.get("id_oportunidad", "UNKNOWN")
+        ts = int(time.time() * 1000)
+        filename = f"{ts}_{id_op}.json"
+        filepath = RESULTADOS_DIR / filename
+
+        result = {
+            "id_oportunidad": id_op,
+            "status": status,  # "COINCIDIO", "NO_COINCIDIO", "ERROR"
+            "error": error,
+            "oportunidad": opp,
+            "timestamps": {
+                "encolado": opp.get("click_ts"),
+                "inicio_analisis": started_at,
+                "fin_analisis": time.time() * 1000,
+                "duracion_ms": int((time.time() * 1000) - started_at) if started_at else None,
+            }
+        }
+        filepath.write_text(json.dumps(result, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+        log(f"[RESULTADO] {status} → {filename}")
+    except Exception as e:
+        log(f"[RESULTADO] Error guardando resultado: {e}")
 
 # ── Conexión AdsPower (navegador ya abierto) ─────────────────────────
 async def get_adspower_ws() -> str:
@@ -115,11 +190,98 @@ def read_all_opportunities() -> list[dict]:
             pass
     return opps
 
+# ── Auto-enqueue ──────────────────────────────────────────────────────
+async def auto_scanner(get_pages):
+    """
+    En modo automático: escanea normalized_events.jsonl buscando
+    oportunidades que coincidan con las reglas de resaltado.
+    Agrega hasta MAX_QUEUE oportunidades a la cola.
+    """
+    log("[AUTO] Escáner automático iniciado.")
+
+    processed_ids = set()
+
+    while True:
+        await asyncio.sleep(2)  # Escanear cada 2 segundos
+
+        if not is_auto_mode():
+            continue
+
+        # Leer cola actual para saber cuántos hay pendientes
+        queue_opps = read_all_opportunities()
+        pending = [o for o in queue_opps if not o.get("_processed")]
+        available_slots = MAX_QUEUE - len(pending)
+
+        if available_slots <= 0:
+            continue
+
+        # Leer eventos normalizados
+        if not NORM_FILE.exists():
+            continue
+
+        try:
+            lines = NORM_FILE.read_text(encoding="utf-8").splitlines()
+        except Exception:
+            continue
+
+        added = 0
+        for line in reversed(lines):  # Los más recientes primero
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                opp = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+
+            # Verificar si ya fue procesado
+            opp_id = opp.get("id_oportunidad", "")
+            if opp_id in processed_ids:
+                continue
+
+            # Verificar si ya está en la cola
+            if any(o.get("id_oportunidad") == opp_id for o in queue_opps):
+                processed_ids.add(opp_id)
+                continue
+
+            # Verificar si coincide con las reglas de resaltado
+            if not opp_matches_highlight(opp):
+                continue
+
+            # Verificar que tenga leg de Pinnacle
+            has_pinnacle = False
+            for leg_key in ("leg_1", "leg_2"):
+                leg = opp.get(leg_key, {})
+                if "pinnacle" in leg.get("bookie", "").lower():
+                    has_pinnacle = True
+                    break
+
+            if not has_pinnacle:
+                continue
+
+            # Agregar a la cola con timestamp
+            opp["click_ts"] = int(time.time() * 1000)
+            opp["auto_enqueued"] = True
+            with open(QUEUE_FILE, "a", encoding="utf-8") as f:
+                f.write(json.dumps(opp, ensure_ascii=False, default=str) + "\n")
+
+            processed_ids.add(opp_id)
+            log(f"[AUTO] ✓ Oportunidad {opp_id} ({opp.get('deporte','')}) agregada automáticamente")
+            queue_opps.append(opp)
+            added += 1
+
+            if added >= available_slots:
+                break
+
+        if added > 0:
+            log(f"[AUTO] {added} oportunidades agregadas. Cola: {len(queue_opps)}/{MAX_QUEUE}")
+
 # ── Monitor de Cola — basado en mtime (como un "signal") ─────────────
 async def queue_monitor(get_pages):
     """
     Reacciona SOLO cuando el archivo cambia (mtime).
     Procesa cada nueva línea añadida al archivo, permitiendo repetir IDs.
+    En modo automático, también escanea oportunidades resaltadas.
     """
     last_line_count: int = 0
     last_mtime: float = 0.0
@@ -149,12 +311,19 @@ async def queue_monitor(get_pages):
         else:
             log(f"[QUEUE] Bootstrap: {last_line_count} oportunidades pre-existentes ignoradas.")
 
-    log(f"[SIGNAL] Escuchando cambios en '{QUEUE_FILE}' ...")
+    mode_str = "AUTOMÁTICO" if is_auto_mode() else "MANUAL"
+    log(f"[SIGNAL] Escuchando cambios en '{QUEUE_FILE}' ... (modo: {mode_str})")
+
+    # Lanzar auto-scanner en paralelo
+    auto_task = asyncio.create_task(auto_scanner(get_pages))
 
     while True:
         await asyncio.sleep(SIGNAL_INTERVAL)
 
         try:
+            # Log del modo actual si cambió
+            current_auto = is_auto_mode()
+            
             if not QUEUE_FILE.exists():
                 continue
 
@@ -185,9 +354,10 @@ async def queue_monitor(get_pages):
             for opp in new_opps:
                 id_op = opp.get("id_oportunidad", "UNKNOWN")
                 click_ts = opp.get("click_ts")
+                started_at = time.time() * 1000
                 
                 if click_ts:
-                    latency_ms = int((time.time() * 1000) - click_ts)
+                    latency_ms = int(started_at - click_ts)
                     log(f"[LATENCY] Brain inició procesamiento en {latency_ms}ms desde el clic en UI")
 
                 log(f"[QUEUE] ✦ Nueva oportunidad: {id_op} "
@@ -203,6 +373,7 @@ async def queue_monitor(get_pages):
 
                 if not leg_pinnacle:
                     log(f"[QUEUE] ℹ  {id_op} sin leg de Pinnacle — saltando.")
+                    save_result(opp, "NO_COINCIDIO", "Sin leg de Pinnacle", started_at)
                     continue
 
                 keyword = leg_pinnacle.get("search_keyword", "")
@@ -218,18 +389,26 @@ async def queue_monitor(get_pages):
 
                 if "pinnacle" not in bookie_pages:
                     log("[QUEUE] ⚠ No hay pestaña de Pinnacle abierta en AdsPower.")
+                    save_result(opp, "ERROR", "No hay pestaña de Pinnacle", started_at)
                     continue
 
                 # Fase 1: Encontrar y abrir el evento en Pinnacle
                 pinnacle_executor = PinnacleExecutor(bookie_pages["pinnacle"])
-                nav_success = await pinnacle_executor.execute(opp)
+                try:
+                    nav_success = await pinnacle_executor.execute(opp)
+                except Exception as e:
+                    log(f"[QUEUE] Error ejecutando: {e}")
+                    save_result(opp, "ERROR", str(e), started_at)
+                    continue
                 
                 if nav_success:
-                    status = "OK (Evento abierto. Esperando nuevas reglas para selección de cuota)"
+                    status = "COINCIDIO"
+                    log(f"[QUEUE] ✓ Resultado para {id_op}: {status}")
                 else:
-                    status = "FALLO_RADAR (sin match o error de clic al evento)"
-                    
-                log(f"[QUEUE] Resultado final para {id_op}: {status}")
+                    status = "NO_COINCIDIO"
+                    log(f"[QUEUE] ✗ Resultado para {id_op}: {status}")
+
+                save_result(opp, status, started_at=started_at)
 
         except Exception as e:
             log(f"[ERROR] queue_monitor: {e}")
@@ -238,6 +417,7 @@ async def queue_monitor(get_pages):
 async def main():
     log("[BRAIN] Iniciando Cerebro de Ejecución...")
     log(f"[BRAIN] Perfil AdsPower: {PROFILE_ID}")
+    log(f"[BRAIN] Modo: {'AUTOMÁTICO' if is_auto_mode() else 'MANUAL'}")
 
     ws_endpoint = await get_adspower_ws()
 

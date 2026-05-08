@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-FF57E64ADACB",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-FF57E64ADACB",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.12,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Shiho Tsujioka - Rina Saigo",
+      "liga": "ITF. ITF 35. Women. Fukuoka. Carpet. Japan",
+      "search_keyword": "Tsujioka",
+      "mercado": "AH1(3.5)",
+      "cuota": 1.75,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Tsujioka, Shiho - Saigo, Rina",
+      "liga": "ITF Women Fukuoka - QF",
+      "search_keyword": "Tsujioka",
+      "mercado": "AH2(-3.5)",
+      "cuota": 2.34,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778213747203,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778213747203,
+    "inicio_analisis": 1778213747501.4414,
+    "fin_analisis": 1778213752397.274,
+    "duracion_ms": 4895
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-DF71EDFC61E5",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-DF71EDFC61E5",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.45,
+    "tiempo": "45 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Lizette Cabrera - Zhuoxuan Bai",
+      "liga": "WTA. WTA 125. Jiujiang. Hard. China",
+      "search_keyword": "Cabrera",
+      "mercado": "AH1(4.5)",
+      "cuota": 1.76,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Cabrera, Lizette - Bai, Zhuoxuan",
+      "liga": "WTA 125K Jiujiang - QF",
+      "search_keyword": "Cabrera",
+      "mercado": "AH2(-4.5)",
+      "cuota": 2.34,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778210697574,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778210697574,
+    "inicio_analisis": 1778210699998.245,
+    "fin_analisis": 1778210704064.9324,
+    "duracion_ms": 4066
+  }
+}

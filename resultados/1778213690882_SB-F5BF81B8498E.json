@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-F5BF81B8498E",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-F5BF81B8498E",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.2,
+    "tiempo": "4 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Toluca Women - Club America Women",
+      "liga": "Mexico - Liga MX Women",
+      "search_keyword": "Toluca",
+      "mercado": "TO(14.5) - Corners",
+      "cuota": 1.93,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Toluca(W) - Club America(W) (MEX)",
+      "liga": "Mexico. Women. Mexico. Liga MX",
+      "search_keyword": "Toluca",
+      "mercado": "TU(14.5) - Corners",
+      "cuota": 2.09,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778213686579,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778213686579,
+    "inicio_analisis": 1778213686597.9312,
+    "fin_analisis": 1778213690882.1326,
+    "duracion_ms": 4284
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-95C67FD6E748",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-95C67FD6E748",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.55,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Arifullina, Arina - Desai, Zeel",
+      "liga": "ITF Women Tumkur - QF",
+      "search_keyword": "Arifullina",
+      "mercado": "Team2 Win",
+      "cuota": 1.46,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Arina Arifullina - Zeel Desai",
+      "liga": "ITF. ITF 35. Women. Tumkur. Hard. India",
+      "search_keyword": "Arifullina",
+      "mercado": "Team1 Win",
+      "cuota": 3.25,
+      "direccion_cuota": "stable"
+    },
+    "click_ts": 1778215840051,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778215840051,
+    "inicio_analisis": 1778215840232.679,
+    "fin_analisis": 1778215844694.4775,
+    "duracion_ms": 4461
+  }
+}
