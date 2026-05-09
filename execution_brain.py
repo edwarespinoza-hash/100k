@@ -391,15 +391,18 @@ async def queue_monitor(get_pages):
                 leg_tinbet = None
                 for leg_key in ("leg_1", "leg_2"):
                     leg = opp.get(leg_key, {})
-                    bookie = leg.get("bookie", "").lower()
+                    bookie_raw = leg.get("bookie", "")
+                    bookie = bookie_raw.lower()
                     if bookie:
                         opp_bookies.add(bookie)
                     if "pinnacle" in bookie:
                         leg_pinnacle = leg
                     if "tinbet" in bookie:
                         leg_tinbet = leg
+                    log(f"[QUEUE] {leg_key}: bookie='{bookie_raw}' → '{bookie}'")
 
-                log(f"[QUEUE] Casas detectadas: {opp_bookies}")
+                has_tinbet = "tinbet" in opp_bookies
+                log(f"[QUEUE] Casas: {opp_bookies} | Tinbet={'SÍ' if has_tinbet else 'NO'} | Página Tinbet={'SÍ' if get_tinbet_page() else 'NO'}")
 
                 # ── Preparar tareas paralelas ──────────────────────────────
                 async def run_pinnacle():

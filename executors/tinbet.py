@@ -100,6 +100,58 @@ def _activate_os_window_by_class(title_substring: str, class_name: str = _CHROME
     user32.BringWindowToTop(hwnd)
     return True
 
+def _activate_any_window(title_substring: str) -> bool:
+    """
+    Fallback: busca CUALQUIER ventana visible con el título dado.
+    No filtra por clase de ventana.
+    """
+    SW_RESTORE = 9
+    found_hwnd = ctypes.c_void_p(0)
+    search_lower = title_substring.lower()
+
+    @ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.c_void_p, ctypes.c_void_p)
+    def enum_callback(hwnd, _lparam):
+        if not user32.IsWindowVisible(hwnd):
+            return True
+        length = user32.GetWindowTextLengthW(hwnd)
+        if length > 0:
+            buf = ctypes.create_unicode_buffer(length + 1)
+            user32.GetWindowTextW(hwnd, buf, length + 1)
+            if search_lower in buf.value.lower():
+                # Excluir Notepad y otras apps no-navegador
+                cls_buf = ctypes.create_unicode_buffer(256)
+                user32.GetClassNameW(hwnd, cls_buf, 256)
+                cls = cls_buf.value.lower()
+                if "notepad" in cls or "edit" in cls:
+                    return True  # skip
+                found_hwnd.value = hwnd
+                return False
+        return True
+
+    user32.EnumWindows(enum_callback, 0)
+
+    hwnd = found_hwnd.value
+    if not hwnd:
+        return False
+
+    user32.ShowWindow(hwnd, SW_RESTORE)
+    ctypes.windll.user32.Sleep(50)
+
+    fg_hwnd = user32.GetForegroundWindow()
+    fg_tid  = user32.GetWindowThreadProcessId(fg_hwnd, None)
+    cur_tid = kernel32.GetCurrentThreadId()
+
+    user32.AttachThreadInput(fg_tid, cur_tid, True)
+    user32.SetForegroundWindow(hwnd)
+    user32.BringWindowToTop(hwnd)
+    user32.AttachThreadInput(fg_tid, cur_tid, False)
+
+    user32.keybd_event(0x12, 0, 0, 0)
+    user32.keybd_event(0x12, 0, 2, 0)
+    user32.SetForegroundWindow(hwnd)
+    user32.BringWindowToTop(hwnd)
+    return True
+
 
 class TinbetExecutor:
     """
@@ -113,8 +165,9 @@ class TinbetExecutor:
     async def bring_to_front(self) -> bool:
         """
         Trae la pestaña de Tinbet al frente dentro del navegador
-        Y activa la ventana completa del SO (solo Chrome/Chromium).
-        Se ejecuta CADA VEZ que se procesa una oportunidad con tinbet.
+        Y activa la ventana completa del SO.
+        SIEMPRE fuerza la activación, nunca asume que ya está al frente.
+        Reintenta hasta 3 veces si falla.
         """
         try:
             # 0) Verificar que la página sigue abierta
@@ -124,7 +177,7 @@ class TinbetExecutor:
                 log("[TINBET] ⚠ Página de Tinbet ya no es válida.")
                 return False
 
-            # 1) Traer pestaña al frente dentro del navegador
+            # 1) Traer pestaña al frente dentro del navegador (siempre)
             try:
                 await self.page.bring_to_front()
             except Exception:
@@ -136,19 +189,31 @@ class TinbetExecutor:
             except Exception:
                 page_title = ""
 
-            # 3) Activar ventana del SO — SOLO ventanas Chrome (no Notepad, etc.)
-            #    Buscar por título de página primero, luego por "tinbet" genérico
-            activated = False
-            if page_title:
-                activated = _activate_os_window_by_class(page_title)
-            if not activated:
-                activated = _activate_os_window_by_class("tinbet")
+            log(f"[TINBET] Forzando activación — título: '{page_title[:60]}'")
 
-            if activated:
-                log(f"[TINBET] ✓ Ventana Chrome activada (título: '{page_title[:50]}')")
-            else:
-                log(f"[TINBET] ⚠ No se encontró ventana Chrome con tinbet.")
-            return activated
+            # 3) Intentar activar ventana del SO — hasta 3 intentos
+            for attempt in range(3):
+                # Estrategia A: Buscar ventana Chrome con el título de la página
+                if page_title and _activate_os_window_by_class(page_title):
+                    log(f"[TINBET] ✓ Ventana activada (intento {attempt+1}, por título)")
+                    return True
+
+                # Estrategia B: Buscar ventana Chrome con "tinbet" en el título
+                if _activate_os_window_by_class("tinbet"):
+                    log(f"[TINBET] ✓ Ventana activada (intento {attempt+1}, por 'tinbet')")
+                    return True
+
+                # Estrategia C: Fallback — buscar CUALQUIER ventana visible con "tinbet"
+                # (por si AdsPower usa una clase de ventana diferente)
+                if _activate_any_window("tinbet"):
+                    log(f"[TINBET] ✓ Ventana activada (intento {attempt+1}, fallback sin clase)")
+                    return True
+
+                log(f"[TINBET] Intento {attempt+1}/3 falló, reintentando...")
+                await asyncio.sleep(0.3)
+
+            log(f"[TINBET] ⚠ No se pudo activar ventana tras 3 intentos.")
+            return False
         except Exception as e:
             log(f"[TINBET] Error al traer ventana al frente: {e}")
             return False
