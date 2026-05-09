@@ -23,6 +23,11 @@ from playwright.async_api import async_playwright, Page
 # ── Configuración ─────────────────────────────────────────────────────
 PROFILE_ID      = "k1c4bb9v"
 ADSPOWER_ACTIVE = f"http://local.adspower.net:50325/api/v1/browser/active?user_id={PROFILE_ID}"
+
+# Perfil AdsPower de Tinbet (ventana independiente)
+TINBET_PROFILE_ID = "k1c5cpeo"
+ADSPOWER_TINBET   = f"http://local.adspower.net:50325/api/v1/browser/start?user_id={TINBET_PROFILE_ID}"
+
 QUEUE_FILE      = Path("analysis_queue.jsonl")
 SIGNAL_INTERVAL = 0.3   # segundos entre checks de mtime (muy ligero)
 AUTO_MODE_FILE  = Path("auto_mode.json")
@@ -111,7 +116,7 @@ def save_result(opp: dict, status: str, error: str = None, started_at: float = N
 
 # ── Conexión AdsPower (navegador ya abierto) ─────────────────────────
 async def get_adspower_ws() -> str:
-    """Obtiene el ws.puppeteer del perfil AdsPower activo."""
+    """Obtiene el ws.puppeteer del perfil AdsPower activo (Pinnacle/Tmoney)."""
     async with httpx.AsyncClient() as client:
         response = await client.get(ADSPOWER_ACTIVE)
         data = response.json()
@@ -124,6 +129,22 @@ async def get_adspower_ws() -> str:
 
     ws_endpoint = data["data"]["ws"]["puppeteer"]
     log(f"[ADS] Endpoint CDP obtenido: {ws_endpoint}")
+    return ws_endpoint
+
+async def get_tinbet_ws() -> str:
+    """Obtiene el ws.puppeteer del perfil AdsPower de Tinbet."""
+    async with httpx.AsyncClient() as client:
+        response = await client.get(ADSPOWER_TINBET)
+        data = response.json()
+
+    if data.get("code") != 0:
+        raise RuntimeError(
+            f"AdsPower Tinbet no disponible: {data.get('msg')} "
+            f"— ¿Está el perfil {TINBET_PROFILE_ID} abierto?"
+        )
+
+    ws_endpoint = data["data"]["ws"]["puppeteer"]
+    log(f"[ADS-TINBET] Endpoint CDP obtenido: {ws_endpoint}")
     return ws_endpoint
 
 # ── Tab Manager ───────────────────────────────────────────────────────
@@ -172,6 +193,7 @@ async def map_tabs(pages: list[Page]) -> dict[str, Page]:
     return bookie_pages
 
 from executors import PinnacleExecutor
+from executors.tinbet import TinbetExecutor
 
 
 # ── Leer todas las oportunidades del archivo ─────────────────────────
@@ -363,44 +385,87 @@ async def queue_monitor(get_pages):
                 log(f"[QUEUE] ✦ Nueva oportunidad: {id_op} "
                     f"| {opp.get('deporte','')} | profit: {opp.get('profit_esperado','')}%")
 
-                # Buscar la leg de Pinnacle
+                # ── Detectar casas de apuestas en la oportunidad ──────────
+                opp_bookies = set()
                 leg_pinnacle = None
+                leg_tinbet = None
                 for leg_key in ("leg_1", "leg_2"):
                     leg = opp.get(leg_key, {})
-                    if "pinnacle" in leg.get("bookie", "").lower():
+                    bookie = leg.get("bookie", "").lower()
+                    if bookie:
+                        opp_bookies.add(bookie)
+                    if "pinnacle" in bookie:
                         leg_pinnacle = leg
-                        break
+                    if "tinbet" in bookie:
+                        leg_tinbet = leg
 
-                if not leg_pinnacle:
-                    log(f"[QUEUE] ℹ  {id_op} sin leg de Pinnacle — saltando.")
-                    save_result(opp, "NO_COINCIDIO", "Sin leg de Pinnacle", started_at)
+                log(f"[QUEUE] Casas detectadas: {opp_bookies}")
+
+                # ── Preparar tareas paralelas ──────────────────────────────
+                async def run_pinnacle():
+                    """Ejecuta Pinnacle executor y retorna (success, error_msg)."""
+                    if not leg_pinnacle:
+                        return (False, "Sin leg de Pinnacle")
+
+                    keyword = leg_pinnacle.get("search_keyword", "")
+                    mercado = leg_pinnacle.get("mercado", "")
+                    log(f"[PINNACLE] keyword='{keyword}'  mercado='{mercado}'")
+
+                    pages = await get_pages()
+                    bookie_pages = await map_tabs(pages)
+
+                    if "pinnacle" not in bookie_pages:
+                        return (False, "No hay pestaña de Pinnacle")
+
+                    executor = PinnacleExecutor(bookie_pages["pinnacle"])
+                    try:
+                        nav_success = await executor.execute(opp)
+                        return (nav_success, None)
+                    except Exception as e:
+                        return (False, str(e))
+
+                async def run_tinbet():
+                    """Activa la ventana de Tinbet al frente."""
+                    if "tinbet" not in opp_bookies:
+                        return True
+                    tinbet_pg = get_tinbet_page()
+                    if not tinbet_pg:
+                        log("[TINBET] ⚠ No hay página de Tinbet conectada.")
+                        return False
+                    executor = TinbetExecutor(tinbet_pg)
+                    try:
+                        result = await executor.bring_to_front()
+                        return result
+                    except Exception as e:
+                        log(f"[TINBET] ⚠ Error: {e}")
+                        return False
+
+                # ── Ejecutar AMBOS en paralelo ─────────────────────────────
+                pinnacle_task = asyncio.create_task(run_pinnacle())
+                tinbet_task = asyncio.create_task(run_tinbet())
+
+                # Esperar ambos
+                pinnacle_result, _ = await asyncio.gather(
+                    pinnacle_task, tinbet_task,
+                    return_exceptions=True
+                )
+
+                # Procesar resultado de Pinnacle
+                if isinstance(pinnacle_result, Exception):
+                    log(f"[QUEUE] Error ejecutando Pinnacle: {pinnacle_result}")
+                    save_result(opp, "ERROR", str(pinnacle_result), started_at)
                     continue
 
-                keyword = leg_pinnacle.get("search_keyword", "")
-                mercado = leg_pinnacle.get("mercado", "")
-                log(f"[QUEUE] Pinnacle leg → keyword='{keyword}'  mercado='{mercado}'")
-
-                # Mapear pestañas frescas
-                log("[BRAIN] Evaluando pestañas abiertas en AdsPower...")
-                t0 = time.time()
-                pages = await get_pages()
-                bookie_pages = await map_tabs(pages)
-                log(f"[BRAIN] Pestañas mapeadas en {time.time() - t0:.2f}s")
-
-                if "pinnacle" not in bookie_pages:
-                    log("[QUEUE] ⚠ No hay pestaña de Pinnacle abierta en AdsPower.")
-                    save_result(opp, "ERROR", "No hay pestaña de Pinnacle", started_at)
+                nav_success, error_msg = pinnacle_result
+                if error_msg and not nav_success:
+                    if error_msg == "Sin leg de Pinnacle":
+                        log(f"[QUEUE] ℹ  {id_op} sin leg de Pinnacle — saltando.")
+                        save_result(opp, "NO_COINCIDIO", error_msg, started_at)
+                    else:
+                        log(f"[QUEUE] ⚠ {error_msg}")
+                        save_result(opp, "ERROR", error_msg, started_at)
                     continue
 
-                # Fase 1: Encontrar y abrir el evento en Pinnacle
-                pinnacle_executor = PinnacleExecutor(bookie_pages["pinnacle"])
-                try:
-                    nav_success = await pinnacle_executor.execute(opp)
-                except Exception as e:
-                    log(f"[QUEUE] Error ejecutando: {e}")
-                    save_result(opp, "ERROR", str(e), started_at)
-                    continue
-                
                 if nav_success:
                     status = "COINCIDIO"
                     log(f"[QUEUE] ✓ Resultado para {id_op}: {status}")
@@ -414,23 +479,64 @@ async def queue_monitor(get_pages):
             log(f"[ERROR] queue_monitor: {e}")
 
 # ── Main ──────────────────────────────────────────────────────────────
+_tinbet_page: Page | None = None
+
+def get_tinbet_page() -> Page | None:
+    """Retorna la página de Tinbet (si fue conectada)."""
+    return _tinbet_page
+
 async def main():
+    global _tinbet_page
     log("[BRAIN] Iniciando Cerebro de Ejecución...")
-    log(f"[BRAIN] Perfil AdsPower: {PROFILE_ID}")
+    log(f"[BRAIN] Perfil AdsPower (Pinnacle): {PROFILE_ID}")
+    log(f"[BRAIN] Perfil AdsPower (Tinbet):   {TINBET_PROFILE_ID}")
     log(f"[BRAIN] Modo: {'AUTOMÁTICO' if is_auto_mode() else 'MANUAL'}")
 
     ws_endpoint = await get_adspower_ws()
+
+    # Conectar a Tinbet (perfil independiente)
+    tinbet_page = None
+    try:
+        tinbet_ws = await get_tinbet_ws()
+    except Exception as e:
+        log(f"[BRAIN] ⚠ No se pudo conectar a Tinbet: {e}")
+        tinbet_ws = None
 
     # Pequeño retraso para no chocar con la conexión CDP de ws_interceptor.py
     await asyncio.sleep(2)
 
     async with async_playwright() as pw:
+        # ── Conectar al perfil principal (Pinnacle/Tmoney) ──────────
         browser = await pw.chromium.connect_over_cdp(ws_endpoint)
         context = browser.contexts[0]
 
-        log(f"[BRAIN] Conectado. Pestañas abiertas: {len(context.pages)}")
+        log(f"[BRAIN] Conectado (Pinnacle). Pestañas: {len(context.pages)}")
         for p in context.pages:
             log(f"         · {p.url}")
+
+        # ── Conectar al perfil de Tinbet ────────────────────────────
+        if tinbet_ws:
+            try:
+                tinbet_browser = await pw.chromium.connect_over_cdp(tinbet_ws)
+                tinbet_context = tinbet_browser.contexts[0]
+
+                log(f"[BRAIN] Conectado (Tinbet). Pestañas: {len(tinbet_context.pages)}")
+                for p in tinbet_context.pages:
+                    log(f"         · {p.url}")
+
+                # Buscar pestaña con "tinbet" en la URL
+                for p in tinbet_context.pages:
+                    if "tinbet" in p.url.lower():
+                        tinbet_page = p
+                        log(f"[BRAIN] ✓ Pestaña Tinbet encontrada: {p.url}")
+                        break
+
+                if not tinbet_page:
+                    log("[BRAIN] ⚠ No se encontró pestaña de Tinbet.")
+            except Exception as e:
+                log(f"[BRAIN] ⚠ Error conectando a Tinbet: {e}")
+
+        _tinbet_page = tinbet_page
 
         async def get_pages():
             return context.pages

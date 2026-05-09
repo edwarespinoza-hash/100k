@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-6A338B9FED48",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-6A338B9FED48",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.69,
+    "tiempo": "3 min",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Aparecidense GO - Brasiliense DF",
+      "liga": "Brazil - Serie D",
+      "search_keyword": "Aparecidense",
+      "mercado": "AH1(-1)",
+      "cuota": 2.47,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Aparecidense - Brasiliense FC Taguatinga",
+      "liga": "Brazil. Brazil. Seria D",
+      "search_keyword": "Aparecidense",
+      "mercado": "AH2(1)",
+      "cuota": 1.7,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778359100534
+  },
+  "timestamps": {
+    "encolado": 1778359100534,
+    "inicio_analisis": 1778359100827.6055,
+    "fin_analisis": 1778359105661.1365,
+    "duracion_ms": 4833
+  }
+}

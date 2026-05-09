@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-C15C160A369C",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-C15C160A369C",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.5,
+    "tiempo": "18 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Inter Bogota FC - Atletico Nacional Medellin",
+      "liga": "Colombia - Primera A",
+      "search_keyword": "Internacional",
+      "mercado": "TO(6) - Corners",
+      "cuota": 2.02,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Internacional de Bogota - Atletico Nacional (COL)",
+      "liga": "Columbia. Colombia. Primera A",
+      "search_keyword": "Internacional",
+      "mercado": "TU(6) - Corners",
+      "cuota": 2.0,
+      "direccion_cuota": "stable"
+    },
+    "click_ts": 1778360509895
+  },
+  "timestamps": {
+    "encolado": 1778360509895,
+    "inicio_analisis": 1778360510232.8794,
+    "fin_analisis": 1778360515304.3206,
+    "duracion_ms": 5071
+  }
+}

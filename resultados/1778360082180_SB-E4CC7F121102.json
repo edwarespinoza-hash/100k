@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-E4CC7F121102",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-E4CC7F121102",
+    "canal": "live",
+    "deporte": "Baseball",
+    "profit_esperado": 0.58,
+    "tiempo": "2 min",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Cincinnati Reds - Houston Astros",
+      "liga": "MLB",
+      "search_keyword": "Cincinnati",
+      "mercado": "TO(0.5)",
+      "cuota": 2.15,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Houston Astros ⇄ Cincinnati Reds",
+      "liga": "USA. USA. MLB",
+      "search_keyword": "Cincinnati",
+      "mercado": "TU(0.5)",
+      "cuota": 1.89,
+      "direccion_cuota": "stable"
+    },
+    "click_ts": 1778360077172
+  },
+  "timestamps": {
+    "encolado": 1778360077172,
+    "inicio_analisis": 1778360077354.9863,
+    "fin_analisis": 1778360082180.6067,
+    "duracion_ms": 4825
+  }
+}

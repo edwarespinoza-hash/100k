@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-AF24CB911C82",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-AF24CB911C82",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 1.0,
+    "tiempo": "2 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Darja Vidmanova - Julia Riera",
+      "liga": "ITF. ITF 100. Women. Indian Harbour Beach. Clay. USA",
+      "search_keyword": "Vidmanova",
+      "mercado": "AH1(-2.5)",
+      "cuota": 1.86,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Vidmanova, Darja - Riera, Julia",
+      "liga": "ITF Women Indian Harbour Beach - SF",
+      "search_keyword": "Vidmanova",
+      "mercado": "AH2(2.5)",
+      "cuota": 2.21,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778360203858
+  },
+  "timestamps": {
+    "encolado": 1778360203858,
+    "inicio_analisis": 1778360204164.173,
+    "fin_analisis": 1778360208615.3257,
+    "duracion_ms": 4451
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-CDC5026ED083",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-CDC5026ED083",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.78,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Taylor Townsend - Iva Jovic",
+      "liga": "WTA. WTA 1000. Rome. Clay. Italy",
+      "search_keyword": "Townsend",
+      "mercado": "Team1 Win",
+      "cuota": 4.25,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Townsend, Taylor - Jovic, Iva",
+      "liga": "WTA Rome - R3",
+      "search_keyword": "Townsend",
+      "mercado": "Team2 Win",
+      "cuota": 1.32,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778358495312
+  },
+  "timestamps": {
+    "encolado": 1778358495312,
+    "inicio_analisis": 1778358495443.706,
+    "fin_analisis": 1778358500064.2734,
+    "duracion_ms": 4620
+  }
+}

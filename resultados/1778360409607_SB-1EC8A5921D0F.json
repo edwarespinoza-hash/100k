@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-1EC8A5921D0F",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-1EC8A5921D0F",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.75,
+    "tiempo": "1 min",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Alexei Popyrin - Jakub Mensik",
+      "liga": "ATP. ATP 1000. Rome. Clay. Italy",
+      "search_keyword": "Popyrin",
+      "mercado": "TO(12.5)",
+      "cuota": 3.45,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Popyrin, Alexei - Mensik, Jakub",
+      "liga": "ATP Rome - R2",
+      "search_keyword": "Popyrin",
+      "mercado": "TU(12.5)",
+      "cuota": 1.42,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778360403108
+  },
+  "timestamps": {
+    "encolado": 1778360403108,
+    "inicio_analisis": 1778360403304.356,
+    "fin_analisis": 1778360409607.134,
+    "duracion_ms": 6302
+  }
+}

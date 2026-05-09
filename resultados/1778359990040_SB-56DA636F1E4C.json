@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-56DA636F1E4C",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-56DA636F1E4C",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.94,
+    "tiempo": "24 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Atletico Grau - Cienciano",
+      "liga": "Peru - Liga 1",
+      "search_keyword": "Grau",
+      "mercado": "TO(2) - Corners",
+      "cuota": 1.97,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Atletico Grau - Cienciano",
+      "liga": "Peru. Peru. Primera Division",
+      "search_keyword": "Grau",
+      "mercado": "TU(2) - Corners",
+      "cuota": 2.07,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778359984325
+  },
+  "timestamps": {
+    "encolado": 1778359984325,
+    "inicio_analisis": 1778359984611.339,
+    "fin_analisis": 1778359990040.682,
+    "duracion_ms": 5429
+  }
+}

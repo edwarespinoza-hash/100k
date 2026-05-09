@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-6441594703F0",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-6441594703F0",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.99,
+    "tiempo": "22 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Club Rubio Nu(W) - Sportivo San Lorenzo(W)",
+      "liga": "Paraguay. Women. Paraguay Championship",
+      "search_keyword": "Sportivo",
+      "mercado": "AH1(2)",
+      "cuota": 2.04,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Rubio Nu Women - Sportivo San Lorenzo Women",
+      "liga": "Paraguay - Women League",
+      "search_keyword": "Sportivo",
+      "mercado": "AH2(-2)",
+      "cuota": 2.0,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778359060471
+  },
+  "timestamps": {
+    "encolado": 1778359060471,
+    "inicio_analisis": 1778359060573.349,
+    "fin_analisis": 1778359065968.6494,
+    "duracion_ms": 5395
+  }
+}

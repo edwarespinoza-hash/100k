@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-311D56DC1002",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-311D56DC1002",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.48,
+    "tiempo": "14 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Belinda Bencic - Anna Kalinskaya",
+      "liga": "WTA. WTA 1000. Rome. Clay. Italy",
+      "search_keyword": "Belinda",
+      "mercado": "Team1 Win",
+      "cuota": 10.7,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Bencic, Belinda - Kalinskaya, Anna",
+      "liga": "WTA Rome - R3",
+      "search_keyword": "Belinda",
+      "mercado": "Team2 Win",
+      "cuota": 1.11,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778359960628
+  },
+  "timestamps": {
+    "encolado": 1778359960628,
+    "inicio_analisis": 1778359960737.2744,
+    "fin_analisis": 1778359964861.4775,
+    "duracion_ms": 4124
+  }
+}

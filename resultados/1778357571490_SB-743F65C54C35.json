@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-743F65C54C35",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-743F65C54C35",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.82,
+    "tiempo": "51 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Coritiba - Internacional RS",
+      "liga": "Brazil. Brazil. Serie A",
+      "search_keyword": "Internacional",
+      "mercado": "2 - Corners",
+      "cuota": 2.21,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Coritiba PR - Internacional RS",
+      "liga": "Brazil - Serie A",
+      "search_keyword": "Internacional",
+      "mercado": "AH1(0.5) - Corners",
+      "cuota": 1.85,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778357565430
+  },
+  "timestamps": {
+    "encolado": 1778357565430,
+    "inicio_analisis": 1778357565677.8855,
+    "fin_analisis": 1778357571490.972,
+    "duracion_ms": 5813
+  }
+}

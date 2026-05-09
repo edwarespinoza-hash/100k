@@ -1,0 +1,37 @@
+{
+  "id_oportunidad": "SB-F1DC86F751E4",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-F1DC86F751E4",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.86,
+    "tiempo": "15 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Chicago Fire - New York Red Bulls",
+      "liga": "USA - Major League Soccer",
+      "search_keyword": "Chicago",
+      "mercado": "AH1(1.75)",
+      "cuota": 2.7,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Chicago Fire - New York Red Bulls",
+      "liga": "USA. USA. MLS",
+      "search_keyword": "Chicago",
+      "mercado": "AH2(-1.75)",
+      "cuota": 1.61,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778358629537
+  },
+  "timestamps": {
+    "encolado": 1778358629537,
+    "inicio_analisis": 1778358629706.5193,
+    "fin_analisis": 1778358636416.657,
+    "duracion_ms": 6710
+  }
+}
