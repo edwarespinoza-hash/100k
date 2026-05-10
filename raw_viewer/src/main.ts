@@ -916,6 +916,53 @@ function connect() {
           reconcileSection('live');
           logDebug(`Removed from reserved (analyzed): ${removeId}`);
         }
+      } else if (p.type === 'analysis_result') {
+        // Modo MANUAL: el análisis terminó pero la tarjeta se mantiene visible.
+        // Solo actualizamos el badge de status en la tarjeta.
+        const resId = p.id_oportunidad;
+        const resStatus: string = p.status || 'UNKNOWN';
+        const resError: string | null = p.error || null;
+        if (resId) {
+          analyzedIds.add(resId);
+          // Buscar la tarjeta en el grid de reservadas y añadir badge de resultado
+          const grid = document.getElementById('grid-reserved')!;
+          const allCards = grid.querySelectorAll('.sb-card');
+          allCards.forEach(card => {
+            // Identificar la tarjeta por el id_oportunidad almacenado en el item
+            const slot = card.closest('.slot') as HTMLElement;
+            if (!slot) return;
+            const idx = Array.from(grid.children).indexOf(slot);
+            const item = reservedItems[idx];
+            if (item && item.id_oportunidad === resId) {
+              // Quitar badges anteriores
+              slot.querySelectorAll('.result-badge').forEach(b => b.remove());
+              // Crear badge de resultado
+              const badge = document.createElement('div');
+              badge.className = 'result-badge';
+              const colorMap: Record<string, string> = {
+                COINCIDIO: '#059669',
+                NO_COINCIDIO: '#d97706',
+                ERROR: '#dc2626',
+              };
+              const labelMap: Record<string, string> = {
+                COINCIDIO: '✓ COINCIDIÓ',
+                NO_COINCIDIO: '✗ NO COINCIDIÓ',
+                ERROR: '⚠ ERROR',
+              };
+              const bg = colorMap[resStatus] ?? '#6b7280';
+              const label = labelMap[resStatus] ?? resStatus;
+              badge.style.cssText = `background:${bg};color:white;font-size:0.7rem;font-weight:700;padding:3px 8px;border-radius:4px;margin:4px 0 0 0;display:inline-block;`;
+              badge.textContent = label;
+              if (resError) badge.title = resError;
+              card.insertBefore(badge, card.firstChild);
+              // Borde de color en la tarjeta
+              (card as HTMLElement).style.border = `2px solid ${bg}`;
+            }
+          });
+          // Re-habilitar el botón Iniciar si estaba desactivado
+          reconcileSection('live');
+          logDebug(`analysis_result (manual): ${resId} → ${resStatus}`);
+        }
       } else if (p.type === 'analysis_stats') {
         const s = p.stats;
         const elTotal = document.getElementById('stat-total');

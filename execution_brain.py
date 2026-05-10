@@ -28,13 +28,15 @@ ADSPOWER_ACTIVE = f"http://local.adspower.net:50325/api/v1/browser/active?user_i
 TINBET_PROFILE_ID = "k1c5cpeo"
 ADSPOWER_TINBET   = f"http://local.adspower.net:50325/api/v1/browser/start?user_id={TINBET_PROFILE_ID}"
 
-QUEUE_FILE      = Path("analysis_queue.jsonl")
-SIGNAL_INTERVAL = 0.3   # segundos entre checks de mtime (muy ligero)
-AUTO_MODE_FILE  = Path("auto_mode.json")
-HIGHLIGHT_FILE  = Path("raw_viewer/public/highlight_rules.json")
-NORM_FILE       = Path("normalized_events.jsonl")
-RESULTADOS_DIR  = Path("resultados")
-MAX_QUEUE       = 6
+QUEUE_FILE           = Path("analysis_queue.jsonl")
+SIGNAL_INTERVAL      = 0.3   # segundos entre checks de mtime (muy ligero)
+AUTO_MODE_FILE       = Path("auto_mode.json")
+HIGHLIGHT_FILE       = Path("raw_viewer/public/highlight_rules.json")
+NORM_FILE            = Path("normalized_events.jsonl")
+RESULTADOS_DIR       = Path("resultados")
+MAX_QUEUE            = 6
+MAX_EXECUTION_TIMEOUT = 90   # segundos máximos por evento antes de abortar con timeout
+
 
 # ── Logging ───────────────────────────────────────────────────────────
 def log(msg: str):
@@ -307,6 +309,8 @@ async def queue_monitor(get_pages):
     """
     last_line_count: int = 0
     last_mtime: float = 0.0
+    _heartbeat_counter: int = 0
+    HEARTBEAT_INTERVAL = int(30 / SIGNAL_INTERVAL)  # cada ~30s
 
     # ── Bootstrap: contar cuántas líneas existen para no re-ejecutar, EXCEPTO recientes
     if QUEUE_FILE.exists():
@@ -327,8 +331,6 @@ async def queue_monitor(get_pages):
         if recent_count > 0:
             last_line_count -= recent_count
             log(f"[QUEUE] Bootstrap: {last_line_count} ignoradas, {recent_count} clics recientes recuperados.")
-            
-            # Ajustar el last_mtime a 0 para forzar que el loop inicial lo detecte de inmediato
             last_mtime = 0.0
         else:
             log(f"[QUEUE] Bootstrap: {last_line_count} oportunidades pre-existentes ignoradas.")
@@ -341,6 +343,13 @@ async def queue_monitor(get_pages):
 
     while True:
         await asyncio.sleep(SIGNAL_INTERVAL)
+
+        # ── Heartbeat: confirmar que el brain sigue vivo ─────────────
+        _heartbeat_counter += 1
+        if _heartbeat_counter >= HEARTBEAT_INTERVAL:
+            _heartbeat_counter = 0
+            mode_str = "AUTO" if is_auto_mode() else "MANUAL"
+            log(f"[HEARTBEAT] Brain activo | modo={mode_str} | cola_lineas={last_line_count}")
 
         try:
             # Log del modo actual si cambió
@@ -443,15 +452,22 @@ async def queue_monitor(get_pages):
                         log(f"[TINBET] ⚠ Error: {e}")
                         return False
 
-                # ── Ejecutar AMBOS en paralelo ─────────────────────────────
+                # ── Ejecutar AMBOS en paralelo con timeout global ──────────
                 pinnacle_task = asyncio.create_task(run_pinnacle())
-                tinbet_task = asyncio.create_task(run_tinbet())
+                tinbet_task   = asyncio.create_task(run_tinbet())
 
-                # Esperar ambos
-                pinnacle_result, _ = await asyncio.gather(
-                    pinnacle_task, tinbet_task,
-                    return_exceptions=True
-                )
+                try:
+                    results = await asyncio.wait_for(
+                        asyncio.gather(pinnacle_task, tinbet_task, return_exceptions=True),
+                        timeout=MAX_EXECUTION_TIMEOUT
+                    )
+                    pinnacle_result, _ = results
+                except asyncio.TimeoutError:
+                    log(f"[QUEUE] ⏰ TIMEOUT ({MAX_EXECUTION_TIMEOUT}s) procesando {id_op} — cancelando tareas")
+                    pinnacle_task.cancel()
+                    tinbet_task.cancel()
+                    save_result(opp, "ERROR", f"Timeout {MAX_EXECUTION_TIMEOUT}s", started_at)
+                    continue
 
                 # Procesar resultado de Pinnacle
                 if isinstance(pinnacle_result, Exception):
@@ -490,10 +506,14 @@ def get_tinbet_page() -> Page | None:
 
 async def main():
     global _tinbet_page
-    log("[BRAIN] Iniciando Cerebro de Ejecución...")
+    import os as _os
+    log("[BRAIN] ══════════════════════════════════════════")
+    log(f"[BRAIN] Cerebro de Ejecución iniciado (PID={_os.getpid()})")
     log(f"[BRAIN] Perfil AdsPower (Pinnacle): {PROFILE_ID}")
     log(f"[BRAIN] Perfil AdsPower (Tinbet):   {TINBET_PROFILE_ID}")
     log(f"[BRAIN] Modo: {'AUTOMÁTICO' if is_auto_mode() else 'MANUAL'}")
+    log(f"[BRAIN] Timeout por evento: {MAX_EXECUTION_TIMEOUT}s")
+    log("[BRAIN] ══════════════════════════════════════════")
 
     ws_endpoint = await get_adspower_ws()
 

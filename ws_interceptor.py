@@ -109,8 +109,12 @@ async def ws_handler(websocket):
                     raw_payload = data.get("payload")
                     if id_op and raw_payload:
                         from keyword_extractor import build_payload
+                        # Detectar canal desde el header del raw_payload
+                        channel = raw_payload.get("header", {}).get("channel", "live")
+                        if channel not in ("live", "prematch"):
+                            channel = "live"
                         # Convertir el raw item del frontend a la estructura backend
-                        payload = build_payload(raw_payload, channel="live")
+                        payload = build_payload(raw_payload, channel=channel)
                         if payload:
                             click_ts = data.get("click_ts")
                             if click_ts:
@@ -118,13 +122,17 @@ async def ws_handler(websocket):
                                 payload["click_ts"] = click_ts
                                 log(f"[LATENCY] Clic recibido en Interceptor en {latency_ms}ms")
                             
-                            # Asegurar que el id se mantiene
+                            # IMPORTANTE: preservar el id_oportunidad original del frontend
+                            # (el build_payload genera uno nuevo por SHA1, pero el frontend
+                            # trackea con el id que él mismo asignó)
                             payload["id_oportunidad"] = id_op
+                            # Marcar como encolado manualmente (no auto)
+                            payload["auto_enqueued"] = False
                             with open("analysis_queue.jsonl", "a", encoding="utf-8") as f:
                                 f.write(json.dumps(payload, ensure_ascii=False) + "\n")
-                            log(f"[ANALYSIS] Evento encolado desde frontend: {id_op}")
+                            log(f"[ANALYSIS] Evento encolado desde frontend: {id_op} | canal={channel} | leg_1={payload.get('leg_1',{}).get('bookie','')} | leg_2={payload.get('leg_2',{}).get('bookie','')}")
                         else:
-                            log(f"[ANALYSIS] Fallo al construir payload para {id_op}")
+                            log(f"[ANALYSIS] Fallo al construir payload para {id_op} — raw_payload={json.dumps(raw_payload)[:200]}")
                     else:
                         log(f"[ANALYSIS] Petición inválida (sin payload o id): {data}")
                 elif data.get("action") == "clear_study":
@@ -707,11 +715,22 @@ async def result_watcher():
                 status = data.get("status", "UNKNOWN")
                 log(f"[RESULTS] Completado: {id_op} → {status}")
 
-                # Enviar remove_reserve al frontend
-                if id_op:
+                # Enviar remove_reserve SOLO en modo automático.
+                # En modo manual el usuario necesita ver la tarjeta para inspeccionar errores.
+                opp_data = data.get("oportunidad", {})
+                was_auto = opp_data.get("auto_enqueued", False)
+                if id_op and was_auto:
                     await broadcast({
                         "type": "remove_reserve",
                         "id_oportunidad": id_op
+                    })
+                elif id_op and not was_auto:
+                    # Modo manual: notificar resultado pero mantener la tarjeta
+                    await broadcast({
+                        "type": "analysis_result",
+                        "id_oportunidad": id_op,
+                        "status": status,
+                        "error": data.get("error")
                     })
 
             # Si hubo nuevos resultados, enviar stats actualizadas

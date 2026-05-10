@@ -12,9 +12,36 @@ import json
 import time
 import sys
 import ctypes
+import random
 import httpx
+import serial                              # pip install pyserial
 from pathlib import Path
 from playwright.async_api import async_playwright, Page
+
+# ══════════════════════════════════════════════════════════════════════════════
+#  OFFSETS DE MONITOR — COMPENSACIÓN SISTEMA OPERATIVO
+# ══════════════════════════════════════════════════════════════════════════════
+# Playwright devuelve coordenadas RELATIVAS al viewport del navegador.
+# El monitor físico empieza en otro punto del espacio de coordenadas de Windows.
+#
+# Cómo calibrar estos valores:
+#   1. Abre AdsPower con la ventana de Tinbet y ponla en primer plano.
+#   2. Ejecuta en Python:  import pyautogui; print(pyautogui.position())
+#      mientras el ratón está posado visualmente sobre la esquina superior-
+#      izquierda del VIEWPORT del navegador (justo donde la página empieza,
+#      debajo de la barra de URL).
+#   3. Esos valores X e Y son exactamente OFFSET_MONITOR_X y OFFSET_MONITOR_Y.
+#
+# Ejemplo típico en un monitor 1920×1080 con AdsPower maximizado:
+#   · La barra de pestañas + URL mide ~90 px de alto
+#   · Si AdsPower está en el monitor principal (0,0), el viewport empieza en (0, 90)
+#
+# Si usas MÚLTIPLES MONITORES y AdsPower está en el segundo monitor:
+#   · Suma también el desplazamiento X del monitor secundario (ej: 1920 para un
+#     segundo monitor a la derecha del principal).
+# ══════════════════════════════════════════════════════════════════════════════
+OFFSET_MONITOR_X = 0   
+OFFSET_MONITOR_Y = 152
 
 # ── Configuración ─────────────────────────────────────────────────────
 TINBET_PROFILE_ID = "k1c5cpeo"
@@ -34,6 +61,9 @@ if sys.stdout.encoding.lower() != "utf-8":
 # ── Windows API para activar ventana a nivel OS ───────────────────────
 user32   = ctypes.windll.user32
 kernel32 = ctypes.windll.kernel32
+
+class POINT(ctypes.Structure):
+    _fields_ = [("x", ctypes.c_long), ("y", ctypes.c_long)]
 
 # Clase de ventana de Chrome/Chromium (AdsPower usa Chromium)
 _CHROME_CLASS = "Chrome_WidgetWin_1"
@@ -75,7 +105,7 @@ def _activate_os_window_by_class(title_substring: str, class_name: str = _CHROME
 
     # Restaurar si está minimizada
     user32.ShowWindow(hwnd, SW_RESTORE)
-    ctypes.windll.user32.Sleep(50)
+    kernel32.Sleep(50)
 
     # Forzar ventana al frente usando AttachThreadInput
     fg_hwnd = user32.GetForegroundWindow()
@@ -88,7 +118,7 @@ def _activate_os_window_by_class(title_substring: str, class_name: str = _CHROME
     user32.AttachThreadInput(fg_tid, cur_tid, False)
 
     # Verificar
-    ctypes.windll.user32.Sleep(50)
+    kernel32.Sleep(50)
     new_fg = user32.GetForegroundWindow()
     if new_fg == hwnd:
         return True
@@ -135,7 +165,7 @@ def _activate_any_window(title_substring: str) -> bool:
         return False
 
     user32.ShowWindow(hwnd, SW_RESTORE)
-    ctypes.windll.user32.Sleep(50)
+    kernel32.Sleep(50)
 
     fg_hwnd = user32.GetForegroundWindow()
     fg_tid  = user32.GetWindowThreadProcessId(fg_hwnd, None)
@@ -219,6 +249,175 @@ class TinbetExecutor:
             return False
 
 
+# ══════════════════════════════════════════════════════════════════════════════
+#  SISTEMA DE VISIÓN — apuntar_a_cuota()
+# ══════════════════════════════════════════════════════════════════════════════
+
+async def apuntar_a_cuota(
+    page: Page,
+    ser: serial.Serial,
+    selector: str = 'button:has(div[url*="collapse-expand-icon.svg"])',
+    timeout_ms: int = 8_000,
+    handshake_timeout: float = 10.0,
+) -> bool:
+    """
+    Sistema de visión: localiza un botón en el DOM de Tinbet y ordena al
+    Arduino que mueva el ratón físico hasta él.
+
+    FLUJO
+    -----
+    1. Localizar el botón en el DOM con Playwright (sin eventos sintéticos).
+    2. Extraer bounding_box() → coordenadas relativas al viewport.
+    3. Calcular un punto aleatorio dentro de la caja (scatter anti-bot).
+    4. Transformar a coordenadas absolutas del monitor (+ OFFSET).
+    5. Calcular el desplazamiento relativo desde la posición ACTUAL del ratón.
+    6. Enviar comando M,dx,dy\n al Arduino por puerto Serial.
+    7. Esperar confirmación "DONE" del hardware (handshake síncrono).
+
+    REGLAS DE SEGURIDAD APLICADAS
+    ------------------------------
+    ✗ NO se usa page.click() / page.hover() / page.mouse.*
+    ✗ NO se mueve el ratón por software (pyautogui solo en modo lectura)
+    ✓ pyautogui.position() → lectura pasiva de la posición actual del cursor
+    ✓ El movimiento físico real lo ejecuta exclusivamente el Arduino
+
+    Parámetros
+    ----------
+    page             : Página Playwright con Tinbet ya en primer plano.
+    ser              : Puerto serial ya abierto hacia el Arduino (115200 baud).
+    selector         : Selector CSS del botón objetivo.
+    timeout_ms       : Tiempo máximo (ms) esperando que el elemento sea visible.
+    handshake_timeout: Tiempo máximo (s) esperando "DONE" del Arduino.
+
+    Retorna
+    -------
+    True  → Arduino confirmó que el movimiento terminó.
+    False → Error en cualquier paso del flujo.
+    """
+
+    # ── PASO 1: Localizar el elemento en el DOM ────────────────────────────
+    log(f"[TINBET][VISION] Buscando elemento: {selector}")
+    try:
+        elemento = page.locator(selector).first
+        await elemento.wait_for(state="visible", timeout=timeout_ms)
+    except Exception as e:
+        log(f"[TINBET][VISION] ✗ Elemento no encontrado o no visible: {e}")
+        return False
+
+    # ── PASO 2: Extraer bounding_box (coordenadas relativas al viewport) ───
+    bbox = await elemento.bounding_box()
+    if not bbox:
+        log("[TINBET][VISION] ✗ bounding_box() devolvió None — elemento oculto.")
+        return False
+
+    log(
+        f"[TINBET][VISION] BBox → "
+        f"x={bbox['x']:.1f} y={bbox['y']:.1f} "
+        f"w={bbox['width']:.1f} h={bbox['height']:.1f}"
+    )
+
+    # ── PASO 3: Scatter aleatorio anti-bot ────────────────────────────────
+    # Margen del 20% desde cada borde para evitar el centro exacto y los bordes.
+    # Resultado: el punto cae en el 60% central de la caja, de forma aleatoria.
+    margen_x = bbox["width"]  * 0.20
+    margen_y = bbox["height"] * 0.20
+
+    # Coordenadas relativas al viewport con scatter
+    rel_x = random.uniform(
+        bbox["x"] + margen_x,
+        bbox["x"] + bbox["width"]  - margen_x,
+    )
+    rel_y = random.uniform(
+        bbox["y"] + margen_y,
+        bbox["y"] + bbox["height"] - margen_y,
+    )
+
+    log(f"[TINBET][VISION] Punto viewport (scatter) → ({rel_x:.1f}, {rel_y:.1f})")
+
+    # ── PASO 4: Compensación OS — viewport → coordenadas absolutas monitor ─
+    # Los offsets se configuran al principio del archivo.
+    # rel_x / rel_y son relativas al viewport del navegador.
+    # abs_x / abs_y son las coordenadas reales en el espacio de pantalla de Windows.
+    abs_x = int(rel_x) + OFFSET_MONITOR_X
+    abs_y = int(rel_y) + OFFSET_MONITOR_Y
+
+    log(
+        f"[TINBET][VISION] Offset aplicado → "
+        f"(+{OFFSET_MONITOR_X}, +{OFFSET_MONITOR_Y}) "
+        f"= absoluto ({abs_x}, {abs_y})"
+    )
+
+    # ── PASO 5: Cálculo diferencial — posición actual → objetivo ──────────
+    # Se usa ctypes (GetCursorPos) en MODO LECTURA PASIVA únicamente.
+    # NO se mueve el ratón por software.
+    pt = POINT()
+    user32.GetCursorPos(ctypes.byref(pt))
+    cur_x, cur_y  = pt.x, pt.y
+
+    # Desplazamiento relativo que el Arduino necesita recorrer
+    dx = abs_x - cur_x
+    dy = abs_y - cur_y
+
+    log(
+        f"[TINBET][VISION] Cursor actual → ({cur_x}, {cur_y}) "
+        f"| Δ relativo → dx={dx:+d} dy={dy:+d}"
+    )
+
+    # ── PASO 6: Transmisión serial al Arduino ─────────────────────────────
+    # Formato exacto: M,dx,dy\n
+    # El comando M (Solo Mover) no hace clic — se envía un clic por separado
+    # cuando el executor decida que es el momento correcto.
+    comando = f"M,{dx},{dy}\n"
+    log(f"[TINBET][VISION] Enviando al Arduino → {comando.strip()}")
+
+    try:
+        # Limpiar buffer de entrada antes de escribir para evitar respuestas viejas
+        ser.reset_input_buffer()
+        ser.write(comando.encode("ascii"))
+    except serial.SerialException as e:
+        log(f"[TINBET][VISION] ✗ Error al escribir en el puerto Serial: {e}")
+        return False
+
+    # ── PASO 7: Handshake síncrono — esperar "DONE" del Arduino ───────────
+    # El Arduino responde "DONE\n" cuando el motor biomimético termina el
+    # movimiento completo (incluidos todos los actos: flick, micro-ajuste,
+    # asentamiento). Esperamos como máximo `handshake_timeout` segundos.
+    log(f"[TINBET][VISION] Esperando DONE del Arduino (timeout={handshake_timeout}s)…")
+    deadline = time.monotonic() + handshake_timeout
+    buffer   = ""
+
+    while time.monotonic() < deadline:
+        if ser.in_waiting:
+            chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+            buffer += chunk
+
+            # Procesar todas las líneas disponibles en el buffer
+            while "\n" in buffer:
+                linea, buffer = buffer.split("\n", 1)
+                linea = linea.strip()
+
+                if not linea:
+                    continue
+
+                log(f"[TINBET][VISION] Arduino responde → '{linea}'")
+
+                if linea == "DONE":
+                    log("[TINBET][VISION] ✓ Movimiento confirmado por hardware.")
+                    return True
+
+                if linea == "DISABLED":
+                    log("[TINBET][VISION] ✗ Arduino desactivado (toggle en OFF).")
+                    return False
+
+        time.sleep(0.005)   # poll cada 5 ms para no saturar la CPU
+
+    log(
+        f"[TINBET][VISION] ✗ Timeout ({handshake_timeout}s): "
+        f"Arduino no respondió DONE."
+    )
+    return False
+
+
 # ── Conexión AdsPower ─────────────────────────────────────────────────
 async def get_tinbet_ws() -> str:
     """Obtiene el ws.puppeteer del perfil AdsPower de Tinbet."""
@@ -293,7 +492,91 @@ async def main():
 
 
 if __name__ == "__main__":
+    # ── Ejemplo de uso de apuntar_a_cuota() tras bring_to_front() ─────────
+    #
+    # El flujo real en producción sería:
+    #
+    #   1. executor.bring_to_front()  ← la página ya está visible
+    #   2. Abrir puerto serial
+    #   3. Llamar a apuntar_a_cuota() con la página y el puerto
+    #   4. Si retorna True → el ratón ya está encima del botón
+    #   5. Enviar comando C\n al Arduino para hacer el clic físico
+    #
+    # ─────────────────────────────────────────────────────────────────────
+
+    async def main_con_vision():
+        log("[TINBET] Iniciando con sistema de visión + Arduino…")
+
+        # -- Abrir puerto serial ANTES de la automatización ------------------
+        # Cambia "COM3" por el puerto real de tu Arduino.
+        # Puedes encontrarlo en Administrador de Dispositivos → Puertos (COM).
+        PUERTO_SERIAL = "COM3"   # ← AJUSTA aquí
+        BAUD_RATE     = 115200
+
+        try:
+            ser = serial.Serial(PUERTO_SERIAL, BAUD_RATE, timeout=2)
+            log(f"[TINBET] Puerto serial abierto: {PUERTO_SERIAL} @ {BAUD_RATE}")
+            # Esperar a que el Arduino inicialice tras el reset por apertura USB
+            time.sleep(2)
+            # Vaciar el mensaje de arranque ("READY" / "DISABLED")
+            ser.reset_input_buffer()
+        except serial.SerialException as e:
+            log(f"[TINBET] ✗ No se pudo abrir {PUERTO_SERIAL}: {e}")
+            return
+
+        # -- Conexión AdsPower + Playwright ----------------------------------
+        ws_endpoint = await get_tinbet_ws()
+
+        async with async_playwright() as pw:
+            browser = await pw.chromium.connect_over_cdp(ws_endpoint)
+            context = browser.contexts[0]
+
+            tinbet_page = await find_tinbet_tab(context.pages)
+            if not tinbet_page:
+                log("[TINBET] ✗ Pestaña Tinbet no encontrada.")
+                ser.close()
+                return
+
+            executor = TinbetExecutor(tinbet_page)
+
+            # -- Fase 1: traer la ventana al frente --------------------------
+            ok = await executor.bring_to_front()
+            if not ok:
+                log("[TINBET] ✗ No se pudo activar la ventana.")
+                ser.close()
+                return
+
+            # Pequeña pausa para que el OS termine la animación de foco
+            await asyncio.sleep(0.4)
+
+            # -- Fase 2: apuntar al botón con el ratón físico ----------------
+            # El selector por defecto busca el ícono collapse-expand de Tinbet.
+            # Puedes pasar un selector diferente según el botón que necesites.
+            movio = await apuntar_a_cuota(
+                page             = tinbet_page,
+                ser              = ser,
+                selector         = 'button:has(div[url*="collapse-expand-icon.svg"])',
+                timeout_ms       = 8_000,
+                handshake_timeout= 10.0,
+            )
+
+            if movio:
+                log("[TINBET] ✓ Ratón posicionado. Listo para hacer clic.")
+                # -- Fase 3 (ejemplo): enviar el clic al Arduino -------------
+                # El clic se envía con el comando "C\n", separado del movimiento
+                # para poder decidir el momento exacto de forma independiente.
+                ser.reset_input_buffer()
+                ser.write(b"C\n")
+                # Esperar confirmación del clic
+                resp = ser.readline().decode("ascii", errors="ignore").strip()
+                log(f"[TINBET] Respuesta al clic → '{resp}'")
+            else:
+                log("[TINBET] ✗ El ratón no llegó al destino. Abortando.")
+
+            ser.close()
+            log("[TINBET] Puerto serial cerrado.")
+
     try:
-        asyncio.run(main())
+        asyncio.run(main_con_vision())
     except KeyboardInterrupt:
         log("\n[TINBET] Detenido.")

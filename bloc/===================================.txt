@@ -1,0 +1,34 @@
+==========================================================
+    CHEATSHEET: CONTROLADOR BIOMIMÉTICO V7.0 (FULL HID)
+==========================================================
+
+1. MOVIMIENTO Y CLICS (MOUSE)
+----------------------------------
+• MC,dx,dy  -> Mover y Clic Izquierdo (Surebets).
+• MCR,dx,dy -> Mover y Clic Derecho.
+• M,dx,dy   -> Solo Mover.
+• C         -> Solo Clic Izquierdo en sitio.
+• CR        -> Solo Clic Derecho en sitio.
+• W,val     -> Scroll Wheel (val: 1 a 10 hacia abajo, -1 a -10 hacia arriba).
+               Ej: W,3 (baja 3 tirones), W,-2 (sube 2 tirones).
+
+2. MECANOGRAFÍA Y TECLADO
+----------------------------------
+• T,texto   -> Escribe una cadena de texto (Dwell y Flight time aleatorios).
+               Ej: T,150.50
+• K,tecla   -> Presiona una tecla especial. Teclas soportadas:
+               DEL, DELETE, BACK, BACKSPACE, ENTER, TAB, ESC.
+               Ej: K,BACKSPACE
+
+3. FACTORES DE VELOCIDAD DINÁMICOS
+----------------------------------
+• S,factor  -> Velocidad del Mouse (0.2 a 4.0). Ej: S,1.5
+• TS,factor -> Velocidad de Teclado (0.2 a 4.0). Ej: TS,1.8 (Tipeo rápido).
+               (El 5% de error/duda natural humana se mantiene siempre).
+
+4. NOTAS IMPORTANTES DEL HARDWARE
+----------------------------------
+• El botón RESET físico alterna el modo Seguro (LED Fijo) y Armado (LED Apagado).
+• Siempre espera la respuesta "DONE\r\n" por Serial antes de mandar otra orden.
+• Baudios: 115200 | Nueva línea (\n) obligatoria al final de cada comando.
+==========================================================

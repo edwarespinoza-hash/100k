@@ -8,7 +8,8 @@ from . import pinnacle_tennis_rules
 from . import pinnacle_baseball_rules
 
 def log(msg: str):
-    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+    pass
+    # print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 class PinnacleExecutor:
     """

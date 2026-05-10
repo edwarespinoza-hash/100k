@@ -1,0 +1,14 @@
+REGLA CERO: La invisibilidad es la prioridad absoluta.
+
+1. SEPARACIÓN CEREBRO / MÚSCULO
+
+Cerebro (Python + AdsPower + Playwright): SOLO MIRA. Lee el DOM y calcula coordenadas (getBoundingClientRect()).
+
+Músculo (Arduino Mega HID): SOLO ACTÚA. Único autorizado para mover el cursor, hacer clics físicos y mover el scroll.
+
+2. PROHIBICIONES ABSOLUTAS (RIESGO DE BANEO)
+
+NO EVENTOS SINTÉTICOS: NUNCA usar .click(), .type(), .hover() o ActionChains.
+
+NO NAVEGADORES PUROS: Usar SIEMPRE perfiles de AdsPower conectándose por CDP (puerto local) para evitar la bandera navigator.webdriver.
+
