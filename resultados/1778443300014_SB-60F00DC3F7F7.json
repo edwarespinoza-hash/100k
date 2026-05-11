@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-60F00DC3F7F7",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-60F00DC3F7F7",
+    "canal": "live",
+    "deporte": "Baseball",
+    "profit_esperado": 0.8,
+    "tiempo": "31 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "New York Yankees ⇄ Milwaukee Brewers",
+      "liga": "USA. USA. MLB",
+      "search_keyword": "Yankees",
+      "mercado": "TO(4.5) for Team1",
+      "cuota": 1.93,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Milwaukee Brewers - New York Yankees",
+      "liga": "MLB",
+      "search_keyword": "Yankees",
+      "mercado": "TU(4.5) for Team1",
+      "cuota": 2.11,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778443294578,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1778443294578,
+    "inicio_analisis": 1778443294710.2134,
+    "fin_analisis": 1778443300014.1724,
+    "duracion_ms": 5303
+  }
+}

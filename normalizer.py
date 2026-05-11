@@ -177,20 +177,20 @@ def tail_and_normalize():
     print(f"[SYSTEM] Normalizador activo. Leyendo {INPUT_FILE} ...")
     OUTPUT_FILE.write_text("")   # Limpiar salida anterior
 
-    seen_lines = 0
-    while True:
-        if not INPUT_FILE.exists():
-            time.sleep(0.5)
-            continue
+    while not INPUT_FILE.exists():
+        time.sleep(0.5)
 
-        lines = INPUT_FILE.read_text(encoding="utf-8", errors="ignore").splitlines()
-        new_lines = lines[seen_lines:]
-        seen_lines = len(lines)
-
-        for line in new_lines:
+    with INPUT_FILE.open("r", encoding="utf-8", errors="ignore") as f:
+        while True:
+            line = f.readline()
+            if not line:
+                time.sleep(0.2)
+                continue
+                
             line = line.strip()
             if not line:
                 continue
+                
             try:
                 frame = json.loads(line)
             except json.JSONDecodeError:
@@ -198,9 +198,9 @@ def tail_and_normalize():
 
             normalized = normalize(frame)
             if normalized:
-                with OUTPUT_FILE.open("a", encoding="utf-8") as f:
+                with OUTPUT_FILE.open("a", encoding="utf-8") as out_f:
                     for record in normalized:
-                        f.write(json.dumps(record, ensure_ascii=False) + "\n")
+                        out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
                         profit_str = f"{record['profit']:+.2f}%"
                         tag = "[+]" if record["profit"] > 0 else "[*]"
                         print(
@@ -211,8 +211,6 @@ def tail_and_normalize():
                             f"2:{record['casa_2']} | "
                             f"Profit: {profit_str}"
                         )
-
-        time.sleep(0.2)
 
 
 if __name__ == "__main__":

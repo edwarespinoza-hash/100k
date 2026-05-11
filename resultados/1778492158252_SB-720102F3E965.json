@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-720102F3E965",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-720102F3E965",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.85,
+    "tiempo": "40 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Phu Dong FC - Ha Noi FC II",
+      "liga": "Vietnam. Vietnam. 2nd Division",
+      "search_keyword": "Noi",
+      "mercado": "TO(1.5) for Team1",
+      "cuota": 2.64,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Phu Dong Ninh Binh FC - Ha Noi TT II",
+      "liga": "Vietnam - 2nd Division",
+      "search_keyword": "Noi",
+      "mercado": "TU(1.5) for Team1",
+      "cuota": 1.63,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778492146343,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1778492146343,
+    "inicio_analisis": 1778492146551.2275,
+    "fin_analisis": 1778492158252.8003,
+    "duracion_ms": 11701
+  }
+}

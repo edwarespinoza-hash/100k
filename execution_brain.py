@@ -435,22 +435,79 @@ async def queue_monitor(get_pages):
                         return (nav_success, None)
                     except Exception as e:
                         return (False, str(e))
+                    finally:
+                        log("[QUEUE] 🏁 pinnacle_task finalizado.")
 
                 async def run_tinbet():
-                    """Activa la ventana de Tinbet al frente."""
+                    """Activa la ventana de Tinbet al frente y mueve el ratón."""
                     if "tinbet" not in opp_bookies:
                         return True
                     tinbet_pg = get_tinbet_page()
                     if not tinbet_pg:
                         log("[TINBET] ⚠ No hay página de Tinbet conectada.")
                         return False
+                    
+                    from executors.tinbet import TinbetExecutor, apuntar_y_clicar_produccion, calibrar_elemento
                     executor = TinbetExecutor(tinbet_pg)
                     try:
                         result = await executor.bring_to_front()
+                        if result:
+                            ser = get_arduino_serial()
+                            if ser:
+                                log(f"[TINBET] ── Detección de Iframe BTI ──")
+                                frame_bti = tinbet_pg.frame_locator('#btiSportsBookIframe')
+                                
+                                # =========================================================
+                                # PASO 1: ABRIR MENÚ (MODO PRODUCCIÓN - KILL SHOT)
+                                # =========================================================
+                                selector_boton = 'button.navigation_eu_fe_NavModeButton_navModeButton__button, button:has(div[url*="collapse-expand-icon.svg"])'
+                                log(f"[TINBET] ── Acción: Abriendo menú lateral (Iframe) ──")
+                                
+                                movio, razon = await apuntar_y_clicar_produccion(
+                                    page              = frame_bti,
+                                    ser               = ser,
+                                    selector          = selector_boton,
+                                    timeout_ms        = 8_000,
+                                    handshake_timeout = 10.0,
+                                )
+                                
+                                if not movio:
+                                    log(f"[TINBET] ✗ Falló el Paso 1: {razon}")
+                                    return False
+                                    
+                                log("[TINBET] ✓ Clic físico en el menú realizado con éxito.")
+                                
+                                # Pausa breve para que el DOM reaccione al clic
+                                await asyncio.sleep(1.0)
+                                
+                                # =========================================================
+                                # PASO 2: BOTÓN BUSCAR (MODO CALIBRACIÓN)
+                                # =========================================================
+                                selector_buscar = 'button.navigation_eu_fe_BetSearch_button[title="Buscar"], button:has(div[url*="icon.search.svg"])'
+                                log(f"[TINBET] ── Acción: Calibrando botón Buscar (Iframe) ──")
+                                
+                                movio_cal, razon_cal = await calibrar_elemento(
+                                    page              = frame_bti,
+                                    ser               = ser,
+                                    selector          = selector_buscar,
+                                    timeout_ms        = 8_000,
+                                    handshake_timeout = 10.0,
+                                )
+                                
+                                if not movio_cal:
+                                    log(f"[TINBET] ✗ Falló el Paso 2 (Calibración): {razon_cal}")
+                                    return False
+                                    
+                                log("[TINBET] ✓ Calibración del botón Buscar completada con éxito.")
+                                
+                            else:
+                                log("[TINBET] ⚠ Arduino no conectado, omitiendo movimiento físico.")
                         return result
                     except Exception as e:
                         log(f"[TINBET] ⚠ Error: {e}")
                         return False
+                    finally:
+                        log("[QUEUE] 🏁 tinbet_task finalizado.")
 
                 # ── Ejecutar AMBOS en paralelo con timeout global ──────────
                 pinnacle_task = asyncio.create_task(run_pinnacle())
@@ -499,10 +556,15 @@ async def queue_monitor(get_pages):
 
 # ── Main ──────────────────────────────────────────────────────────────
 _tinbet_page: Page | None = None
+_arduino_serial = None
 
 def get_tinbet_page() -> Page | None:
     """Retorna la página de Tinbet (si fue conectada)."""
     return _tinbet_page
+
+def get_arduino_serial():
+    """Retorna la conexión serial del Arduino (si fue inicializada)."""
+    return _arduino_serial
 
 async def main():
     global _tinbet_page
@@ -514,6 +576,50 @@ async def main():
     log(f"[BRAIN] Modo: {'AUTOMÁTICO' if is_auto_mode() else 'MANUAL'}")
     log(f"[BRAIN] Timeout por evento: {MAX_EXECUTION_TIMEOUT}s")
     log("[BRAIN] ══════════════════════════════════════════")
+
+    # ── Conexión a Arduino (Auto-detect al estilo prueba-mouse.py) ──────
+    global _arduino_serial
+    import serial
+    import serial.tools.list_ports
+    
+    PUERTO_SERIAL = None
+    VID_MOUSE = 0x2341
+    PID_MOUSE = 0x484C
+    
+    log("[BRAIN] Escaneando puertos COM para detectar Arduino Mouse...")
+    candidatos_vid_pid = []
+    candidatos_serie   = []
+    
+    for p in serial.tools.list_ports.comports():
+        hwid = (p.hwid or "").upper()
+        # Prioridad 1: coincidencia exacta VID + PID
+        if p.vid == VID_MOUSE and p.pid == PID_MOUSE:
+            candidatos_vid_pid.append(p.device)
+        # Prioridad 2: número de serie conocido en el HWID
+        elif "HIDGG" in hwid:
+            candidatos_serie.append(p.device)
+            
+    if candidatos_vid_pid:
+        PUERTO_SERIAL = candidatos_vid_pid[0]
+        log(f"[BRAIN] Arduino Mouse encontrado por VID/PID: {PUERTO_SERIAL}")
+    elif candidatos_serie:
+        PUERTO_SERIAL = candidatos_serie[0]
+        log(f"[BRAIN] Arduino Mouse encontrado por n/s HIDGG: {PUERTO_SERIAL}")
+    else:
+        log("[BRAIN] ⚠ No se encontró el Arduino Mouse. Verifica la conexión USB.")
+        
+    if PUERTO_SERIAL:
+        BAUD_RATE = 115200
+        try:
+            _arduino_serial = serial.Serial(PUERTO_SERIAL, BAUD_RATE, timeout=2)
+            log(f"[BRAIN] Arduino conectado exitosamente en {PUERTO_SERIAL} @ {BAUD_RATE}")
+            await asyncio.sleep(0.5) # Pequeña pausa de inicialización
+            _arduino_serial.reset_input_buffer()
+        except Exception as e:
+            log(f"[BRAIN] ⚠ No se pudo abrir {PUERTO_SERIAL}: {e}")
+            _arduino_serial = None
+    else:
+        _arduino_serial = None
 
     ws_endpoint = await get_adspower_ws()
 

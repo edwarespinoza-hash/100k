@@ -41,7 +41,7 @@ from playwright.async_api import async_playwright, Page
 #     segundo monitor a la derecha del principal).
 # ══════════════════════════════════════════════════════════════════════════════
 OFFSET_MONITOR_X = 0   
-OFFSET_MONITOR_Y = 152
+OFFSET_MONITOR_Y = 121
 
 # ── Configuración ─────────────────────────────────────────────────────
 TINBET_PROFILE_ID = "k1c5cpeo"
@@ -103,8 +103,9 @@ def _activate_os_window_by_class(title_substring: str, class_name: str = _CHROME
     if not hwnd:
         return False
 
-    # Restaurar si está minimizada
-    user32.ShowWindow(hwnd, SW_RESTORE)
+    # Restaurar solo si está estrictamente minimizada
+    if user32.IsIconic(hwnd):
+        user32.ShowWindow(hwnd, 9) # SW_RESTORE
     kernel32.Sleep(50)
 
     # Forzar ventana al frente usando AttachThreadInput
@@ -164,7 +165,8 @@ def _activate_any_window(title_substring: str) -> bool:
     if not hwnd:
         return False
 
-    user32.ShowWindow(hwnd, SW_RESTORE)
+    if user32.IsIconic(hwnd):
+        user32.ShowWindow(hwnd, 9) # SW_RESTORE
     kernel32.Sleep(50)
 
     fg_hwnd = user32.GetForegroundWindow()
@@ -253,169 +255,158 @@ class TinbetExecutor:
 #  SISTEMA DE VISIÓN — apuntar_a_cuota()
 # ══════════════════════════════════════════════════════════════════════════════
 
-async def apuntar_a_cuota(
-    page: Page,
+async def apuntar_y_clicar_produccion(
+    page,
     ser: serial.Serial,
-    selector: str = 'button:has(div[url*="collapse-expand-icon.svg"])',
+    selector: str,
     timeout_ms: int = 8_000,
     handshake_timeout: float = 10.0,
-) -> bool:
-    """
-    Sistema de visión: localiza un botón en el DOM de Tinbet y ordena al
-    Arduino que mueva el ratón físico hasta él.
-
-    FLUJO
-    -----
-    1. Localizar el botón en el DOM con Playwright (sin eventos sintéticos).
-    2. Extraer bounding_box() → coordenadas relativas al viewport.
-    3. Calcular un punto aleatorio dentro de la caja (scatter anti-bot).
-    4. Transformar a coordenadas absolutas del monitor (+ OFFSET).
-    5. Calcular el desplazamiento relativo desde la posición ACTUAL del ratón.
-    6. Enviar comando M,dx,dy\n al Arduino por puerto Serial.
-    7. Esperar confirmación "DONE" del hardware (handshake síncrono).
-
-    REGLAS DE SEGURIDAD APLICADAS
-    ------------------------------
-    ✗ NO se usa page.click() / page.hover() / page.mouse.*
-    ✗ NO se mueve el ratón por software (pyautogui solo en modo lectura)
-    ✓ pyautogui.position() → lectura pasiva de la posición actual del cursor
-    ✓ El movimiento físico real lo ejecuta exclusivamente el Arduino
-
-    Parámetros
-    ----------
-    page             : Página Playwright con Tinbet ya en primer plano.
-    ser              : Puerto serial ya abierto hacia el Arduino (115200 baud).
-    selector         : Selector CSS del botón objetivo.
-    timeout_ms       : Tiempo máximo (ms) esperando que el elemento sea visible.
-    handshake_timeout: Tiempo máximo (s) esperando "DONE" del Arduino.
-
-    Retorna
-    -------
-    True  → Arduino confirmó que el movimiento terminó.
-    False → Error en cualquier paso del flujo.
-    """
-
-    # ── PASO 1: Localizar el elemento en el DOM ────────────────────────────
-    log(f"[TINBET][VISION] Buscando elemento: {selector}")
+) -> tuple[bool, str]:
+    """Rutina de producción (Kill Shot): Aplica scatter aleatorio y ejecuta MC,dx,dy\\n"""
+    log(f"[TINBET][PRODUCCION] Buscando elemento: {selector}")
     try:
         elemento = page.locator(selector).first
         await elemento.wait_for(state="visible", timeout=timeout_ms)
     except Exception as e:
-        log(f"[TINBET][VISION] ✗ Elemento no encontrado o no visible: {e}")
-        return False
+        msg = f"Timeout o selector no encontrado: {selector}"
+        log(f"[TINBET][PRODUCCION] ✗ {msg}")
+        return False, msg
 
-    # ── PASO 2: Extraer bounding_box (coordenadas relativas al viewport) ───
     bbox = await elemento.bounding_box()
     if not bbox:
-        log("[TINBET][VISION] ✗ bounding_box() devolvió None — elemento oculto.")
-        return False
+        return False, "bounding_box() devolvió None"
 
-    log(
-        f"[TINBET][VISION] BBox → "
-        f"x={bbox['x']:.1f} y={bbox['y']:.1f} "
-        f"w={bbox['width']:.1f} h={bbox['height']:.1f}"
-    )
-
-    # ── PASO 3: Scatter aleatorio anti-bot ────────────────────────────────
-    # Margen del 20% desde cada borde para evitar el centro exacto y los bordes.
-    # Resultado: el punto cae en el 60% central de la caja, de forma aleatoria.
+    # Scatter aleatorio anti-bot (Margen del 20%)
     margen_x = bbox["width"]  * 0.20
     margen_y = bbox["height"] * 0.20
+    rel_x = random.uniform(bbox["x"] + margen_x, bbox["x"] + bbox["width"]  - margen_x)
+    rel_y = random.uniform(bbox["y"] + margen_y, bbox["y"] + bbox["height"] - margen_y)
 
-    # Coordenadas relativas al viewport con scatter
-    rel_x = random.uniform(
-        bbox["x"] + margen_x,
-        bbox["x"] + bbox["width"]  - margen_x,
-    )
-    rel_y = random.uniform(
-        bbox["y"] + margen_y,
-        bbox["y"] + bbox["height"] - margen_y,
-    )
-
-    log(f"[TINBET][VISION] Punto viewport (scatter) → ({rel_x:.1f}, {rel_y:.1f})")
-
-    # ── PASO 4: Compensación OS — viewport → coordenadas absolutas monitor ─
-    # Los offsets se configuran al principio del archivo.
-    # rel_x / rel_y son relativas al viewport del navegador.
-    # abs_x / abs_y son las coordenadas reales en el espacio de pantalla de Windows.
+    # Offset Monitor
     abs_x = int(rel_x) + OFFSET_MONITOR_X
     abs_y = int(rel_y) + OFFSET_MONITOR_Y
 
-    log(
-        f"[TINBET][VISION] Offset aplicado → "
-        f"(+{OFFSET_MONITOR_X}, +{OFFSET_MONITOR_Y}) "
-        f"= absoluto ({abs_x}, {abs_y})"
-    )
-
-    # ── PASO 5: Cálculo diferencial — posición actual → objetivo ──────────
-    # Se usa ctypes (GetCursorPos) en MODO LECTURA PASIVA únicamente.
-    # NO se mueve el ratón por software.
+    # Diferencial actual
     pt = POINT()
     user32.GetCursorPos(ctypes.byref(pt))
-    cur_x, cur_y  = pt.x, pt.y
-
-    # Desplazamiento relativo que el Arduino necesita recorrer
+    cur_x, cur_y = pt.x, pt.y
     dx = abs_x - cur_x
     dy = abs_y - cur_y
 
-    log(
-        f"[TINBET][VISION] Cursor actual → ({cur_x}, {cur_y}) "
-        f"| Δ relativo → dx={dx:+d} dy={dy:+d}"
-    )
-
-    # ── PASO 6: Transmisión serial al Arduino ─────────────────────────────
-    # Formato exacto: M,dx,dy\n
-    # El comando M (Solo Mover) no hace clic — se envía un clic por separado
-    # cuando el executor decida que es el momento correcto.
-    comando = f"M,{dx},{dy}\n"
-    log(f"[TINBET][VISION] Enviando al Arduino → {comando.strip()}")
+    comando = f"MC,{dx},{dy}\n"
+    log(f"[TINBET][PRODUCCION] Enviando Kill Shot al Arduino → {comando.strip()}")
 
     try:
-        # Limpiar buffer de entrada antes de escribir para evitar respuestas viejas
         ser.reset_input_buffer()
         ser.write(comando.encode("ascii"))
     except serial.SerialException as e:
-        log(f"[TINBET][VISION] ✗ Error al escribir en el puerto Serial: {e}")
-        return False
+        return False, f"Error serial: {e}"
 
-    # ── PASO 7: Handshake síncrono — esperar "DONE" del Arduino ───────────
-    # El Arduino responde "DONE\n" cuando el motor biomimético termina el
-    # movimiento completo (incluidos todos los actos: flick, micro-ajuste,
-    # asentamiento). Esperamos como máximo `handshake_timeout` segundos.
-    log(f"[TINBET][VISION] Esperando DONE del Arduino (timeout={handshake_timeout}s)…")
     deadline = time.monotonic() + handshake_timeout
-    buffer   = ""
-
+    buffer = ""
     while time.monotonic() < deadline:
         if ser.in_waiting:
             chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
             buffer += chunk
-
-            # Procesar todas las líneas disponibles en el buffer
             while "\n" in buffer:
                 linea, buffer = buffer.split("\n", 1)
                 linea = linea.strip()
-
-                if not linea:
-                    continue
-
-                log(f"[TINBET][VISION] Arduino responde → '{linea}'")
-
                 if linea == "DONE":
-                    log("[TINBET][VISION] ✓ Movimiento confirmado por hardware.")
-                    return True
-
+                    log("[TINBET][PRODUCCION] ✓ Kill Shot confirmado por hardware.")
+                    return True, "Hardware OK"
                 if linea == "DISABLED":
-                    log("[TINBET][VISION] ✗ Arduino desactivado (toggle en OFF).")
-                    return False
+                    return False, "Arduino DISABLED"
+        time.sleep(0.005)
 
-        time.sleep(0.005)   # poll cada 5 ms para no saturar la CPU
+    return False, "Timeout esperando DONE del Arduino"
 
-    log(
-        f"[TINBET][VISION] ✗ Timeout ({handshake_timeout}s): "
-        f"Arduino no respondió DONE."
-    )
-    return False
+
+async def calibrar_elemento(
+    page,
+    ser: serial.Serial,
+    selector: str,
+    timeout_ms: int = 8_000,
+    handshake_timeout: float = 10.0,
+) -> tuple[bool, str]:
+    """Rutina de auditoría física (6 puntos): Recorre los bordes y el centro usando M,dx,dy\\n"""
+    log(f"[TINBET][CALIBRACION] Buscando elemento: {selector}")
+    try:
+        elemento = page.locator(selector).first
+        await elemento.wait_for(state="visible", timeout=timeout_ms)
+    except Exception as e:
+        msg = f"Timeout o selector no encontrado: {selector}"
+        log(f"[TINBET][CALIBRACION] ✗ {msg}")
+        return False, msg
+
+    bbox = await elemento.bounding_box()
+    if not bbox:
+        return False, "bounding_box() devolvió None"
+
+    pad = 1.0
+    pad = min(pad, bbox["width"] / 2.0 - 0.5, bbox["height"] / 2.0 - 0.5)
+    pad = max(pad, 0.0)
+
+    cal_x = bbox["x"] + pad
+    cal_y = bbox["y"] + pad
+    cal_w = bbox["width"] - (pad * 2)
+    cal_h = bbox["height"] - (pad * 2)
+
+    puntos = [
+        ("Esquina 1 (Arr-Izq)", cal_x, cal_y),
+        ("Esquina 2 (Arr-Der)", cal_x + cal_w, cal_y),
+        ("Esquina 3 (Abj-Der)", cal_x + cal_w, cal_y + cal_h),
+        ("Esquina 4 (Abj-Izq)", cal_x, cal_y + cal_h),
+        ("Esquina 1 (Arr-Izq, vuelta)", cal_x, cal_y),
+        ("Centro del Botón", bbox["x"] + bbox["width"] / 2, bbox["y"] + bbox["height"] / 2),
+    ]
+
+    for i, (nombre_pto, rel_x, rel_y) in enumerate(puntos):
+        abs_x = int(rel_x) + OFFSET_MONITOR_X
+        abs_y = int(rel_y) + OFFSET_MONITOR_Y
+
+        log(f"[TINBET][CALIBRACION] 📍 {nombre_pto} físico: X={abs_x}, Y={abs_y}")
+
+        pt = POINT()
+        user32.GetCursorPos(ctypes.byref(pt))
+        dx = abs_x - pt.x
+        dy = abs_y - pt.y
+
+        comando = f"M,{dx},{dy}\n"
+        log(f"[TINBET][CALIBRACION] Enviando → {comando.strip()}")
+
+        try:
+            ser.reset_input_buffer()
+            ser.write(comando.encode("ascii"))
+        except Exception as e:
+            return False, f"Error serial: {e}"
+
+        deadline = time.monotonic() + handshake_timeout
+        buffer = ""
+        movimiento_ok = False
+        while time.monotonic() < deadline:
+            if ser.in_waiting:
+                chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+                buffer += chunk
+                while "\n" in buffer:
+                    linea, buffer = buffer.split("\n", 1)
+                    linea = linea.strip()
+                    if linea == "DONE":
+                        log(f"[TINBET][CALIBRACION] ✓ {nombre_pto} alcanzado.")
+                        movimiento_ok = True
+                        break
+                    if linea == "DISABLED":
+                        return False, "Arduino DISABLED"
+            if movimiento_ok: break
+            time.sleep(0.005)
+
+        if not movimiento_ok:
+            return False, f"Timeout DONE en {nombre_pto}"
+
+        if i < len(puntos) - 1:
+            await asyncio.sleep(2.0)
+
+    log("[TINBET][CALIBRACION] ✓ Auditoría de 6 puntos completada.")
+    return True, "Calibración completada"
 
 
 # ── Conexión AdsPower ─────────────────────────────────────────────────
@@ -549,29 +540,22 @@ if __name__ == "__main__":
             # Pequeña pausa para que el OS termine la animación de foco
             await asyncio.sleep(0.4)
 
-            # -- Fase 2: apuntar al botón con el ratón físico ----------------
-            # El selector por defecto busca el ícono collapse-expand de Tinbet.
-            # Puedes pasar un selector diferente según el botón que necesites.
+            # -- Fase 2: Colapsar/Expandir barra lateral ---------------------
+            selector_sidebar = 'button:has(div[url*="collapse-expand-icon.svg"])'
+            log(f"[TINBET] ── Acción: Moviendo al botón de la barra lateral ──")
+            
             movio = await apuntar_a_cuota(
                 page             = tinbet_page,
                 ser              = ser,
-                selector         = 'button:has(div[url*="collapse-expand-icon.svg"])',
+                selector         = selector_sidebar,
                 timeout_ms       = 8_000,
                 handshake_timeout= 10.0,
             )
 
             if movio:
-                log("[TINBET] ✓ Ratón posicionado. Listo para hacer clic.")
-                # -- Fase 3 (ejemplo): enviar el clic al Arduino -------------
-                # El clic se envía con el comando "C\n", separado del movimiento
-                # para poder decidir el momento exacto de forma independiente.
-                ser.reset_input_buffer()
-                ser.write(b"C\n")
-                # Esperar confirmación del clic
-                resp = ser.readline().decode("ascii", errors="ignore").strip()
-                log(f"[TINBET] Respuesta al clic → '{resp}'")
+                log("[TINBET] ✓ Ratón posicionado físicamente sobre el botón (Modo Hover - SIN CLIC).")
             else:
-                log("[TINBET] ✗ El ratón no llegó al destino. Abortando.")
+                log("[TINBET] ✗ Error: El ratón no llegó al destino. Acción abortada.")
 
             ser.close()
             log("[TINBET] Puerto serial cerrado.")
