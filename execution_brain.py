@@ -16,6 +16,7 @@ import os
 import re
 import time
 import sys
+import random
 import httpx
 from pathlib import Path
 from playwright.async_api import async_playwright, Page
@@ -478,15 +479,15 @@ async def queue_monitor(get_pages):
                                 log("[TINBET] ✓ Clic físico en el menú realizado con éxito.")
                                 
                                 # Pausa breve para que el DOM reaccione al clic
-                                await asyncio.sleep(1.0)
+                                await asyncio.sleep(random.uniform(0.5, 1.2))
                                 
                                 # =========================================================
-                                # PASO 2: BOTÓN BUSCAR (MODO CALIBRACIÓN)
+                                # PASO 2: BOTÓN BUSCAR (MODO PRODUCCIÓN - KILL SHOT)
                                 # =========================================================
                                 selector_buscar = 'button.navigation_eu_fe_BetSearch_button[title="Buscar"], button:has(div[url*="icon.search.svg"])'
-                                log(f"[TINBET] ── Acción: Calibrando botón Buscar (Iframe) ──")
+                                log(f"[TINBET] ── Acción: Clic en botón Buscar (Iframe) ──")
                                 
-                                movio_cal, razon_cal = await calibrar_elemento(
+                                movio_cal, razon_cal = await apuntar_y_clicar_produccion(
                                     page              = frame_bti,
                                     ser               = ser,
                                     selector          = selector_buscar,
@@ -495,10 +496,190 @@ async def queue_monitor(get_pages):
                                 )
                                 
                                 if not movio_cal:
-                                    log(f"[TINBET] ✗ Falló el Paso 2 (Calibración): {razon_cal}")
+                                    log(f"[TINBET] ✗ Falló el Paso 2 (Clic en Buscar): {razon_cal}")
                                     return False
                                     
-                                log("[TINBET] ✓ Calibración del botón Buscar completada con éxito.")
+                                log("[TINBET] ✓ Clic físico en el botón Buscar realizado con éxito.")
+                                
+                                # =========================================================
+                                # PASO 3: INSERCIÓN BIOMIMÉTICA DE TEXTO (HARDWARE)
+                                # =========================================================
+                                # Extraer keyword a buscar
+                                keyword = ""
+                                if leg_tinbet:
+                                    keyword = leg_tinbet.get("search_keyword", "")
+                                elif leg_pinnacle:
+                                    keyword = leg_pinnacle.get("search_keyword", "")
+                                    
+                                if not keyword:
+                                    log("[TINBET] ⚠ No hay keyword de búsqueda definida. Abortando Paso 3.")
+                                    return False
+
+                                log(f"[TINBET] ── Acción: Escribiendo vía Hardware '{keyword}' ──")
+                                
+                                # Pausa humana simulando movimiento de la mano al teclado
+                                await asyncio.sleep(random.uniform(0.4, 0.8))
+                                
+                                # Enviar Texto
+                                cmd_text = f"T,{keyword}\n"
+                                log(f"[TINBET][HARDWARE] Enviando texto: {cmd_text.strip()}")
+                                try:
+                                    ser.reset_input_buffer()
+                                    ser.write(cmd_text.encode("ascii"))
+                                except Exception as e:
+                                    log(f"[TINBET] ✗ Error escribiendo texto en serial: {e}")
+                                    return False
+                                    
+                                # Esperar DONE del texto
+                                deadline = time.monotonic() + 10.0
+                                buffer = ""
+                                text_ok = False
+                                while time.monotonic() < deadline:
+                                    if ser.in_waiting:
+                                        chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+                                        buffer += chunk
+                                        while "\n" in buffer:
+                                            linea, buffer = buffer.split("\n", 1)
+                                            if linea.strip() == "DONE":
+                                                text_ok = True
+                                                break
+                                    if text_ok: break
+                                    await asyncio.sleep(0.01)
+                                    
+                                if not text_ok:
+                                    log("[TINBET] ✗ Timeout esperando DONE tras tipeo de texto.")
+                                    return False
+                                    
+                                log("[TINBET][HARDWARE] ✓ Texto insertado por Arduino.")
+                                
+                                # Micro-retraso antes del Enter
+                                await asyncio.sleep(random.uniform(0.1, 0.3))
+                                
+                                # Enviar ENTER
+                                cmd_enter = "K,ENTER\n"
+                                log(f"[TINBET][HARDWARE] Presionando: ENTER")
+                                try:
+                                    ser.reset_input_buffer()
+                                    ser.write(cmd_enter.encode("ascii"))
+                                except Exception as e:
+                                    log(f"[TINBET] ✗ Error enviando ENTER: {e}")
+                                    return False
+                                    
+                                # Esperar DONE del Enter
+                                deadline = time.monotonic() + 5.0
+                                buffer = ""
+                                enter_ok = False
+                                while time.monotonic() < deadline:
+                                    if ser.in_waiting:
+                                        chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+                                        buffer += chunk
+                                        while "\n" in buffer:
+                                            linea, buffer = buffer.split("\n", 1)
+                                            if linea.strip() == "DONE":
+                                                enter_ok = True
+                                                break
+                                    if enter_ok: break
+                                    await asyncio.sleep(0.01)
+                                    
+                                if not enter_ok:
+                                    log("[TINBET] ✗ Timeout esperando DONE tras presionar ENTER.")
+                                    return False
+                                    
+                                log("[TINBET][HARDWARE] ✓ Búsqueda gatillada (ENTER).")
+                                
+                                # =========================================================
+                                # PASO 4: EVALUACIÓN Y SELECCIÓN DE EVENTO
+                                # =========================================================
+                                log(f"[TINBET] ── Acción: Esperando resultados de búsqueda ──")
+                                
+                                import difflib
+                                
+                                # Extraer nombre del evento completo
+                                evento_base = leg_tinbet.get("evento", "") if leg_tinbet else ""
+                                if not evento_base:
+                                    evento_base = leg_pinnacle.get("evento", "") if leg_pinnacle else ""
+                                    
+                                if not evento_base:
+                                    log("[TINBET] ✗ No se pudo extraer el nombre del evento de la surebet. Abortando Paso 4.")
+                                    return False
+                                    
+                                # Normalizar separadores a ' vs ' para favorecer el fuzzy match
+                                surebet_str = evento_base.replace(" - ", " vs ").replace("-", " vs ").lower()
+                                
+                                try:
+                                    container_sel = '.master_fe_SearchResults_cardsWrapper, .master_fe_SearchResults_noMoreResults'
+                                    container = frame_bti.locator(container_sel).first
+                                    await container.wait_for(state="visible", timeout=12_000)
+                                    
+                                    clase = await container.get_attribute("class")
+                                    if clase and "noMoreResults" in clase:
+                                        log("[TINBET] ✗ No se encontraron resultados (noMoreResults). Abortando.")
+                                        return False
+                                        
+                                except Exception as e:
+                                    log(f"[TINBET] ✗ Timeout esperando el contenedor de resultados: {e}")
+                                    return False
+                                    
+                                log("[TINBET][MATCHING] Contenedor de resultados cargado.")
+                                
+                                selector_evento = '.master_fe_SearchResults_cardsWrapper button.master_fe_Event_container'
+                                botones_evento = frame_bti.locator(selector_evento)
+                                count = await botones_evento.count()
+                                
+                                if count == 0:
+                                    log("[TINBET] ✗ No se encontraron botones de evento dentro del contenedor.")
+                                    return False
+                                    
+                                log(f"[TINBET][MATCHING] Analizando {count} eventos para: '{surebet_str}'")
+                                
+                                mejor_score = 0.0
+                                mejor_boton = None
+                                mejor_match_str = ""
+                                
+                                for i in range(count):
+                                    boton = botones_evento.nth(i)
+                                    parts = boton.locator('.master_fe_Event_participantName')
+                                    p_count = await parts.count()
+                                    
+                                    if p_count >= 2:
+                                        pt1 = await parts.nth(0).inner_text()
+                                        pt2 = await parts.nth(1).inner_text()
+                                        match_str = f"{pt1.strip()} vs {pt2.strip()}"
+                                        
+                                        score = difflib.SequenceMatcher(None, surebet_str, match_str.lower()).ratio() * 100
+                                        log(f"[TINBET][MATCHING] - '{match_str}' -> Score: {score:.1f}%")
+                                        
+                                        if score > mejor_score:
+                                            mejor_score = score
+                                            mejor_boton = boton
+                                            mejor_match_str = match_str
+                                
+                                if mejor_score > 70.0 and mejor_boton is not None:
+                                    log(f"[TINBET][MATCHING] ✓ GANADOR: '{mejor_match_str}' (Score: {mejor_score:.1f}%)")
+                                    
+                                    try:
+                                        await mejor_boton.scroll_into_view_if_needed()
+                                        await asyncio.sleep(0.5)
+                                    except Exception:
+                                        pass
+                                        
+                                    log("[TINBET] ── Acción: Clic en Evento Ganador (Kill Shot) ──")
+                                    movio_ev, razon_ev = await apuntar_y_clicar_produccion(
+                                        page              = frame_bti,
+                                        ser               = ser,
+                                        elemento          = mejor_boton,
+                                        timeout_ms        = 5_000,
+                                        handshake_timeout = 10.0,
+                                    )
+                                    
+                                    if not movio_ev:
+                                        log(f"[TINBET] ✗ Falló Kill Shot al evento: {razon_ev}")
+                                        return False
+                                        
+                                    log("[TINBET] ✓ Evento seleccionado físicamente.")
+                                else:
+                                    log(f"[TINBET] ✗ Ningún evento superó el umbral del 70%. Mejor score: {mejor_score:.1f}%")
+                                    return False
                                 
                             else:
                                 log("[TINBET] ⚠ Arduino no conectado, omitiendo movimiento físico.")

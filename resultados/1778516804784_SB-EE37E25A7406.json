@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-EE37E25A7406",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "SB-EE37E25A7406",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.85,
+    "tiempo": "15 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Tsitsipas, Petros - Mecarelli, Michele",
+      "liga": "ITF Men Reggio Emilia - R1",
+      "search_keyword": "Tsitsipas",
+      "mercado": "TO(2.5) - Sets",
+      "cuota": 2.38,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Petros Tsitsipas - Michele Mecarelli",
+      "liga": "ITF. ITF 25. Reggio Emilia. Clay. Italy",
+      "search_keyword": "Tsitsipas",
+      "mercado": "TU(2.5) - Sets",
+      "cuota": 1.75,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778516792004,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1778516792004,
+    "inicio_analisis": 1778516792259.537,
+    "fin_analisis": 1778516804784.7412,
+    "duracion_ms": 12525
+  }
+}

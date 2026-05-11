@@ -8,8 +8,7 @@ from . import pinnacle_tennis_rules
 from . import pinnacle_baseball_rules
 
 def log(msg: str):
-    pass
-    # print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 class PinnacleExecutor:
     """
@@ -757,140 +756,127 @@ class PinnacleExecutor:
             pass
 
         # ── Esperar y evaluar resultados ────────────────────────────────
-        start_wait = _time.time()
-        best_item = None
-        best_score = -1.0
-        best_text = ""
-        found_results = False
-
-        while _time.time() - start_wait < 5.0:
-            best_item = None
-            best_score = -1.0
-            best_text = ""
-
-            # ── Detectar "Sin resultados" ───────────────────────────
+        log(f"[PINNACLE][DEBUG] Esperando contenedor principal 'main .contentBlock'...")
+        start_t = time.time()
+        try:
+            await self.page.wait_for_selector("main .contentBlock", state="visible", timeout=5000)
+            log(f"[PINNACLE][DEBUG] Contenedor encontrado en {time.time() - start_t:.2f} segundos.")
+        except Exception:
             try:
                 sin_resultados = self.page.locator("text='Sin resultados'").first
-                if await sin_resultados.is_visible(timeout=200):
+                if await sin_resultados.is_visible(timeout=500):
                     log(f"[PINNACLE][SEARCH] ✗ 'Sin resultados' detectado para '{keyword}'. Evento no existe.")
                     return False
             except Exception:
                 pass
-
-            # ── Buscar filas de resultados ──────────────────────────
-            row_loc = self.page.locator("div[data-test-id*='row-']")
-            row_count = await row_loc.count()
-
-            if row_count == 0:
-                # Fallback genérico
-                fallback_loc = self.page.locator(f"div:has-text('{keyword}')")
-                all_fallback = await fallback_loc.all()
-                valid_indices = await fallback_loc.evaluate_all("""els => {
-                    return els.map((el, index) => {
-                        const hasChildren = el.children.length > 0;
-                        const len = el.innerText.length;
-                        return (hasChildren && len > 20 && len < 500) ? index : -1;
-                    }).filter(i => i !== -1);
-                }""")
-                result_items = [all_fallback[i] for i in valid_indices]
-                valid_items = []
-                for item in result_items:
-                    try:
-                        is_valid = await item.evaluate("""el => {
-                            const badParent = el.closest('aside, header, nav, [class*="betslip"], [class*="BetSlip"], [class*="sidebar"]');
-                            return !badParent;
-                        }""")
-                        if is_valid:
-                            valid_items.append(item)
-                    except Exception:
-                        pass
-                result_items = valid_items
-            else:
-                result_items = await row_loc.all()
-
-            if result_items:
-                found_results = True
-                log(f"[PINNACLE][SEARCH] {len(result_items)} candidatos encontrados, evaluando...")
-
-            for item in result_items:
-                try:
-                    text = (await item.inner_text()).strip()
-
-                    # ── Validación de deporte por URL ──────────
-                    if expected_sport_url:
-                        href = (await item.evaluate("""el => {
-                            const link = el.querySelector('a[class*="rowLink"]') ||
-                                         el.querySelector('a[href]');
-                            return link ? link.getAttribute('href') : '';
-                        }""")).strip()
-                        if not href:
-                            continue
-
-                        href_lower = href.lower()
-                        sport_segment = f"/{expected_sport_url}/"
-
-                        # Filtro anti-eSports
-                        if expected_sport_url == "soccer" and "/esports/" in href_lower:
-                            log(f"[PINNACLE][SPORT] Descartado (eSports): '{href}'")
-                            continue
-
-                        if sport_segment not in href_lower:
-                            log(f"[PINNACLE][SPORT] Descartado: '{href}' no contiene '{sport_segment}'")
-                            continue
-                        else:
-                            log(f"[PINNACLE][SPORT] ✓ URL OK: '{href}'")
-
-                    score = self._score_result(text, evento, canal)
-                    log(f"[PINNACLE][SCORE] {score:.3f} -> '{text.replace(chr(10), ' ')[:80]}...'")
-                    if score > best_score:
-                        best_score = score
-                        best_item = item
-                        best_text = text
-                except Exception as e:
-                    log(f"[PINNACLE][SEARCH] Error evaluando candidato: {e}")
-
-            if best_score >= 0.4:
-                break
-
-            await asyncio.sleep(0.3)
-
-        # ── Verificar resultado final ───────────────────────────────────
-        if not found_results:
-            # Detección final de "Sin resultados"
+            log(f"[PINNACLE][DEBUG] Timeout esperando .contentBlock. ¿Está la página cargando?")
             try:
-                sin_resultados = self.page.locator("text='Sin resultados'").first
-                if await sin_resultados.is_visible(timeout=500):
-                    log(f"[PINNACLE][SEARCH] ✗ 'Sin resultados' para '{keyword}'. Evento no disponible.")
-                    return False
-            except Exception:
-                pass
-            log(f"[PINNACLE][SEARCH] ✗ No se encontraron resultados para '{keyword}'. Abortando.")
+                main_text = await self.page.locator("main").inner_text()
+                log(f"[PINNACLE][DEBUG] Texto actual en <main>: {repr(main_text[:200])}")
+                await self.page.screenshot(path="debug_pinnacle_search_fail.png", full_page=True)
+                log("[PINNACLE][DEBUG] Captura guardada en debug_pinnacle_search_fail.png")
+            except Exception as e:
+                log(f"[PINNACLE][DEBUG] Error capturando estado de fallo: {e}")
             return False
 
-        if best_item and best_score >= 0.35:
-            log(f"[PINNACLE][SEARCH] ✓ Candidato encontrado (score: {best_score:.3f})")
+        # ── Extracción de Candidatos (Selectores Universales) ───────────
+        selector_candidatos = 'main .contentBlock div[class*="row-"], main .contentBlock a[href*="/match/"]'
+        candidatos = self.page.locator(selector_candidatos)
+        
+        log(f"[PINNACLE][DEBUG] Esperando a que se poblen los resultados en el DOM...")
+        try:
+            await self.page.wait_for_selector(selector_candidatos, state="attached", timeout=4000)
+        except Exception:
+            pass
+            
+        count = await candidatos.count()
+        log(f"[PINNACLE][DEBUG] Elementos candidatos contados: {count}")
+        
+        if count == 0:
+            log(f"[PINNACLE][SEARCH] ✗ No se encontraron filas para '{keyword}'. Ejecutando volcado DOM...")
+            try:
+                main_html = await self.page.locator("main").inner_html()
+                import re
+                test_ids = set(re.findall(r'data-test-id="([^"]+)"', main_html))
+                log(f"[PINNACLE][DEBUG] data-test-id encontrados en <main>: {test_ids}")
+                
+                main_text = await self.page.locator("main").inner_text()
+                log(f"[PINNACLE][DEBUG] Texto actual en <main>: {repr(main_text[:300])}")
+                
+                await self.page.screenshot(path="debug_pinnacle_search_empty.png", full_page=True)
+                log("[PINNACLE][DEBUG] Captura de emergencia guardada en debug_pinnacle_search_empty.png")
+            except Exception as e:
+                log(f"[PINNACLE][DEBUG] Error en radiografia DOM: {e}")
+            return False
+
+        import difflib
+        # El parámetro 'evento' se extrajo de pinnacle_leg.get("evento", "") en execute()
+        target_string = evento.lower().replace("-", " ").replace("vs", " ")
+            
+        target_string = target_string.lower().replace("-", " ")
+        log(f"[PINNACLE][MATCHING] Evaluando {count} candidatos contra target: '{target_string}'")
+
+        best_score = 0.0
+        best_item = None
+        best_text = ""
+
+        for i in range(count):
+            item = candidatos.nth(i)
+            try:
+                raw_text = await item.inner_text()
+                clean_text = " ".join(raw_text.split()).lower()
+                
+                # Filtro de ruido: Ignorar cabeceras o divs vacíos
+                if len(clean_text) < 5:
+                    continue
+                
+                score = difflib.SequenceMatcher(None, target_string, clean_text).ratio() * 100
+                log(f"[PINNACLE][MATCHING] [{i}] Score: {score:.1f}% -> '{clean_text[:80]}'")
+
+                if score > best_score:
+                    best_score = score
+                    best_item = item
+                    best_text = clean_text
+            except Exception as e:
+                log(f"[PINNACLE][MATCHING] Error evaluando fila {i}: {e}")
+
+        # ── Ejecución (Nativa y Veloz) ──────────────────────────────────
+        if best_item:
+            log(f"[PINNACLE][MATCHING] ✓ Mejor candidato seleccionado (Score: {best_score:.1f}%).")
+            
+            # Validación de Seguridad por URL (Capa Protectora)
+            if expected_sport_url:
+                try:
+                    href = (await best_item.evaluate("""el => {
+                        const link = el.tagName === 'A' ? el : el.querySelector('a[href]');
+                        return link ? link.getAttribute('href') : '';
+                    }""")).strip().lower()
+                    
+                    if not href:
+                        log(f"[PINNACLE][MATCHING] ⚠ No se encontró enlace (href) en el candidato para validar deporte.")
+                    elif f"/{expected_sport_url.lower()}/" not in href and expected_sport_url.lower() not in href:
+                        log(f"[PINNACLE][MATCHING] ✗ Abortando: El enlace '{href}' NO pertenece al deporte '{expected_sport_url}'.")
+                        return False
+                    else:
+                        log(f"[PINNACLE][MATCHING] ✓ Validación URL OK: '{expected_sport_url}' presente en '{href}'.")
+                except Exception as e:
+                    log(f"[PINNACLE][MATCHING] Error validando URL del candidato: {e}")
+
             try:
                 await best_item.scroll_into_view_if_needed()
-                try:
-                    await search_input.blur()
-                except Exception:
-                    pass
-
-                link = best_item.locator("a").first
-                target_to_click = link if await link.count() > 0 else best_item
-                await target_to_click.click()
-
+                await asyncio.sleep(0.1)  # Breve pausa para asentar DOM
+                await best_item.click()
+                
                 try:
                     await self.page.wait_for_url(lambda url: "/search/" not in url, timeout=3000)
                 except Exception:
                     pass
-
+                    
                 return True
-
             except Exception as e:
-                log(f"[PINNACLE][SEARCH] Error al navegar al evento: {e}")
+                log(f"[PINNACLE][SEARCH] ✗ Error al hacer clic nativo: {e}")
                 return False
-
-        log(f"[PINNACLE][SEARCH] ✗ Ningún candidato superó el umbral (mejor score: {best_score:.3f}). Abortando.")
-        return False
+        else:
+            log(f"[PINNACLE][SEARCH] ✗ No se encontró ningún candidato válido para hacer clic.")
+            return False
 

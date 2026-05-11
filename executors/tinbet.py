@@ -258,14 +258,19 @@ class TinbetExecutor:
 async def apuntar_y_clicar_produccion(
     page,
     ser: serial.Serial,
-    selector: str,
+    selector: str = None,
     timeout_ms: int = 8_000,
     handshake_timeout: float = 10.0,
+    elemento = None
 ) -> tuple[bool, str]:
     """Rutina de producción (Kill Shot): Aplica scatter aleatorio y ejecuta MC,dx,dy\\n"""
-    log(f"[TINBET][PRODUCCION] Buscando elemento: {selector}")
     try:
-        elemento = page.locator(selector).first
+        if elemento is None:
+            log(f"[TINBET][PRODUCCION] Buscando elemento: {selector}")
+            elemento = page.locator(selector).first
+        else:
+            log("[TINBET][PRODUCCION] Elemento Locator pre-resuelto recibido.")
+            
         await elemento.wait_for(state="visible", timeout=timeout_ms)
     except Exception as e:
         msg = f"Timeout o selector no encontrado: {selector}"
@@ -544,7 +549,7 @@ if __name__ == "__main__":
             selector_sidebar = 'button:has(div[url*="collapse-expand-icon.svg"])'
             log(f"[TINBET] ── Acción: Moviendo al botón de la barra lateral ──")
             
-            movio = await apuntar_a_cuota(
+            movio, razon = await calibrar_elemento(
                 page             = tinbet_page,
                 ser              = ser,
                 selector         = selector_sidebar,

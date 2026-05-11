@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "SB-C5DEF613C540",
+  "status": "ERROR",
+  "error": "name 'team1' is not defined",
+  "oportunidad": {
+    "id_oportunidad": "SB-C5DEF613C540",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.8,
+    "tiempo": "3 min",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "NEOM Sports Club - Al Shabab Riyadh",
+      "liga": "Saudi Arabia - Pro League",
+      "search_keyword": "NEOM",
+      "mercado": "TO(4) - Corners",
+      "cuota": 2.16,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Neom SC - Al Shabab Riyadh",
+      "liga": "Saudi Arabia. Saudi Arabia. Professional League",
+      "search_keyword": "NEOM",
+      "mercado": "TU(4) - Corners",
+      "cuota": 1.89,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778520882240,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1778520882240,
+    "inicio_analisis": 1778520882403.237,
+    "fin_analisis": 1778520883736.2515,
+    "duracion_ms": 1333
+  }
+}

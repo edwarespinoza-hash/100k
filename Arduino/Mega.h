@@ -1,9 +1,9 @@
 #include <EEPROM.h>
 
 // ==========================================================
-//   MOTOR BIOMIMÉTICO V6.1 - PRODUCCIÓN FINAL
+//   MOTOR BIOMIMÉTICO V7.1 - PRO (PROPORCIONAL Y SYNC)
 // ==========================================================
-int POLL = 6;           
+int POLL = 10;          // 100Hz - Sincronía perfecta con USB
 
 long actualAbsX = 0; 
 long actualAbsY = 0;
@@ -20,9 +20,7 @@ void setup() {
   pinMode(13, OUTPUT);
   randomSeed(analogRead(0));
   
-  // LÓGICA DEL BOTÓN RESET + EEPROM (TOGGLE ON/OFF)
   uint8_t estadoAnterior = EEPROM.read(0);
-  
   if (estadoAnterior == 1) {
     botActivado = false;
     EEPROM.write(0, 0); 
@@ -50,7 +48,6 @@ void loop() {
         return; 
       }
 
-      // COMANDO MC: MOVER Y CLIC (Ej: MC,120,-40)
       if (data.startsWith("MC,")) {
         int coma1 = data.indexOf(',');
         int coma2 = data.indexOf(',', coma1 + 1);
@@ -61,7 +58,6 @@ void loop() {
           Serial.println("DONE"); 
         }
       } 
-      // COMANDO M: SOLO MOVER (Ej: M,50,50)
       else if (data.startsWith("M,")) {
         int coma1 = data.indexOf(',');
         int coma2 = data.indexOf(',', coma1 + 1);
@@ -72,12 +68,28 @@ void loop() {
           Serial.println("DONE"); 
         }
       } 
-      // COMANDO C: SOLO CLIC (Ej: C)
       else if (data == "C") {
         ejecutarClick();
         Serial.println("DONE"); 
       }
-      // COMANDO S: SPEED FACTOR (Ej: S,1.2)
+      else if (data.startsWith("T,")) {
+        String texto = data.substring(2);
+        for(int i = 0; i < texto.length(); i++) {
+          Serial.write(0xFC); delayMicroseconds(100);
+          Serial.write((uint8_t)texto[i]);
+          delay(random(5, 15)); // Tipeo a MUY alta velocidad
+        }
+        Serial.println("DONE");
+      }
+      else if (data.startsWith("K,")) {
+        String tecla = data.substring(2);
+        if (tecla == "ENTER") {
+          Serial.write(0xFB); delayMicroseconds(100);
+          Serial.write(1); // 1 = ENTER según el protocolo del 16u2
+          delay(random(50, 100));
+        }
+        Serial.println("DONE");
+      }
       else if (data.startsWith("S,")) {
         int coma1 = data.indexOf(',');
         if (coma1 != -1) {
@@ -86,6 +98,15 @@ void loop() {
           if (factorVelocidad >= 4.0) factorVelocidad = 4.0;
           Serial.print("SPEED_SET:");
           Serial.println(factorVelocidad);
+        }
+      }
+      else if (data.startsWith("P,")) {
+        int coma1 = data.indexOf(',');
+        if (coma1 != -1) {
+          POLL = data.substring(coma1 + 1).toInt();
+          if (POLL < 1) POLL = 1; 
+          Serial.print("POLL_SET:");
+          Serial.println(POLL);
         }
       }
     }
@@ -103,44 +124,42 @@ void ejecutarMovimiento(int tx, int ty, bool conClick) {
   float distTotal = sqrt(pow(tx - actualAbsX, 2) + pow(ty - actualAbsY, 2));
   if (distTotal < 2.0 && !conClick) return;
 
-  // LÓGICA DE DISTANCIA CORTA REFORZADA (Aún más lento para trayectos pequeños)
   float distMult = 1.0;
   if (distTotal < 150.0) {
-    // Baja hasta un 15% de la velocidad física base si el movimiento es ínfimo
     distMult = 0.15 + (distTotal / 150.0) * 0.85; 
   }
 
-  // Objetivo Fantasma (Error grueso)
+  // LOGICA PROPORCIONAL: El error es dinámico según la distancia
   int ghostX = tx; int ghostY = ty;
   if (distTotal > 15.0) {
-    int errorX = random(8, 23) * (random(0, 2) == 0 ? 1 : -1);
-    int errorY = random(8, 23) * (random(0, 2) == 0 ? 1 : -1);
+    int maxError = distTotal * 0.15; // 15% de error
+    if (maxError < 3) maxError = 3;  // Mínimo desvío
+    if (maxError > 20) maxError = 20; // Tope máximo para no enloquecer en cruces largos
+    
+    int errorX = random(2, maxError + 1) * (random(0, 2) == 0 ? 1 : -1);
+    int errorY = random(2, maxError + 1) * (random(0, 2) == 0 ? 1 : -1);
     ghostX = tx + errorX;
     ghostY = ty + errorY;
   }
 
-  // Pre-Objetivo (Solo si hay click activamos el Asentamiento de la Fase 3)
   bool hayAsentamiento = false;
   int preX = tx; int preY = ty;
   
   if (conClick) {
     hayAsentamiento = (random(100) < 60);
     if (hayAsentamiento) {
-      preX = tx + random(1, 5) * (random(0, 2) == 0 ? 1 : -1);
-      preY = ty + random(1, 5) * (random(0, 2) == 0 ? 1 : -1);
+      preX = tx + random(1, 4) * (random(0, 2) == 0 ? 1 : -1);
+      preY = ty + random(1, 4) * (random(0, 2) == 0 ? 1 : -1);
     }
   }
 
-  // ACTO 1: FLICK (Solo si la distancia lo amerita)
   if (distTotal > 15.0) {
     moverWind(ghostX, ghostY, 1, distMult);
     delay(random(25, 55) / factorVelocidad); 
   }
 
-  // ACTO 2: MICRO-AJUSTE
   moverWind(preX, preY, 2, distMult);
 
-  // ACTO 3: ASENTAMIENTO EXACTO (Combinado con el clic)
   if (hayAsentamiento && (actualAbsX != tx || actualAbsY != ty)) {
     delay(random(15, 35) / factorVelocidad); 
     moverWind(tx, ty, 3, distMult);
@@ -148,13 +167,16 @@ void ejecutarMovimiento(int tx, int ty, bool conClick) {
     moverWind(tx, ty, 3, distMult);
   }
 
-  // DISPARO INMEDIATO
   if (conClick) {
     ejecutarClick();
   }
+
+  // SINCRONIZACIÓN OS-PYTHON:
+  // Obliga al Mega a esperar que Windows procese el USB y dibuje el cursor
+  // antes de enviar el "DONE" al script de Python.
+  delay(80); 
 }
 
-// MOTOR FÍSICO
 void moverWind(int tx, int ty, int fase, float distMult) {
   float vX = 0, vY = 0; 
   float wX = 0, wY = 0;
@@ -164,12 +186,12 @@ void moverWind(int tx, int ty, int fase, float distMult) {
   if (fase == 1) {       
     current_G = 12.0 * factorVelocidad * distMult; 
     current_VMAX = 20.0 * factorVelocidad * distMult; 
-    current_W = 2.5; 
+    current_W = 1.0;  // <-- VIENTO REDUCIDO de 2.5 a 1.0 para evitar derrapes
     umbral = 15.0;
   } else if (fase == 2) { 
     current_G = 8.0 * factorVelocidad * distMult;  
     current_VMAX = 7.0 * factorVelocidad * distMult;  
-    current_W = 0.5; 
+    current_W = 0.3;  // <-- VIENTO REDUCIDO de 0.5 a 0.3
     umbral = 5.0;
   } else {                
     current_G = 0.0;  
