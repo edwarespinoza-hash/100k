@@ -1,0 +1,16 @@
+=== ERROR DETECTADO EN PANEL DE CALIBRACIÓN ===
+Fecha/Hora: 2026-05-24 22:42:10
+Contexto: Fase de movimiento de cursor
+Tipo de Excepción: ModuleNotFoundError
+Mensaje del Error: No module named 'reglas_logger'
+-----------------------------------------------
+Traceback Completo (Pila de llamadas):
+Traceback (most recent call last):
+  File "D:\100k\calibracion\server_frente.py", line 1828, in generate
+    spec.loader.exec_module(rule_module)
+  File "<frozen importlib._bootstrap_external>", line 994, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\100k\calibracion\tinbet\futbol\reglas\to_n.py", line 7, in <module>
+    from reglas_logger import log_debug
+ModuleNotFoundError: No module named 'reglas_logger'
+===============================================

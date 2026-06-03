@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calibración V2 - Estructural</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container" style="height: calc(100vh - 4rem); display: flex; flex-direction: column; max-width: 1000px; margin: 0 auto; overflow: hidden; padding: 1rem; box-sizing: border-box;">
+        
+        <!-- PARTE SUPERIOR FIJA (Header y Logs) -->
+        <div style="flex-shrink: 0;">
+            <h1>Calibración Estructural (V2)</h1>
+            <p>Define la plantilla DOM y mapea los mercados al instante. Cero XPath en cada mercado.</p>
+        </header>
+
+        <!-- CONFIGURACIÓN GLOBAL -->
+        <section class="panel" style="margin-bottom: 2rem;">
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 300px;">
+                    <label for="select-casa" style="color: var(--text-muted); font-weight: 600;">Casa de
+                        Apuestas</label>
+                    <select id="select-casa" class="select-box" aria-label="Seleccionar Casa de Apuestas"
+                        onchange="buscarCasa(this.value)">
+                        <option value="" disabled selected>Seleccione...</option>
+                        <option value="pinnacle">Pinnacle</option>
+                        <option value="bet365">Bet365</option>
+                        <option value="bwin">Bwin</option>
+                        <option value="1xbet">1xBet</option>
+                        <option value="betfair">Betfair</option>
+                        <option value="codere">Codere</option>
+                        <option value="betano">Betano</option>
+                        <option value="tinbet">Tinbet</option>
+                    </select>
+                </div>
+
+                <div>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                        <label style="color: var(--text-muted); font-weight: 600; font-size: 0.9rem;">Mensajes del
+                            Sistema</label>
+                        <button class="btn btn-small"
+                            style="background: transparent; border: 1px solid var(--border); color: var(--text-muted);"
+                            onclick="document.getElementById('domLogs').innerHTML='[SISTEMA] Pantalla limpiada...'">Limpiar
+                            Pantalla</button>
+                    </div>
+                    <div class="logs-container" id="domLogs" style="height: 120px;">
+                        [SISTEMA] Interfaz cargada. Esperando acciones...
+                    </div>
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <!-- PARTE INFERIOR CON SCROLL VERTICAL (Secciones 0 a 4) -->
+        <div style="flex: 1; overflow-y: auto; padding-right: 15px; padding-bottom: 2rem;">
+        
+        <!-- SECCIÓN 0: CALIBRACIÓN FÍSICA -->
+        <section class="panel">
+            <h2>Sección 0: Calibración Física (Arduino)</h2>
+            <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <button class="btn btn-purple" onclick="capturarPuntos()">Capturar puntos de
+                    desplazamiento</button>
+                <button class="btn btn-slate" onclick="probarMovimientos()">Probar
+                    Movimientos</button>
+
+                <div style="border-left: 2px solid var(--border); height: 35px; margin: 0 0.5rem;"></div>
+
+                <button class="btn btn-pink" onclick="capturarCuadroVision()">Capturar Cuadro
+                    de Visión (2 ptos)</button>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 1rem; margin-bottom: 0;">
+                * Configura los puntos físicos base para la interacción.
+            </p>
+        </section>
+
+        <!-- SECCIÓN 1: TÉCNICAS DOM -->
+        <section class="panel">
+            <h2>Sección 1: Técnicas DOM (El Esqueleto)</h2>
+            <div class="buttons-grid" style="align-items: end;">
+                <button onclick="testParents()" class="btn">1. Probar Padres</button>
+                <button onclick="testTitles()" class="btn">2. Probar Títulos</button>
+
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <select id="select-titulos-3" class="select-box" style="padding: 0.4rem; font-size: 0.85rem;"
+                        aria-label="Seleccionar título para despliegue">
+                        <option value="" disabled selected>Seleccione Título...</option>
+                    </select>
+                    <button onclick="testCollapse()" class="btn">3. Probar Despliegue</button>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <select id="select-titulos-4" class="select-box" style="padding: 0.4rem; font-size: 0.85rem;"
+                        aria-label="Seleccionar título para cuotas">
+                        <option value="" disabled selected>Seleccione Título...</option>
+                    </select>
+                    <button onclick="testOdds()" class="btn">4. Probar Cuotas</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: EXTRAER MARCADOR -->
+        <section class="panel">
+            <h2>Sección 2: Extraer Marcador y Equipos</h2>
+            <div class="buttons-grid" style="align-items: start;">
+                <button onclick="testScore()" class="btn">Capturar Marcador</button>
+                
+                <div id="scoreBoard" style="display: none; background: #1e293b; border: 2px solid #3b82f6; border-radius: 8px; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.3); width: 100%; max-width: 400px;">
+                    <div style="color: #60a5fa; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; margin-bottom: 0.5rem; letter-spacing: 1px;">Marcador Capturado</div>
+                    <div style="display: flex; justify-content: center; align-items: center; gap: 1rem;">
+                        <div id="scoreTeam1" style="font-size: 1.2rem; font-weight: 600; color: #f8fafc; flex: 1; text-align: right; text-overflow: ellipsis; overflow: hidden; white-space: nowrap;">Local</div>
+                        <div id="scorePoints" style="font-size: 1.8rem; font-weight: 800; color: #fbbf24; background: #0f172a; padding: 0.2rem 0.8rem; border-radius: 4px; border: 1px solid #475569;">0 - 0</div>
+                        <div id="scoreTeam2" style="font-size: 1.2rem; font-weight: 600; color: #f8fafc; flex: 1; text-align: left; text-overflow: ellipsis; overflow: hidden; white-space: nowrap;">Visitante</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: LABORATORIO DE MERCADOS -->
+        <section class="panel">
+            <h2>Sección 3: Laboratorio de Mercados (Mapeo)</h2>
+            <div style="margin-bottom: 1rem; display: flex; align-items: center;">
+                <label for="select-deporte" style="color: var(--text-muted); font-size: 0.9rem; margin-right: 0.5rem;">Deporte Actual:</label>
+                <select id="select-deporte" class="select-box" style="width: 200px;" aria-label="Seleccionar Deporte">
+                    <option value="" disabled selected>Seleccione...</option>
+                    <option value="futbol">Fútbol</option>
+                    <option value="baloncesto">Baloncesto</option>
+                    <option value="tenis">Tenis</option>
+                    <option value="beisbol">Béisbol</option>
+                    <option value="dota2">Dota 2</option>
+                    <option value="cs2">CS2</option>
+                    <option value="lol">LoL</option>
+                    <option value="valorant">Valorant</option>
+                    <option value="hockey">Hockey sobre hielo</option>
+                </select>
+            </div>
+            
+            <!-- Grid de Mercados -->
+            <div id="markets-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.6rem; margin-top: 1.5rem; padding-right: 5px;">
+                <!-- Los mercados se llenarán vía JS -->
+            </div>
+            
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 1.5rem; margin-bottom: 0;">
+                * Leyenda: <span style="display: inline-block; width: 12px; height: 12px; background: #475569; border-radius: 3px; margin: 0 4px;"></span> Plomo (Sin Regla) &nbsp;&nbsp; 
+                <span style="display: inline-block; width: 12px; height: 12px; background: #eab308; border-radius: 3px; margin: 0 4px;"></span> Amarillo (En Análisis) &nbsp;&nbsp; 
+                <span style="display: inline-block; width: 12px; height: 12px; background: #22c55e; border-radius: 3px; margin: 0 4px;"></span> Verde (Regla Autónoma Creada)
+            </p>
+        </section>
+
+        <!-- SECCIÓN 4: PRUEBA FINAL -->
+        <section class="panel" style="margin-bottom: 2rem;">
+            <h2>Sección 4: Simulación y Prueba (Bot en Producción)</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end;">
+                <div class="form-group" style="flex: 1; min-width: 200px; margin-bottom: 0;">
+                    <label for="input-test-mercado" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.3rem;">Mercado a verificar (Ej: Team1 Win):</label>
+                    <input type="text" id="input-test-mercado" class="input-text" placeholder="Escriba el mercado a probar..." style="padding: 0.6rem;">
+                </div>
+                
+                <div style="display: flex; gap: 0.5rem; flex: 2; min-width: 350px;">
+                    <button class="btn btn-warning" style="flex: 1;" onclick="probarReglaCuota()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:5px;vertical-align:middle;display:inline-block"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Verificar Cuota
+                    </button>
+                    <button class="btn btn-success" style="flex: 1;" onclick="toggleAprobacion('aprobar')">
+                        Aprobar (Verde)
+                    </button>
+                    <button class="btn btn-danger" style="flex: 1;" onclick="toggleAprobacion('desaprobar')">
+                        Desaprobar
+                    </button>
+                </div>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 1rem; margin-bottom: 0;">
+                * En esta sección el bot ejecuta el pipeline de la cuota. Si verifica que el mouse apuntó bien al botón anti-bot, presiona Aprobar para guardar la regla en <code>reglas_finales/</code>.
+            </p>
+        </section>
+        
+        </div> <!-- Fin de la parte con scroll -->
+    </div>
+
+    <script>
+        async function loadMarkets() {
+            const casa = document.getElementById('select-casa').value;
+            const deporte = document.getElementById('select-deporte').value;
+            
+            // Mapeo simple a la clave del json
+            let sportKey = "Soccer";
+            if(deporte === "Baloncesto") sportKey = "Basketball";
+            if(deporte === "Tenis") sportKey = "Tennis";
+            
+            try {
+                const url = `/api/v2/lista_mercados?casa=${encodeURIComponent(casa)}&deporte=${encodeURIComponent(deporte)}`;
+                const res = await fetch(url);
+                if(!res.ok) throw new Error("Error cargando mercados");
+                const data = await res.json();
+                
+                const grid = document.getElementById('markets-grid');
+                grid.innerHTML = '';
+                
+                let mercadosArray = data["mercados"] || [];
+                
+                if(mercadosArray && mercadosArray.length > 0) {
+                    mercadosArray.forEach(m => {
+                        let nombre = typeof m === 'string' ? m : m.nombre;
+                        let estado = typeof m === 'string' ? 'plomo' : m.estado;
+                        
+                        const chip = document.createElement('button');
+                        // Color base plomo
+                        let bg = '#475569';
+                        let border = '#334155';
+                        
+                        if(estado === 'amarillo') {
+                            bg = '#ca8a04'; // yellow-600
+                            border = '#a16207'; // yellow-700
+                        } else if(estado === 'verde') {
+                            bg = '#059669'; // emerald-600
+                            border = '#047857'; // emerald-700
+                        }
+                        
+                        chip.style.backgroundColor = bg;
+                        chip.style.color = '#f8fafc';
+                        chip.style.padding = '0.6rem';
+                        chip.style.borderRadius = '6px';
+                        chip.style.fontSize = '0.85rem';
+                        chip.style.fontWeight = 'bold';
+                        chip.style.textAlign = 'center';
+                        chip.style.cursor = 'pointer';
+                        chip.style.border = `1px solid ${border}`;
+                        chip.style.width = '100%';
+                        chip.textContent = nombre;
+                        
+                        chip.onclick = () => probarMercadoPadre(nombre, chip);
+                        grid.appendChild(chip);
+                    });
+                    logMessage(`✓ Se cargaron ${mercadosArray.length} mercados para el deporte: ${deporte}`);
+                } else {
+                    grid.innerHTML = '<span style="color:#ef4444;">No se encontraron mercados en el JSON para este deporte.</span>';
+                }
+            } catch(e) {
+                console.error(e);
+                logMessage("ERROR|Fallo al conectar con la API de mercados.");
+            }
+        }
+        
+        async function probarMercadoPadre(mercadoNombre, btnEl) {
+            const casa = document.getElementById('select-casa').value;
+            const deporte = document.getElementById('select-deporte').value;
+            
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            
+            const txtOriginal = btnEl.textContent;
+            btnEl.textContent = "Ejecutando...";
+            btnEl.style.opacity = "0.7";
+            
+            logMessage(`<span style='color: #60a5fa;'>[LAB] Disparando regla intermedia de: ${mercadoNombre}</span>`);
+            
+            try {
+                const res = await fetch("http://localhost:5002/api/v2/probar_regla_padre", {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ casa: casa, deporte: deporte, mercado: mercadoNombre })
+                });
+                
+                const reader = res.body.getReader();
+                const decoder = new TextDecoder("utf-8");
+                let done = false;
+
+                while (!done) {
+                    const { value, done: readerDone } = await reader.read();
+                    done = readerDone;
+                    if (value) {
+                        let textChunk = decoder.decode(value, { stream: true });
+                        let lineas = textChunk.split('\n\n');
+                        for (let linea of lineas) {
+                            if (linea.startsWith('data: ')) {
+                                let mensaje = linea.replace('data: ', '').trim();
+                                if (mensaje.startsWith('ERROR|')) {
+                                    logMessage(`<span style='color: #ef4444;'>⚠ ${mensaje.split('|')[1]}</span>`);
+                                } else if (mensaje.startsWith('DONE|')) {
+                                    logMessage(`<span style='color: #10b981;'>✓ ${mensaje.split('|')[1]}</span>`);
+                                } else if (mensaje) {
+                                    logMessage(mensaje);
+                                }
+                            }
+                        }
+                    }
+                }
+            } catch (e) {
+                logMessage("<span style='color: #ef4444;'>Error de red al ejecutar regla.</span>");
+            } finally {
+                btnEl.textContent = txtOriginal;
+                btnEl.style.opacity = "1";
+            }
+        }
+        
+        // Evento para recargar al cambiar de deporte o casa
+        document.getElementById('select-deporte').addEventListener('change', loadMarkets);
+        document.getElementById('select-casa').addEventListener('change', loadMarkets);
+        
+        async function probarReglaCuota() {
+            const casa = document.getElementById('select-casa').value;
+            const deporte = document.getElementById('select-deporte').value;
+            const mercado = document.getElementById('input-test-mercado').value;
+            if(!mercado) return logMessage("<span style='color: #ef4444;'>⚠ Escribe el nombre del mercado en el input.</span>");
+            
+            readStreamAndLog("http://localhost:5002/api/v2/probar_regla_cuota", { casa, deporte, mercado });
+        }
+        
+        async function toggleAprobacion(accion) {
+            const casa = document.getElementById('select-casa').value;
+            const deporte = document.getElementById('select-deporte').value;
+            const mercado = document.getElementById('input-test-mercado').value;
+            if(!mercado) return logMessage("<span style='color: #ef4444;'>⚠ Escribe el nombre del mercado en el input.</span>");
+            
+            try {
+                const res = await fetch("http://localhost:5002/api/v2/toggle_aprobacion", {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ casa, deporte, mercado, accion })
+                });
+                const data = await res.json();
+                if(data.status === 'success') {
+                    const color = accion === 'aprobar' ? '#10b981' : '#f59e0b';
+                    logMessage(`<span style='color: ${color};'>✓ ${data.message}</span>`);
+                    loadMarkets(); // Refrescar grilla
+                } else {
+                    logMessage(`<span style='color: #ef4444;'>⚠ ${data.message}</span>`);
+                }
+            } catch(e) {
+                logMessage("<span style='color: #ef4444;'>Error de red al actualizar la aprobación.</span>");
+            }
+        }
+        window.addEventListener('DOMContentLoaded', loadMarkets);
+
+        function logMessage(msg) {
+            const logs = document.getElementById('domLogs');
+            const now = new Date().toLocaleTimeString();
+            logs.innerHTML = `<div>[${now}] ${msg}</div>` + logs.innerHTML;
+        }
+
+        async function readStreamAndLog(url, bodyData) {
+            try {
+                const res = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(bodyData)
+                });
+
+                const reader = res.body.getReader();
+                const decoder = new TextDecoder("utf-8");
+                let done = false;
+
+                while (!done) {
+                    const { value, done: readerDone } = await reader.read();
+                    done = readerDone;
+                    if (value) {
+                        let textChunk = decoder.decode(value, { stream: true });
+                        let lineas = textChunk.split('\n\n');
+                        for (let linea of lineas) {
+                            if (linea.startsWith('data: ')) {
+                                let mensaje = linea.replace('data: ', '').trim();
+                                if (mensaje.startsWith('SUCCESS|')) {
+                                    logMessage(`<span style='color: #10b981;'>✓ ${mensaje.split('|')[1]}</span>`);
+                                } else if (mensaje.startsWith('ERROR|')) {
+                                    logMessage(`<span style='color: #ef4444;'>⚠ Error: ${mensaje.split('|')[1]}</span>`);
+                                } else if (mensaje.startsWith('COMMAND|SET_TITULOS|')) {
+                                    const titulosStr = mensaje.replace('COMMAND|SET_TITULOS|', '');
+                                    const titulos = JSON.parse(titulosStr);
+                                    poblarSelectsTitulos(titulos);
+                                } else if (mensaje.startsWith('COMMAND|SET_SCORE|')) {
+                                    const scoreStr = mensaje.replace('COMMAND|SET_SCORE|', '');
+                                    try {
+                                        const scoreData = JSON.parse(scoreStr);
+                                        mostrarMarcador(scoreData);
+                                    } catch(e) {}
+                                } else if (mensaje) {
+                                    logMessage(mensaje);
+                                }
+                            }
+                        }
+                    }
+                }
+            } catch (e) {
+                logMessage("<span style='color: #ef4444;'>Error de red durante la comunicación.</span>");
+            }
+        }
+
+        function poblarSelectsTitulos(titulos) {
+            const selects = ['select-titulos-3', 'select-titulos-4'];
+            selects.forEach(id => {
+                const select = document.getElementById(id);
+                if (select) {
+                    select.innerHTML = '<option value="" disabled selected>Seleccione Título...</option>';
+                    titulos.forEach(t => {
+                        const opt = document.createElement('option');
+                        opt.value = t;
+                        opt.textContent = t;
+                        select.appendChild(opt);
+                    });
+                }
+            });
+            logMessage(`<span style='color: #10b981;'>✓ Se han cargado ${titulos.length} títulos en los selectores desplegables.</span>`);
+        }
+
+        function capturarPuntos() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/capture_mouse", { casa: casa });
+        }
+
+        function capturarCuadroVision() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/capture_vision_box", { casa: casa });
+        }
+
+        function probarMovimientos() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/test_mouse", { casa: casa });
+        }
+
+        async function buscarCasa(casa) {
+            if (!casa) return;
+            logMessage(`<span style='color: #60a5fa;'>Buscando pestaña de ${casa} en SunBrowser...</span>`);
+            try {
+                let res = await fetch("http://localhost:5002/api/v2/buscar_casa", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ casa: casa })
+                });
+                let data = await res.json();
+                if (data.status === 'success') {
+                    logMessage(`✓ ${data.message}`);
+                } else {
+                    logMessage(`⚠ ${data.message}`);
+                }
+            } catch (e) {
+                logMessage("<span style='color: #ef4444;'>Error al conectar con servidor V2.</span>");
+            }
+        }
+
+        function testParents() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/tecnica/padres", { casa: casa });
+        }
+
+        function testTitles() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/tecnica/titulos", { casa: casa });
+        }
+
+        function testScore() {
+            const casa = document.getElementById('select-casa').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/tecnica/marcador", { casa: casa });
+        }
+        
+        function mostrarMarcador(data) {
+            const board = document.getElementById('scoreBoard');
+            document.getElementById('scoreTeam1').textContent = data.team1 || "Local";
+            document.getElementById('scoreTeam2').textContent = data.team2 || "Visitante";
+            document.getElementById('scorePoints').textContent = data.score || "0 - 0";
+            board.style.display = 'block';
+        }
+
+        function testCollapse() {
+            const casa = document.getElementById('select-casa').value;
+            const titulo = document.getElementById('select-titulos-3').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            if (!titulo) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona un título de la lista primero.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/tecnica/despliegue", { casa: casa, titulo: titulo });
+        }
+
+        function testOdds() {
+            const casa = document.getElementById('select-casa').value;
+            const titulo = document.getElementById('select-titulos-4').value;
+            if (!casa) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona primero una Casa de Apuestas arriba.</span>");
+            if (!titulo) return logMessage("<span style='color: #f59e0b;'>⚠ Selecciona un título de la lista primero.</span>");
+            readStreamAndLog("http://localhost:5002/api/v2/tecnica/cuotas", { casa: casa, titulo: titulo });
+        }
+
+        async function testMarket(btn) {
+            const tr = btn.closest('tr');
+            const mercado = tr.querySelector('td:nth-child(1) input').value;
+            const palabra = tr.querySelector('td:nth-child(2) input').value;
+
+            logMessage(`<span style='color: #f59e0b;'>Enviando prueba ultrarrápida para '${mercado}'...</span>`);
+            try {
+                let res = await fetch("http://localhost:5002/api/v2/test_market", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ mercado: mercado, palabra_clave: palabra })
+                });
+                let data = await res.json();
+                logMessage("✓ " + data.message);
+            } catch (e) {
+                logMessage("<span style='color: #ef4444;'>Error de red.</span>");
+            }
+        }
+
+        function addRow() {
+            const tbody = document.getElementById('marketsTableBody');
+            const newRow = document.createElement('tr');
+            newRow.innerHTML = `
+                <td><input type="text" placeholder="Nuevo Mercado" class="input-text"></td>
+                <td><input type="text" placeholder="Palabra Web" class="input-text"></td>
+                <td>
+                    <select class="select-box">
+                        <option>Más/Menos (2 botones)</option>
+                        <option>1x2 (3 botones)</option>
+                    </select>
+                </td>
+                <td><button class="btn btn-small" onclick="testMarket(this)">Probar Mercado</button></td>
+            `;
+            tbody.appendChild(newRow);
+        }
+    </script>
+</body>
+
+</html>

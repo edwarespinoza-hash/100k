@@ -279,6 +279,23 @@ class PinnacleExecutor:
                     }
                 }
 
+                // BUSQUEDA 3: Coincidencia parcial (substring) para mayor flexibilidad
+                for (const span of document.querySelectorAll('span')) {
+                    const t = span.innerText?.trim();
+                    if (t && targetText.includes(t) && t.length > 5) {
+                         let clickable = span.parentElement;
+                         while (clickable && clickable !== document.body) {
+                             const cls = clickable.className?.toString() || '';
+                             if (cls.includes('collapse-title')) break;
+                             clickable = clickable.parentElement;
+                         }
+                         if (clickable) {
+                             clickable.__found_via = 'span-partial';
+                             return clickable;
+                         }
+                    }
+                }
+
                 return null;
             }
         """, section_name)

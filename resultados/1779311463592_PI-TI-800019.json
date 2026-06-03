@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-800019",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-800019",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.31,
+    "tiempo": "3 min",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "3B Sport AM Women - Vasco da Gama RJ Women",
+      "liga": "Brazil - Brasileiro Women A2",
+      "search_keyword": "Vasco",
+      "mercado": "AH1(-0.5)",
+      "cuota": 1.52,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "3B da Amazonia(W) - Vasco da Gama(W)",
+      "liga": "Brazil. Women. Brazil. Seria A2",
+      "search_keyword": "Vasco",
+      "mercado": "AH2(0.5)",
+      "cuota": 2.95,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1779311453840,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1779311453840,
+    "inicio_analisis": 1779311454034.8247,
+    "fin_analisis": 1779311463592.5583,
+    "duracion_ms": 9557
+  }
+}

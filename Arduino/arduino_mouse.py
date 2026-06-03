@@ -153,6 +153,55 @@ class ArduinoMouse:
             log.info(f"[ARDUINO] Velocidad ajustada → factor={factor:.2f}")
         return resp
 
+    def set_phase_param(self, phase: int, param: str, value: float) -> bool:
+        """
+        Ajusta un parámetro físico de una fase específica.
+        - phase: 1, 2, o 3
+        - param: 'G' (Gravedad), 'W' (Viento), o 'V' (VMAX)
+        """
+        cmd = f"CFG,{phase},{param},{float(value):.2f}"
+        resp = self._send_raw_cmd(cmd, expected_prefix="CFG_SET")
+        if resp:
+            log.info(f"[ARDUINO] Fase {phase} -> {param}={value:.2f}")
+        return resp
+
+    def set_phase1(self, g: float = None, w: float = None, vmax: float = None, p: float = None, pmin: float = None, pmax: float = None):
+        """Ajusta pesos de Fase 1 (Trayecto largo y ondulado)"""
+        if g is not None: self.set_phase_param(1, "G", g)
+        if w is not None: self.set_phase_param(1, "W", w)
+        if vmax is not None: self.set_phase_param(1, "V", vmax)
+        if p is not None: self.set_phase_param(1, "P", p)
+        if pmin is not None: self.set_phase_param(1, "PMIN", pmin)
+        if pmax is not None: self.set_phase_param(1, "PMAX", pmax)
+
+    def set_pause_prob(self, p: float) -> bool:
+        """Ajusta la probabilidad de pausa entre la Fase 1 y Fase 2 (0 a 100)"""
+        return self.set_phase_param(1, "P", p)
+
+    def set_pause_limits(self, min_ms: float, max_ms: float):
+        """Ajusta la duración mínima y máxima de la pausa humana en milisegundos"""
+        self.set_phase_param(1, "PMIN", min_ms)
+        self.set_phase_param(1, "PMAX", max_ms)
+
+    def set_phase2(self, g: float = None, w: float = None, vmax: float = None):
+        """Ajusta pesos de Fase 2 (Acercamiento final sin mosca)"""
+        if g is not None: self.set_phase_param(2, "G", g)
+        if w is not None: self.set_phase_param(2, "W", w)
+        if vmax is not None: self.set_phase_param(2, "V", vmax)
+
+    def set_phase3(self, g: float = None, vmax: float = None):
+        """Ajusta pesos de Fase 3 (Aterrizaje en píxel)"""
+        if g is not None: self.set_phase_param(3, "G", g)
+        if vmax is not None: self.set_phase_param(3, "V", vmax)
+
+    def set_gravity(self, g: float) -> bool:
+        """Legacy: Ajusta la gravedad en Fase 1."""
+        return self.set_phase_param(1, "G", g)
+
+    def set_wind(self, w: float) -> bool:
+        """Legacy: Ajusta la fuerza del viento en Fase 1."""
+        return self.set_phase_param(1, "W", w)
+
     @property
     def position(self) -> tuple[int, int]:
         """Posición absoluta estimada actual del cursor (x, y)."""

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calibración de Página de Apuestas</title>
+  <link rel="stylesheet" href="./calibracion.css">
+</head>
+<body>
+
+  <main class="calibration-container">
+    
+    <!-- Header -->
+    <header class="header">
+      <h1>Calibración de Página de Apuestas</h1>
+      <p>Configuración interactiva de selectores y coordenadas para procesos de raspado y auditoría</p>
+    </header>
+
+    <!-- Row 1: Configurations & Capturar Button -->
+    <section class="settings-bar" aria-label="Configuración Principal">
+      
+      <!-- Casa Combobox -->
+      <div class="form-group">
+        <label for="select-casa">Casa</label>
+        <div class="form-control-wrapper combobox-wrapper">
+          <select id="select-casa" class="combobox" aria-label="Seleccionar Casa de Apuestas">
+            <option value="" disabled selected>Seleccione...</option>
+            <option value="pinnacle">Pinnacle</option>
+            <option value="bet365">Bet365</option>
+            <option value="bwin">Bwin</option>
+            <option value="1xbet">1xBet</option>
+            <option value="betfair">Betfair</option>
+            <option value="codere">Codere</option>
+            <option value="betano">Betano</option>
+            <option value="tinbet">Tinbet</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Deporte Combobox -->
+      <div class="form-group">
+        <label for="select-deporte">Deporte</label>
+        <div class="form-control-wrapper combobox-wrapper">
+          <select id="select-deporte" class="combobox" aria-label="Seleccionar Deporte">
+            <option value="" disabled selected>Seleccione...</option>
+            <option value="futbol">Fútbol</option>
+            <option value="baloncesto">Baloncesto</option>
+            <option value="tenis">Tenis</option>
+            <option value="beisbol">Béisbol</option>
+            <option value="dota2">Dota 2</option>
+            <option value="cs2">CS2</option>
+            <option value="lol">LoL</option>
+            <option value="valorant">Valorant</option>
+            <option value="hockey">Hockey sobre hielo</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Link Directo Row (Ancho Completo) -->
+      <div class="form-group link-input-group" style="width: 100%; margin-top: 1rem; flex-basis: 100%;">
+        <label for="input-link-directo">Enlace Directo de Calibración</label>
+        <div class="form-control-wrapper">
+          <input type="text" id="input-link-directo" class="input-text" placeholder="Pegue el enlace directo aquí (ej. https://www.pinnacle.com/es/sports/...)" aria-label="Enlace Directo de Calibración">
+        </div>
+      </div>
+
+      <!-- Botones de acción: Traer al frente + Capturar + Capturar esquina -->
+      <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+
+        <button id="btn-traer-al-frente" class="btn btn-secondary btn-capture" type="button"
+          style="border: 1px solid var(--accent-primary); color: var(--accent-primary); background: transparent; transition: all 0.2s;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+            <rect x="9" y="9" width="16" height="16" rx="2" ry="2"></rect>
+          </svg>
+          Traer al frente
+        </button>
+
+        <button id="btn-capturar-inicial" class="btn btn-accent btn-capture" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          Capturar
+        </button>
+
+        <button id="btn-capturar-esquina" class="btn btn-secondary btn-capture" type="button"
+          title="Coloca el cursor en la esquina superior izquierda del viewport y espera 3 segundos."
+          style="border: 1px solid #f59e0b; color: #f59e0b; background: transparent; transition: all 0.2s;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:5px;vertical-align:middle">
+            <path d="M3 3h7v2H5v5H3z"/><path d="M21 3h-7v2h5v5h2z"/>
+            <path d="M3 21h7v-2H5v-5H3z"/><path d="M21 21h-7v-2h5v-5h2z"/>
+          </svg>
+          Capturar esquina
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Section 2: Logs del sistema -->
+    <section class="logs-section" aria-label="Logs del sistema">
+      <div class="logs-header-bar">
+        <h2 class="logs-title">Logs del sistema</h2>
+        <div class="logs-actions">
+          <button id="btn-clear-logs" class="btn-log-action" type="button">Limpiar Pantalla</button>
+          <button id="btn-copy-logs" class="btn-log-action" type="button">Copiar Logs</button>
+        </div>
+      </div>
+      <!-- Console element that will show messages -->
+      <div id="logs-console" class="logs-console" role="log" aria-live="polite">
+        <div class="log-empty">Consola del sistema iniciada. Esperando acciones...</div>
+      </div>
+    </section>
+
+    <!-- Section 3: Steps Timeline (1 to 4) -->
+    <section class="steps-timeline" aria-label="Pasos de Calibración">
+      
+      <!-- STEP 1: Capturar punto de desplazamiento + Probar -->
+      <article class="step-card" id="step-1-card">
+        <div class="step-number" aria-hidden="true">1</div>
+        <div class="step-content-row">
+          <div class="step-elements-group">
+            <button id="btn-capturar-desplazamiento" class="btn btn-primary btn-large-action" type="button">
+              Capturar punto de desplazamiento
+            </button>
+            <button id="btn-probar-step-1" class="btn btn-secondary btn-test" type="button">
+              Probar 1
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- STEP 2: mercado (combobox) + seccion (combobox) + Probar -->
+      <article class="step-card" id="step-2-card">
+        <div class="step-number" aria-hidden="true">2</div>
+        <div class="step-content-row">
+          <div class="step-elements-group">
+            
+            <div class="form-group">
+              <label for="select-mercado">Mercado</label>
+              <div class="form-control-wrapper combobox-wrapper">
+                <select id="select-mercado" class="combobox" aria-label="Seleccionar Mercado">
+                  <option value="" disabled selected>Seleccione...</option>
+                  <option value="Team1 Win">Team1 Win</option>
+                  <option value="Team2 Win">Team2 Win</option>
+                  <option value="1">1 (Local)</option>
+                  <option value="2">2 (Visitante)</option>
+                  <option value="X">X (Empate)</option>
+                  <option value="1X">1X (Doble Oportunidad)</option>
+                  <option value="X2">X2 (Doble Oportunidad)</option>
+                  <option value="12">12 (Doble Oportunidad)</option>
+                  <option value="TO(N)">TO(N) - Over</option>
+                  <option value="TU(N)">TU(N) - Under</option>
+                  <option value="Both to Score">Ambos Anotan</option>
+                  <option value="Even">Par</option>
+                  <option value="Odd">Impar</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="select-seccion">Sección</label>
+              <div class="form-control-wrapper combobox-wrapper">
+                <select id="select-seccion" class="combobox" aria-label="Seleccionar Sección">
+                  <option value="" disabled selected>Seleccione...</option>
+                </select>
+              </div>
+            </div>
+
+            <button id="btn-enlazar-step-2" class="btn btn-secondary btn-test" type="button">
+              Enlazar
+            </button>
+
+            <button id="btn-probar-step-2" class="btn btn-secondary btn-test" type="button">
+              Probar 2
+            </button>
+
+          </div>
+        </div>
+      </article>
+
+      <!-- STEP 3: prueba desplegar: (input) + Probar -->
+      <article class="step-card" id="step-3-card">
+        <div class="step-number" aria-hidden="true">3</div>
+        <div class="step-content-row">
+          <div class="step-elements-group">
+            
+            <div class="form-group" style="flex: 1; align-items: flex-start; justify-content: center; display: flex; flex-direction: column;">
+              <span style="color: var(--text-secondary); font-size: 0.9rem;">Se evaluará automáticamente el Mercado y Sección seleccionados en el Paso 2 para buscar los botones de despliegue y de cuotas.</span>
+            </div>
+
+            <button id="btn-probar-step-3" class="btn btn-secondary btn-test" type="button">
+              Probar 3
+            </button>
+
+          </div>
+        </div>
+      </article>
+
+      <!-- STEP 4: prueba final: (input) + Probar -->
+      <article class="step-card" id="step-4-card">
+        <div class="step-number" aria-hidden="true">4</div>
+        <div class="step-content-row">
+          <div class="step-elements-group">
+            
+            <div class="form-group">
+              <label for="input-prueba-final">Prueba Final</label>
+              <div class="form-control-wrapper">
+                <input type="text" id="input-prueba-final" class="input-text" placeholder="Escriba valor de prueba final..." aria-label="Valor para prueba final">
+              </div>
+            </div>
+
+            <button id="btn-probar-step-4" class="btn btn-secondary btn-test" type="button">
+              Probar 4
+            </button>
+
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Action Footer: Calibrar Casa de Apuestas -->
+    <footer class="action-footer">
+      <button id="btn-calibrar-casa" class="btn btn-footer-execute" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.25rem;">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+        </svg>
+        Calibrar Casa de Apuestas
+      </button>
+    </footer>
+
+  </main>
+
+  <script type="module" src="./calibracion.ts"></script>
+</body>
+</html>

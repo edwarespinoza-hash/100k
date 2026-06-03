@@ -21,7 +21,7 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
         x = m.group(2)
         team_num = m.group(3)
         return {
-            "section_name": "Total del equipo (Córneres)Partido",
+            "section_name": "Total del equipo (Córneres) – Partido",
             "requires_more_info": True,
             "column_name": f"Team {team_num}",
             "team_index": int(team_num),
@@ -36,7 +36,7 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
         is_over = m.group(1).upper() == "O"
         x = m.group(2)
         return {
-            "section_name": "Total (Córneres)Partido",
+            "section_name": "Total (Córneres) – Partido",
             "requires_more_info": True,
             "column_name": None,
             "button_text": f"Más de {x} Córneres" if is_over else f"Menos de {x} Córneres"
@@ -72,9 +72,24 @@ def parse_market_rule(market_str: str) -> Optional[Dict[str, Any]]:
             "button_text": f"Más de {x}" if is_over else f"Menos de {x}"
         }
 
-    # 5. AHx(y) para el Equipo
+    # 5. AHx(y) para Corners
+    # Ej: "AH1(5.5) - Corners", "AH2(-1.5) - Corners"
+    m = re.match(r"AH(\d+)\(([^)]+)\)\s*-\s*Corners", market_str, re.IGNORECASE)
+    if m:
+        team_num = m.group(1)
+        y = m.group(2)
+        search_value = y if y.startswith("-") else "+" + y
+        return {
+            "section_name": "Hándicap (Córneres) – Partido",
+            "requires_more_info": True,
+            "column_name": f"Team {team_num}",
+            "team_index": int(team_num),
+            "button_text": search_value,
+            "button_index": 0 if int(team_num) == 1 else 1,
+        }
+
+    # 6. AHx(y) para el Equipo (Handicap estándar)
     # Ej: "AH1(1.5)" → busca "+1.5", "AH2(-1)" → busca "-1"
-    # Lógica: si empieza con "-" buscar tal cual, si no, agregar "+"
     # Ambos equipos comparten la misma fila (buttonRow) con el mismo title,
     # así que usamos button_index: 0=Local(Team1), 1=Visitante(Team2)
     m = re.match(r"AH(\d+)\(([^)]+)\)", market_str, re.IGNORECASE)

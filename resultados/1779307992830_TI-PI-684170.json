@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "TI-PI-684170",
+  "status": "ERROR",
+  "error": "Evento expiró del radar en vivo durante la ejecución.",
+  "oportunidad": {
+    "id_oportunidad": "TI-PI-684170",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.65,
+    "tiempo": "19 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Ravenna - Salernitana",
+      "liga": "Italy. Italy. Seria C",
+      "search_keyword": "Ravenna",
+      "mercado": "TO(6) - Corners",
+      "cuota": 1.46,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Ravenna - Salernitana",
+      "liga": "Italy - Serie C",
+      "search_keyword": "Ravenna",
+      "mercado": "TU(6) - Corners",
+      "cuota": 3.24,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1779307989093,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1779307989093,
+    "inicio_analisis": 1779307989303.08,
+    "fin_analisis": 1779307992830.902,
+    "duracion_ms": 3527
+  }
+}

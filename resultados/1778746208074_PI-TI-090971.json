@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-090971",
+  "status": "ERROR",
+  "error": "Evento expiró del radar en vivo durante la ejecución.",
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-090971",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.48,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Colmegna, Martina - Sevcikova, Linda",
+      "liga": "ITF Women Klagenfurt - QF",
+      "search_keyword": "Colmegna",
+      "mercado": "AH1(-2.5)",
+      "cuota": 1.56,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Martina Colmegna - Linda Sevcikova",
+      "liga": "ITF. ITF 15. Women. Klagenfurt. Clay. Austria",
+      "search_keyword": "Colmegna",
+      "mercado": "AH2(2.5)",
+      "cuota": 2.81,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778746204445,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778746204445,
+    "inicio_analisis": 1778746204581.5042,
+    "fin_analisis": 1778746208074.6418,
+    "duracion_ms": 3493
+  }
+}

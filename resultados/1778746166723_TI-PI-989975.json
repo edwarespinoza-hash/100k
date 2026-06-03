@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "TI-PI-989975",
+  "status": "ERROR",
+  "error": "Evento expiró del radar en vivo durante la ejecución.",
+  "oportunidad": {
+    "id_oportunidad": "TI-PI-989975",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.21,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Denisa Zoldakova - Camilla Gennaro",
+      "liga": "ITF. ITF 15. Women. Klagenfurt. Clay. Austria",
+      "search_keyword": "Zoldakova",
+      "mercado": "Team1 Win",
+      "cuota": 1.27,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Zoldakova, Denisa - Gennaro, Camilla",
+      "liga": "ITF Women Klagenfurt - QF",
+      "search_keyword": "Zoldakova",
+      "mercado": "Team2 Win",
+      "cuota": 4.75,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1778746158096,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778746158096,
+    "inicio_analisis": 1778746161698.785,
+    "fin_analisis": 1778746166723.2737,
+    "duracion_ms": 5024
+  }
+}

@@ -57,7 +57,12 @@ USER_DATA_DIR = Path("user_data_profile").absolute()
 connected_clients: set = set()
 frame_queue: asyncio.Queue = None
 
+# ── MARCADOR_DE_LOGS: Cambia esto a True para ver todos los logs en el terminal ──
+SHOW_DEBUG_LOGS = False
+
 def log(msg: str):
+    if not SHOW_DEBUG_LOGS:
+        return
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 # ── WebSocket server ──────────────────────────────────────────────────
@@ -552,7 +557,8 @@ async def poll_and_broadcast(page: Page):
                         "items":   rows   # Sin filtrar — el frontend aplica la whitelist
                     }
                     frame_queue.put_nowait(frame)
-                    print(f"\r[{ch.upper():>8}] {len(rows):>3} surebets   ", end="", flush=True)
+                    if SHOW_DEBUG_LOGS:
+                        print(f"\r[{ch.upper():>8}] {len(rows):>3} surebets   ", end="", flush=True)
 
             else:
                 no_data_count += 1
@@ -573,7 +579,7 @@ async def poll_and_broadcast(page: Page):
             await asyncio.sleep(1)
             continue
 
-        await asyncio.sleep(0.3)
+        await asyncio.sleep(0.5)
 
 # ── Playwright loop ───────────────────────────────────────────────────
 async def playwright_loop():
@@ -696,6 +702,8 @@ async def result_watcher():
     """
     log("[RESULTS] Watcher de resultados iniciado.")
     RESULTADOS_DIR.mkdir(parents=True, exist_ok=True)
+    
+    is_first_run = True
 
     while True:
         await asyncio.sleep(1)
@@ -713,7 +721,9 @@ async def result_watcher():
             for data in new_results:
                 id_op = data.get("id_oportunidad", "")
                 status = data.get("status", "UNKNOWN")
-                log(f"[RESULTS] Completado: {id_op} → {status}")
+                
+                if not is_first_run:
+                    log(f"[RESULTS] Completado: {id_op} → {status}")
 
                 # Enviar remove_reserve SOLO en modo automático.
                 # En modo manual el usuario necesita ver la tarjeta para inspeccionar errores.
@@ -740,7 +750,10 @@ async def result_watcher():
                     "type": "analysis_stats",
                     "stats": stats
                 })
-                log(f"[RESULTS] Stats: {stats}")
+                if not is_first_run:
+                    log(f"[RESULTS] Stats: {stats}")
+            
+            is_first_run = False
         except Exception as e:
             log(f"[RESULTS] Error en watcher: {e}")
 

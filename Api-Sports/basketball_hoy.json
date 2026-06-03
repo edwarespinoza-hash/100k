@@ -1,0 +1,1507 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Básquetbol",
+    "total_eventos": 150,
+    "eventos": [
+        {
+            "id": 497632,
+            "hora_peru": "19:00",
+            "pais": "Dominican-Republic",
+            "liga": "LNB",
+            "local": "Gigantes San Francisco",
+            "visitante": "Heroes de Moca",
+            "estado": "FT",
+            "slug_busqueda": "gigantes san francisco heroes de moca"
+        },
+        {
+            "id": 499501,
+            "hora_peru": "19:00",
+            "pais": "Chile",
+            "liga": "LNB",
+            "local": "Puente Alto",
+            "visitante": "Leones Quilpue",
+            "estado": "FT",
+            "slug_busqueda": "puente alto leones quilpue"
+        },
+        {
+            "id": 499502,
+            "hora_peru": "19:00",
+            "pais": "Chile",
+            "liga": "LNB",
+            "local": "Espanol Osorno",
+            "visitante": "Valdivia",
+            "estado": "FT",
+            "slug_busqueda": "espanol osorno valdivia"
+        },
+        {
+            "id": 499520,
+            "hora_peru": "19:00",
+            "pais": "Argentina",
+            "liga": "Liga A",
+            "local": "Independiente de Oliva",
+            "visitante": "Gimnasia",
+            "estado": "FT",
+            "slug_busqueda": "independiente de oliva gimnasia"
+        },
+        {
+            "id": 497633,
+            "hora_peru": "19:30",
+            "pais": "Dominican-Republic",
+            "liga": "LNB",
+            "local": "Soles",
+            "visitante": "Caneros",
+            "estado": "AOT",
+            "slug_busqueda": "soles caneros"
+        },
+        {
+            "id": 499503,
+            "hora_peru": "19:30",
+            "pais": "Chile",
+            "liga": "LNB",
+            "local": "Las Animas",
+            "visitante": "CD Puerto Varas",
+            "estado": "FT",
+            "slug_busqueda": "las animas cd puerto varas"
+        },
+        {
+            "id": 499497,
+            "hora_peru": "20:00",
+            "pais": "Colombia",
+            "liga": "LBP",
+            "local": "Piratas de Bogota",
+            "visitante": "Cimarrones del Choco",
+            "estado": "FT",
+            "slug_busqueda": "piratas de bogota cimarrones del choco"
+        },
+        {
+            "id": 499361,
+            "hora_peru": "20:30",
+            "pais": "USA",
+            "liga": "NBA",
+            "local": "Minnesota Timberwolves",
+            "visitante": "San Antonio Spurs",
+            "estado": "FT",
+            "slug_busqueda": "minnesota timberwolves san antonio spurs"
+        },
+        {
+            "id": 494797,
+            "hora_peru": "21:00",
+            "pais": "USA",
+            "liga": "NBA W",
+            "local": "Los Angeles Sparks W",
+            "visitante": "Toronto Tempo W",
+            "estado": "FT",
+            "slug_busqueda": "los angeles sparks w toronto tempo w"
+        },
+        {
+            "id": 494798,
+            "hora_peru": "21:00",
+            "pais": "USA",
+            "liga": "NBA W",
+            "local": "Phoenix Mercury W",
+            "visitante": "Chicago Sky W",
+            "estado": "FT",
+            "slug_busqueda": "phoenix mercury w chicago sky w"
+        },
+        {
+            "id": 499301,
+            "hora_peru": "21:15",
+            "pais": "Mexico",
+            "liga": "CIBACOPA",
+            "local": "Angeles CDMX",
+            "visitante": "Astros",
+            "estado": "FT",
+            "slug_busqueda": "angeles cdmx astros"
+        },
+        {
+            "id": 499298,
+            "hora_peru": "21:30",
+            "pais": "Mexico",
+            "liga": "CIBACOPA",
+            "local": "Caballeros de Culiacan",
+            "visitante": "Ostioneros de Guaymas",
+            "estado": "FT",
+            "slug_busqueda": "caballeros de culiacan ostioneros de guaymas"
+        },
+        {
+            "id": 499299,
+            "hora_peru": "21:30",
+            "pais": "Mexico",
+            "liga": "CIBACOPA",
+            "local": "Zonkeys de Tijuana",
+            "visitante": "Halcones de Obregon",
+            "estado": "FT",
+            "slug_busqueda": "zonkeys de tijuana halcones de obregon"
+        },
+        {
+            "id": 499300,
+            "hora_peru": "21:45",
+            "pais": "Mexico",
+            "liga": "CIBACOPA",
+            "local": "Frayles de Guasave",
+            "visitante": "Toros Laguna",
+            "estado": "FT",
+            "slug_busqueda": "frayles de guasave toros laguna"
+        },
+        {
+            "id": 499302,
+            "hora_peru": "22:15",
+            "pais": "Mexico",
+            "liga": "CIBACOPA",
+            "local": "Venados de Mazatlan",
+            "visitante": "Pioneros de Los Mochis",
+            "estado": "FT",
+            "slug_busqueda": "venados de mazatlan pioneros de los mochis"
+        },
+        {
+            "id": 485307,
+            "hora_peru": "23:00",
+            "pais": "New Zealand",
+            "liga": "NBL",
+            "local": "Taranaki Airs",
+            "visitante": "Wellington Saints",
+            "estado": "FT",
+            "slug_busqueda": "taranaki airs wellington saints"
+        },
+        {
+            "id": 499364,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "B League",
+            "local": "Nagasaki",
+            "visitante": "Chiba",
+            "estado": "FT",
+            "slug_busqueda": "nagasaki chiba"
+        },
+        {
+            "id": 499365,
+            "hora_peru": "00:05",
+            "pais": "Japan",
+            "liga": "B2.League",
+            "local": "Shinshu",
+            "visitante": "Yokohama Excellence",
+            "estado": "FT",
+            "slug_busqueda": "shinshu yokohama excellence"
+        },
+        {
+            "id": 488376,
+            "hora_peru": "01:15",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Hills Hornets W",
+            "visitante": "BA CoE W",
+            "estado": "FT",
+            "slug_busqueda": "hills hornets w ba coe w"
+        },
+        {
+            "id": 487736,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Geelong W",
+            "visitante": "Knox W",
+            "estado": "FT",
+            "slug_busqueda": "geelong w knox w"
+        },
+        {
+            "id": 487737,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Hobart Chargers W",
+            "visitante": "Diamond Valley W",
+            "estado": "FT",
+            "slug_busqueda": "hobart chargers w diamond valley w"
+        },
+        {
+            "id": 487742,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Sandringham W",
+            "visitante": "Ringwood W",
+            "estado": "FT",
+            "slug_busqueda": "sandringham w ringwood w"
+        },
+        {
+            "id": 487932,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 North Women",
+            "local": "Gold Coast Rollers W",
+            "visitante": "South West Metro Pirates W",
+            "estado": "FT",
+            "slug_busqueda": "gold coast rollers w south west metro pirates w"
+        },
+        {
+            "id": 487933,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 North Women",
+            "local": "Ipswich Force W",
+            "visitante": "Brisbane Capitals W",
+            "estado": "FT",
+            "slug_busqueda": "ipswich force w brisbane capitals w"
+        },
+        {
+            "id": 487934,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 North Women",
+            "local": "Northside Wizards W",
+            "visitante": "Townsville Flames W",
+            "estado": "FT",
+            "slug_busqueda": "northside wizards w townsville flames w"
+        },
+        {
+            "id": 488375,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Penrith P. W",
+            "visitante": "Illawarra Hawks W",
+            "estado": "FT",
+            "slug_busqueda": "penrith p. w illawarra hawks w"
+        },
+        {
+            "id": 488377,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Norths Bears W",
+            "visitante": "Central Coast W",
+            "estado": "FT",
+            "slug_busqueda": "norths bears w central coast w"
+        },
+        {
+            "id": 488378,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Hornsby S. W",
+            "visitante": "Inner West Bulls W",
+            "estado": "FT",
+            "slug_busqueda": "hornsby s. w inner west bulls w"
+        },
+        {
+            "id": 488379,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Newcastle Falcons W",
+            "visitante": "Maitland Mustangs W",
+            "estado": "FT",
+            "slug_busqueda": "newcastle falcons w maitland mustangs w"
+        },
+        {
+            "id": 499366,
+            "hora_peru": "02:05",
+            "pais": "Japan",
+            "liga": "B2.League",
+            "local": "Kobe",
+            "visitante": "Fukushima",
+            "estado": "FT",
+            "slug_busqueda": "kobe fukushima"
+        },
+        {
+            "id": 485308,
+            "hora_peru": "02:30",
+            "pais": "New Zealand",
+            "liga": "NBL",
+            "local": "Otago Nuggets",
+            "visitante": "Auckland Tuatara",
+            "estado": "FT",
+            "slug_busqueda": "otago nuggets auckland tuatara"
+        },
+        {
+            "id": 487447,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Ballarat",
+            "visitante": "Melbourne Tigers",
+            "estado": "FT",
+            "slug_busqueda": "ballarat melbourne tigers"
+        },
+        {
+            "id": 487739,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Bendigo Braves W",
+            "visitante": "Mt. Gambier W",
+            "estado": "FT",
+            "slug_busqueda": "bendigo braves w mt. gambier w"
+        },
+        {
+            "id": 487740,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Northern Tasmania W",
+            "visitante": "Dandenong Rangers W",
+            "estado": "FT",
+            "slug_busqueda": "northern tasmania w dandenong rangers w"
+        },
+        {
+            "id": 487741,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Nunawading W",
+            "visitante": "Casey Cavaliers W",
+            "estado": "FT",
+            "slug_busqueda": "nunawading w casey cavaliers w"
+        },
+        {
+            "id": 487935,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 North Women",
+            "local": "North Gold Coast Seahawks W",
+            "visitante": "Southern District Spartans W",
+            "estado": "FT",
+            "slug_busqueda": "north gold coast seahawks w southern district spartans w"
+        },
+        {
+            "id": 488380,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Albury W",
+            "visitante": "Sutherland Sharks W",
+            "estado": "FT",
+            "slug_busqueda": "albury w sutherland sharks w"
+        },
+        {
+            "id": 488381,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Canberra W",
+            "visitante": "Bankstown Bruins W",
+            "estado": "FT",
+            "slug_busqueda": "canberra w bankstown bruins w"
+        },
+        {
+            "id": 488382,
+            "hora_peru": "02:30",
+            "pais": "Australia",
+            "liga": "NBL1 East Women",
+            "local": "Sydney Comets W",
+            "visitante": "Manly W. W",
+            "estado": "FT",
+            "slug_busqueda": "sydney comets w manly w. w"
+        },
+        {
+            "id": 487743,
+            "hora_peru": "03:00",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Frankston W",
+            "visitante": "Waverley W",
+            "estado": "FT",
+            "slug_busqueda": "frankston w waverley w"
+        },
+        {
+            "id": 487744,
+            "hora_peru": "03:00",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Keilor Thunder W",
+            "visitante": "Kilsyth W",
+            "estado": "FT",
+            "slug_busqueda": "keilor thunder w kilsyth w"
+        },
+        {
+            "id": 487936,
+            "hora_peru": "03:00",
+            "pais": "Australia",
+            "liga": "NBL1 North Women",
+            "local": "Rockhampton W",
+            "visitante": "Mackay Meteorettes W",
+            "estado": "FT",
+            "slug_busqueda": "rockhampton w mackay meteorettes w"
+        },
+        {
+            "id": 497350,
+            "hora_peru": "03:00",
+            "pais": "Philippines",
+            "liga": "MPBL",
+            "local": "Paranaque Patriots",
+            "visitante": "Marikina Shoemasters",
+            "estado": "FT",
+            "slug_busqueda": "paranaque patriots marikina shoemasters"
+        },
+        {
+            "id": 499310,
+            "hora_peru": "03:05",
+            "pais": "Japan",
+            "liga": "B League",
+            "local": "Ryukyu",
+            "visitante": "Diamond Dolphins",
+            "estado": "FT",
+            "slug_busqueda": "ryukyu diamond dolphins"
+        },
+        {
+            "id": 488218,
+            "hora_peru": "03:15",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Hills Hornets",
+            "visitante": "BA CoE",
+            "estado": "FT",
+            "slug_busqueda": "hills hornets ba coe"
+        },
+        {
+            "id": 473440,
+            "hora_peru": "04:00",
+            "pais": "Taiwan",
+            "liga": "P. League+",
+            "local": "Taoyuan Pauian Pilots",
+            "visitante": "Tainan TSG GhostHawks",
+            "estado": "FT",
+            "slug_busqueda": "taoyuan pauian pilots tainan tsg ghosthawks"
+        },
+        {
+            "id": 487187,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 West Women",
+            "local": "Joondalup Wolves W",
+            "visitante": "Goldfields Giants W",
+            "estado": "FT",
+            "slug_busqueda": "joondalup wolves w goldfields giants w"
+        },
+        {
+            "id": 487188,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 West Women",
+            "local": "Warwick Senators W",
+            "visitante": "Cockburn Cougars W",
+            "estado": "FT",
+            "slug_busqueda": "warwick senators w cockburn cougars w"
+        },
+        {
+            "id": 487189,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 West Women",
+            "local": "Willetton Tigers W",
+            "visitante": "Rockingham Flames W",
+            "estado": "FT",
+            "slug_busqueda": "willetton tigers w rockingham flames w"
+        },
+        {
+            "id": 487445,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Geelong",
+            "visitante": "Knox",
+            "estado": "FT",
+            "slug_busqueda": "geelong knox"
+        },
+        {
+            "id": 487446,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Hobart Chargers",
+            "visitante": "Diamond Valley",
+            "estado": "FT",
+            "slug_busqueda": "hobart chargers diamond valley"
+        },
+        {
+            "id": 487451,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Sandringham Sabres",
+            "visitante": "Ringwood",
+            "estado": "FT",
+            "slug_busqueda": "sandringham sabres ringwood"
+        },
+        {
+            "id": 488036,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 North",
+            "local": "Gold Coast Rollers",
+            "visitante": "South West Metro Pirates",
+            "estado": "FT",
+            "slug_busqueda": "gold coast rollers south west metro pirates"
+        },
+        {
+            "id": 488037,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 North",
+            "local": "Ipswich Force",
+            "visitante": "Brisbane Capitals",
+            "estado": "FT",
+            "slug_busqueda": "ipswich force brisbane capitals"
+        },
+        {
+            "id": 488038,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 North",
+            "local": "Northside Wizards",
+            "visitante": "Townsville Heat",
+            "estado": "FT",
+            "slug_busqueda": "northside wizards townsville heat"
+        },
+        {
+            "id": 488217,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Penrith P.",
+            "visitante": "Illawarra Hawks 2",
+            "estado": "FT",
+            "slug_busqueda": "penrith p. illawarra hawks 2"
+        },
+        {
+            "id": 488219,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Norths Bears",
+            "visitante": "Central Coast Crusaders",
+            "estado": "FT",
+            "slug_busqueda": "norths bears central coast crusaders"
+        },
+        {
+            "id": 488220,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Hornsby S.",
+            "visitante": "Inner West Bulls",
+            "estado": "FT",
+            "slug_busqueda": "hornsby s. inner west bulls"
+        },
+        {
+            "id": 488221,
+            "hora_peru": "04:00",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Newcastle Falcons",
+            "visitante": "Maitland M.",
+            "estado": "FT",
+            "slug_busqueda": "newcastle falcons maitland m."
+        },
+        {
+            "id": 499102,
+            "hora_peru": "04:00",
+            "pais": "Czech Republic",
+            "liga": "1. Liga",
+            "local": "Slovan C. Pole Brno",
+            "visitante": "Sokol Prazsky",
+            "estado": "FT",
+            "slug_busqueda": "slovan c. pole brno sokol prazsky"
+        },
+        {
+            "id": 499423,
+            "hora_peru": "04:00",
+            "pais": "Taiwan",
+            "liga": "TPBL",
+            "local": "Hsinchu Jko Lioneers",
+            "visitante": "Formosa Dreamers",
+            "estado": "FT",
+            "slug_busqueda": "hsinchu jko lioneers formosa dreamers"
+        },
+        {
+            "id": 499514,
+            "hora_peru": "04:15",
+            "pais": "Philippines",
+            "liga": "Commissioners Cup",
+            "local": "Meralco Bolts",
+            "visitante": "Magnolia Hotshots",
+            "estado": "AOT",
+            "slug_busqueda": "meralco bolts magnolia hotshots"
+        },
+        {
+            "id": 487448,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Bendigo Braves",
+            "visitante": "Mt Gambier",
+            "estado": "FT",
+            "slug_busqueda": "bendigo braves mt gambier"
+        },
+        {
+            "id": 487449,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Northern Tasmania",
+            "visitante": "Dandenong",
+            "estado": "FT",
+            "slug_busqueda": "northern tasmania dandenong"
+        },
+        {
+            "id": 487450,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Nunawading",
+            "visitante": "Casey Cavaliers",
+            "estado": "FT",
+            "slug_busqueda": "nunawading casey cavaliers"
+        },
+        {
+            "id": 487738,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 South Women",
+            "local": "Ballarat W",
+            "visitante": "Melbourne Tigers W",
+            "estado": "FT",
+            "slug_busqueda": "ballarat w melbourne tigers w"
+        },
+        {
+            "id": 488039,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 North",
+            "local": "North Gold Coast Seahawks",
+            "visitante": "Southern District",
+            "estado": "FT",
+            "slug_busqueda": "north gold coast seahawks southern district"
+        },
+        {
+            "id": 488222,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Albury-Wodonga Bandits",
+            "visitante": "Sutherland Sharks",
+            "estado": "FT",
+            "slug_busqueda": "albury-wodonga bandits sutherland sharks"
+        },
+        {
+            "id": 488223,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Canberra",
+            "visitante": "Bankstown Bruins",
+            "estado": "FT",
+            "slug_busqueda": "canberra bankstown bruins"
+        },
+        {
+            "id": 488224,
+            "hora_peru": "04:30",
+            "pais": "Australia",
+            "liga": "NBL1 East",
+            "local": "Sydney Comets",
+            "visitante": "Manly W.",
+            "estado": "FT",
+            "slug_busqueda": "sydney comets manly w."
+        },
+        {
+            "id": 487452,
+            "hora_peru": "05:00",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Frankston",
+            "visitante": "Waverley",
+            "estado": "FT",
+            "slug_busqueda": "frankston waverley"
+        },
+        {
+            "id": 487453,
+            "hora_peru": "05:00",
+            "pais": "Australia",
+            "liga": "NBL1 South",
+            "local": "Keilor Thunder",
+            "visitante": "Kilsyth",
+            "estado": "FT",
+            "slug_busqueda": "keilor thunder kilsyth"
+        },
+        {
+            "id": 488040,
+            "hora_peru": "05:00",
+            "pais": "Australia",
+            "liga": "NBL1 North",
+            "local": "Rockhampton Rockets",
+            "visitante": "Mackay Meteors",
+            "estado": "FT",
+            "slug_busqueda": "rockhampton rockets mackay meteors"
+        },
+        {
+            "id": 497351,
+            "hora_peru": "05:00",
+            "pais": "Philippines",
+            "liga": "MPBL",
+            "local": "Bacolod Masskara",
+            "visitante": "San Juan Knights",
+            "estado": "FT",
+            "slug_busqueda": "bacolod masskara san juan knights"
+        },
+        {
+            "id": 499469,
+            "hora_peru": "05:00",
+            "pais": "Macedonia",
+            "liga": "Superleague",
+            "local": "TFT Skopje",
+            "visitante": "Pelister",
+            "estado": "FT",
+            "slug_busqueda": "tft skopje pelister"
+        },
+        {
+            "id": 487190,
+            "hora_peru": "05:30",
+            "pais": "Australia",
+            "liga": "NBL1 West Women",
+            "local": "Kalamunda Eastern Suns W",
+            "visitante": "Mandurah Magic W",
+            "estado": "FT",
+            "slug_busqueda": "kalamunda eastern suns w mandurah magic w"
+        },
+        {
+            "id": 487042,
+            "hora_peru": "06:00",
+            "pais": "Australia",
+            "liga": "NBL1 West",
+            "local": "Geraldton Buccaneers",
+            "visitante": "South West Slammers",
+            "estado": "FT",
+            "slug_busqueda": "geraldton buccaneers south west slammers"
+        },
+        {
+            "id": 487043,
+            "hora_peru": "06:00",
+            "pais": "Australia",
+            "liga": "NBL1 West",
+            "local": "Joondalup Wolves",
+            "visitante": "Goldfields Giants",
+            "estado": "FT",
+            "slug_busqueda": "joondalup wolves goldfields giants"
+        },
+        {
+            "id": 487044,
+            "hora_peru": "06:00",
+            "pais": "Australia",
+            "liga": "NBL1 West",
+            "local": "Warwick Senators",
+            "visitante": "Beeliar Boodjar",
+            "estado": "FT",
+            "slug_busqueda": "warwick senators beeliar boodjar"
+        },
+        {
+            "id": 487045,
+            "hora_peru": "06:00",
+            "pais": "Australia",
+            "liga": "NBL1 West",
+            "local": "Willetton Tigers",
+            "visitante": "Rockingham Flames",
+            "estado": "FT",
+            "slug_busqueda": "willetton tigers rockingham flames"
+        },
+        {
+            "id": 498793,
+            "hora_peru": "06:00",
+            "pais": "Russia",
+            "liga": "Super League",
+            "local": "Khimki M.",
+            "visitante": "Chelyabinsk",
+            "estado": "AOT",
+            "slug_busqueda": "khimki m. chelyabinsk"
+        },
+        {
+            "id": 499515,
+            "hora_peru": "06:30",
+            "pais": "Philippines",
+            "liga": "Commissioners Cup",
+            "local": "NLEX Road Warriors",
+            "visitante": "TNT Tropang 5G",
+            "estado": "FT",
+            "slug_busqueda": "nlex road warriors tnt tropang 5g"
+        },
+        {
+            "id": 499458,
+            "hora_peru": "06:35",
+            "pais": "China",
+            "liga": "CBA",
+            "local": "Zhejiang Guangsha",
+            "visitante": "Shenzhen",
+            "estado": "FT",
+            "slug_busqueda": "zhejiang guangsha shenzhen"
+        },
+        {
+            "id": 497352,
+            "hora_peru": "07:00",
+            "pais": "Philippines",
+            "liga": "MPBL",
+            "local": "Bataan Risers",
+            "visitante": "Binan Tatak Gel",
+            "estado": "FT",
+            "slug_busqueda": "bataan risers binan tatak gel"
+        },
+        {
+            "id": 499369,
+            "hora_peru": "07:00",
+            "pais": "Kazakhstan",
+            "liga": "National League",
+            "local": "Atyrau",
+            "visitante": "Astana",
+            "estado": "FT",
+            "slug_busqueda": "atyrau astana"
+        },
+        {
+            "id": 464998,
+            "hora_peru": "07:30",
+            "pais": "Turkey",
+            "liga": "Basketbol Süper Ligi",
+            "local": "Bahcesehir Kol.",
+            "visitante": "Fenerbahce",
+            "estado": "FT",
+            "slug_busqueda": "bahcesehir kol. fenerbahce"
+        },
+        {
+            "id": 487046,
+            "hora_peru": "07:30",
+            "pais": "Australia",
+            "liga": "NBL1 West",
+            "local": "Kalamunda Eastern Suns",
+            "visitante": "Mandurah Magic",
+            "estado": "FT",
+            "slug_busqueda": "kalamunda eastern suns mandurah magic"
+        },
+        {
+            "id": 459124,
+            "hora_peru": "08:00",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Paris U21",
+            "visitante": "Lyon-Villeurbanne U21",
+            "estado": "FT",
+            "slug_busqueda": "paris u21 lyon-villeurbanne u21"
+        },
+        {
+            "id": 499263,
+            "hora_peru": "08:00",
+            "pais": "Kazakhstan",
+            "liga": "National League",
+            "local": "Almaty",
+            "visitante": "Kaspiy Aktau",
+            "estado": "FT",
+            "slug_busqueda": "almaty kaspiy aktau"
+        },
+        {
+            "id": 499343,
+            "hora_peru": "08:00",
+            "pais": "Poland",
+            "liga": "Energa Basket Liga",
+            "local": "Legia",
+            "visitante": "Dabrowa Gornicza",
+            "estado": "FT",
+            "slug_busqueda": "legia dabrowa gornicza"
+        },
+        {
+            "id": 499373,
+            "hora_peru": "08:00",
+            "pais": "Czech Republic",
+            "liga": "NBL",
+            "local": "Nymburk",
+            "visitante": "Opava",
+            "estado": "FT",
+            "slug_busqueda": "nymburk opava"
+        },
+        {
+            "id": 499513,
+            "hora_peru": "08:00",
+            "pais": "Turkey",
+            "liga": "TBL",
+            "local": "Gaziantep",
+            "visitante": "Konya BBSK",
+            "estado": "AOT",
+            "slug_busqueda": "gaziantep konya bbsk"
+        },
+        {
+            "id": 498527,
+            "hora_peru": "08:15",
+            "pais": "Greece",
+            "liga": "Basket League",
+            "local": "Kolossos Rhodes",
+            "visitante": "Olympiacos",
+            "estado": "FT",
+            "slug_busqueda": "kolossos rhodes olympiacos"
+        },
+        {
+            "id": 459118,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Boulazac U21",
+            "visitante": "Monaco U21",
+            "estado": "FT",
+            "slug_busqueda": "boulazac u21 monaco u21"
+        },
+        {
+            "id": 459119,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "JL Bourg U21",
+            "visitante": "Gravelines-Dunkerque U21",
+            "estado": "FT",
+            "slug_busqueda": "jl bourg u21 gravelines-dunkerque u21"
+        },
+        {
+            "id": 459120,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Le Mans U21",
+            "visitante": "Limoges U21",
+            "estado": "FT",
+            "slug_busqueda": "le mans u21 limoges u21"
+        },
+        {
+            "id": 459121,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Le Portel U21",
+            "visitante": "Dijon U21",
+            "estado": "FT",
+            "slug_busqueda": "le portel u21 dijon u21"
+        },
+        {
+            "id": 459122,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Nancy U21",
+            "visitante": "Saint Quentin U21",
+            "estado": "FT",
+            "slug_busqueda": "nancy u21 saint quentin u21"
+        },
+        {
+            "id": 459123,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Nanterre U21",
+            "visitante": "Cholet U21",
+            "estado": "FT",
+            "slug_busqueda": "nanterre u21 cholet u21"
+        },
+        {
+            "id": 459125,
+            "hora_peru": "08:30",
+            "pais": "France",
+            "liga": "Espoirs U21",
+            "local": "Strasbourg U21",
+            "visitante": "Chalon/Saone U21",
+            "estado": "FT",
+            "slug_busqueda": "strasbourg u21 chalon/saone u21"
+        },
+        {
+            "id": 463195,
+            "hora_peru": "08:50",
+            "pais": "Lithuania",
+            "liga": "LKL",
+            "local": "Siauliai",
+            "visitante": "Lietkabelis",
+            "estado": "FT",
+            "slug_busqueda": "siauliai lietkabelis"
+        },
+        {
+            "id": 499428,
+            "hora_peru": "09:00",
+            "pais": "Finland",
+            "liga": "Korisliiga",
+            "local": "Kataja",
+            "visitante": "Salon Vilpas",
+            "estado": "FT",
+            "slug_busqueda": "kataja salon vilpas"
+        },
+        {
+            "id": 499437,
+            "hora_peru": "09:00",
+            "pais": "Kazakhstan",
+            "liga": "National League Women",
+            "local": "Pavlodar W",
+            "visitante": "Barsy Atyrau W",
+            "estado": "FT",
+            "slug_busqueda": "pavlodar w barsy atyrau w"
+        },
+        {
+            "id": 499473,
+            "hora_peru": "09:00",
+            "pais": "Portugal",
+            "liga": "LPB",
+            "local": "Ovarense",
+            "visitante": "Oliveirense",
+            "estado": "FT",
+            "slug_busqueda": "ovarense oliveirense"
+        },
+        {
+            "id": 498808,
+            "hora_peru": "09:30",
+            "pais": "Portugal",
+            "liga": "Proliga",
+            "local": "CD Povoa",
+            "visitante": "Portimonense",
+            "estado": "AOT",
+            "slug_busqueda": "cd povoa portimonense"
+        },
+        {
+            "id": 498809,
+            "hora_peru": "10:00",
+            "pais": "Portugal",
+            "liga": "Proliga",
+            "local": "CAB Madeira",
+            "visitante": "Illiabum",
+            "estado": "FT",
+            "slug_busqueda": "cab madeira illiabum"
+        },
+        {
+            "id": 499386,
+            "hora_peru": "10:30",
+            "pais": "Poland",
+            "liga": "1 Liga",
+            "local": "Bydgoszcz",
+            "visitante": "LKS Lodz",
+            "estado": "FT",
+            "slug_busqueda": "bydgoszcz lks lodz"
+        },
+        {
+            "id": 499430,
+            "hora_peru": "10:30",
+            "pais": "Switzerland",
+            "liga": "SB League",
+            "local": "Fribourg Olympic",
+            "visitante": "Geneva Lions",
+            "estado": "FT",
+            "slug_busqueda": "fribourg olympic geneva lions"
+        },
+        {
+            "id": 464229,
+            "hora_peru": "11:00",
+            "pais": "Spain",
+            "liga": "ACB",
+            "local": "Breogan",
+            "visitante": "Basquet Girona",
+            "estado": "FT",
+            "slug_busqueda": "breogan basquet girona"
+        },
+        {
+            "id": 497842,
+            "hora_peru": "11:00",
+            "pais": "Hungary",
+            "liga": "NB I A",
+            "local": "Kecskemeti TE",
+            "visitante": "Kormend",
+            "estado": "FT",
+            "slug_busqueda": "kecskemeti te kormend"
+        },
+        {
+            "id": 497843,
+            "hora_peru": "11:00",
+            "pais": "Hungary",
+            "liga": "NB I A",
+            "local": "Zalakeramia",
+            "visitante": "OSE Lions",
+            "estado": "FT",
+            "slug_busqueda": "zalakeramia ose lions"
+        },
+        {
+            "id": 497844,
+            "hora_peru": "11:00",
+            "pais": "Hungary",
+            "liga": "NB I A",
+            "local": "NKA Pecs",
+            "visitante": "Szedeak",
+            "estado": "FT",
+            "slug_busqueda": "nka pecs szedeak"
+        },
+        {
+            "id": 499101,
+            "hora_peru": "11:00",
+            "pais": "Czech Republic",
+            "liga": "1. Liga",
+            "local": "Karvina",
+            "visitante": "SK Zabovresky",
+            "estado": "FT",
+            "slug_busqueda": "karvina sk zabovresky"
+        },
+        {
+            "id": 499158,
+            "hora_peru": "11:00",
+            "pais": "Poland",
+            "liga": "Energa Basket Liga",
+            "local": "Szczecin",
+            "visitante": "Zielona Gora",
+            "estado": "FT",
+            "slug_busqueda": "szczecin zielona gora"
+        },
+        {
+            "id": 499252,
+            "hora_peru": "11:00",
+            "pais": "Croatia",
+            "liga": "Premijer liga",
+            "local": "Kvarner",
+            "visitante": "Zadar",
+            "estado": "FT",
+            "slug_busqueda": "kvarner zadar"
+        },
+        {
+            "id": 499348,
+            "hora_peru": "11:00",
+            "pais": "Estonia",
+            "liga": "Korvpalli Meistriliiga",
+            "local": "Tartu Ulikool",
+            "visitante": "BC Kalev/Cramo",
+            "estado": "FT",
+            "slug_busqueda": "tartu ulikool bc kalev/cramo"
+        },
+        {
+            "id": 499414,
+            "hora_peru": "11:00",
+            "pais": "Turkey",
+            "liga": "TKBL Women",
+            "local": "Kirklareli W",
+            "visitante": "Turgutlu W",
+            "estado": "FT",
+            "slug_busqueda": "kirklareli w turgutlu w"
+        },
+        {
+            "id": 463194,
+            "hora_peru": "11:10",
+            "pais": "Lithuania",
+            "liga": "LKL",
+            "local": "Gargzdai",
+            "visitante": "Rytas",
+            "estado": "FT",
+            "slug_busqueda": "gargzdai rytas"
+        },
+        {
+            "id": 499251,
+            "hora_peru": "11:30",
+            "pais": "Croatia",
+            "liga": "Premijer liga",
+            "local": "Dubrovnik",
+            "visitante": "Samobor",
+            "estado": "FT",
+            "slug_busqueda": "dubrovnik samobor"
+        },
+        {
+            "id": 499323,
+            "hora_peru": "11:30",
+            "pais": "Germany",
+            "liga": "BBL",
+            "local": "Bamberg",
+            "visitante": "Ulm",
+            "estado": "FT",
+            "slug_busqueda": "bamberg ulm"
+        },
+        {
+            "id": 499328,
+            "hora_peru": "11:30",
+            "pais": "Italy",
+            "liga": "Lega A",
+            "local": "Olimpia Milano",
+            "visitante": "Reggiana",
+            "estado": "FT",
+            "slug_busqueda": "olimpia milano reggiana"
+        },
+        {
+            "id": 455173,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Boulazac",
+            "visitante": "Monaco",
+            "estado": "FT",
+            "slug_busqueda": "boulazac monaco"
+        },
+        {
+            "id": 455174,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "JL Bourg",
+            "visitante": "Gravelines-Dunkerque",
+            "estado": "FT",
+            "slug_busqueda": "jl bourg gravelines-dunkerque"
+        },
+        {
+            "id": 455175,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Le Mans",
+            "visitante": "Limoges",
+            "estado": "FT",
+            "slug_busqueda": "le mans limoges"
+        },
+        {
+            "id": 455176,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Le Portel",
+            "visitante": "Dijon",
+            "estado": "FT",
+            "slug_busqueda": "le portel dijon"
+        },
+        {
+            "id": 455177,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Nancy",
+            "visitante": "Saint Quentin",
+            "estado": "FT",
+            "slug_busqueda": "nancy saint quentin"
+        },
+        {
+            "id": 455178,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Nanterre",
+            "visitante": "Cholet",
+            "estado": "FT",
+            "slug_busqueda": "nanterre cholet"
+        },
+        {
+            "id": 455179,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Paris",
+            "visitante": "Lyon-Villeurbanne",
+            "estado": "FT",
+            "slug_busqueda": "paris lyon-villeurbanne"
+        },
+        {
+            "id": 455180,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Strasbourg",
+            "visitante": "Chalon/Saone",
+            "estado": "AOT",
+            "slug_busqueda": "strasbourg chalon/saone"
+        },
+        {
+            "id": 498397,
+            "hora_peru": "12:00",
+            "pais": "Bosnia-and-Herzegovina",
+            "liga": "Prvenstvo BiH",
+            "local": "Siroki Brijeg",
+            "visitante": "Borac Banja Luka",
+            "estado": "FT",
+            "slug_busqueda": "siroki brijeg borac banja luka"
+        },
+        {
+            "id": 498983,
+            "hora_peru": "12:00",
+            "pais": "Romania",
+            "liga": "Divizia A",
+            "local": "SCM Craiova",
+            "visitante": "Cluj-Napoca",
+            "estado": "FT",
+            "slug_busqueda": "scm craiova cluj-napoca"
+        },
+        {
+            "id": 498911,
+            "hora_peru": "12:30",
+            "pais": "Romania",
+            "liga": "Divizia A",
+            "local": "CSM Targu Jiu",
+            "visitante": "CSM Targu Mures",
+            "estado": "FT",
+            "slug_busqueda": "csm targu jiu csm targu mures"
+        },
+        {
+            "id": 465658,
+            "hora_peru": "13:00",
+            "pais": "Israel",
+            "liga": "Super League",
+            "local": "Hapoel Tel Aviv",
+            "visitante": "Bnei Herzliya",
+            "estado": "FT",
+            "slug_busqueda": "hapoel tel aviv bnei herzliya"
+        },
+        {
+            "id": 498974,
+            "hora_peru": "13:00",
+            "pais": "Spain",
+            "liga": "Segunda FEB",
+            "local": "Caja 87",
+            "visitante": "Spanish Basketball Academy",
+            "estado": "FT",
+            "slug_busqueda": "caja 87 spanish basketball academy"
+        },
+        {
+            "id": 499284,
+            "hora_peru": "13:00",
+            "pais": "Hungary",
+            "liga": "NB I A",
+            "local": "Szolnoki Olaj",
+            "visitante": "Szombathely",
+            "estado": "FT",
+            "slug_busqueda": "szolnoki olaj szombathely"
+        },
+        {
+            "id": 499345,
+            "hora_peru": "13:00",
+            "pais": "France",
+            "liga": "Ligue 2 Women",
+            "local": "Montbrison W",
+            "visitante": "Tronche Meylan W",
+            "estado": "FT",
+            "slug_busqueda": "montbrison w tronche meylan w"
+        },
+        {
+            "id": 499433,
+            "hora_peru": "13:00",
+            "pais": "Croatia",
+            "liga": "Premijer liga",
+            "local": "Dinamo Zagreb",
+            "visitante": "Kastela",
+            "estado": "FT",
+            "slug_busqueda": "dinamo zagreb kastela"
+        },
+        {
+            "id": 498975,
+            "hora_peru": "13:15",
+            "pais": "Spain",
+            "liga": "Segunda FEB",
+            "local": "Sant Antoni",
+            "visitante": "Moron",
+            "estado": "FT",
+            "slug_busqueda": "sant antoni moron"
+        },
+        {
+            "id": 499085,
+            "hora_peru": "13:15",
+            "pais": "Poland",
+            "liga": "Energa Basket Liga",
+            "local": "Trefl Sopot",
+            "visitante": "Dziki Warszawa",
+            "estado": "FT",
+            "slug_busqueda": "trefl sopot dziki warszawa"
+        },
+        {
+            "id": 499339,
+            "hora_peru": "13:20",
+            "pais": "Austria",
+            "liga": "Superliga",
+            "local": "Vienna Basket",
+            "visitante": "Oberwart Gunners",
+            "estado": "AOT",
+            "slug_busqueda": "vienna basket oberwart gunners"
+        },
+        {
+            "id": 499250,
+            "hora_peru": "13:30",
+            "pais": "Croatia",
+            "liga": "Premijer liga",
+            "local": "Dubrava",
+            "visitante": "Cibona",
+            "estado": "FT",
+            "slug_busqueda": "dubrava cibona"
+        },
+        {
+            "id": 499324,
+            "hora_peru": "13:30",
+            "pais": "Germany",
+            "liga": "BBL",
+            "local": "Bonn",
+            "visitante": "Wurzburg",
+            "estado": "FT",
+            "slug_busqueda": "bonn wurzburg"
+        },
+        {
+            "id": 499327,
+            "hora_peru": "13:30",
+            "pais": "Italy",
+            "liga": "Lega A",
+            "local": "Brescia",
+            "visitante": "Trieste",
+            "estado": "FT",
+            "slug_busqueda": "brescia trieste"
+        },
+        {
+            "id": 499417,
+            "hora_peru": "13:30",
+            "pais": "Italy",
+            "liga": "Serie A2",
+            "local": "Rimini",
+            "visitante": "Pesaro",
+            "estado": "FT",
+            "slug_busqueda": "rimini pesaro"
+        },
+        {
+            "id": 464231,
+            "hora_peru": "14:00",
+            "pais": "Spain",
+            "liga": "ACB",
+            "local": "Manresa",
+            "visitante": "Basket Zaragoza",
+            "estado": "FT",
+            "slug_busqueda": "manresa basket zaragoza"
+        },
+        {
+            "id": 495963,
+            "hora_peru": "16:00",
+            "pais": "Chile",
+            "liga": "LNB 2",
+            "local": "Arabe Valparaiso",
+            "visitante": "Quilpue Basquetbol",
+            "estado": "FT",
+            "slug_busqueda": "arabe valparaiso quilpue basquetbol"
+        },
+        {
+            "id": 495965,
+            "hora_peru": "18:00",
+            "pais": "Chile",
+            "liga": "LNB 2",
+            "local": "Liceo Curico",
+            "visitante": "Truenos De Talca",
+            "estado": "FT",
+            "slug_busqueda": "liceo curico truenos de talca"
+        },
+        {
+            "id": 495968,
+            "hora_peru": "18:00",
+            "pais": "Chile",
+            "liga": "LNB 2",
+            "local": "San Luis",
+            "visitante": "Antofagasta",
+            "estado": "FT",
+            "slug_busqueda": "san luis antofagasta"
+        },
+        {
+            "id": 499362,
+            "hora_peru": "18:30",
+            "pais": "Argentina",
+            "liga": "Liga A",
+            "local": "Instituto de Cordoba",
+            "visitante": "Quimsa",
+            "estado": "FT",
+            "slug_busqueda": "instituto de cordoba quimsa"
+        },
+        {
+            "id": 499504,
+            "hora_peru": "18:30",
+            "pais": "Chile",
+            "liga": "LNB",
+            "local": "U. De Concepcion",
+            "visitante": "Boston C. C.",
+            "estado": "FT",
+            "slug_busqueda": "u. de concepcion boston c. c."
+        }
+    ]
+}

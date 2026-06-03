@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k -n \"vite,interceptor,normalizer,executor\" -c \"blue,yellow,magenta,green\" \"vite\" \"cd .. && python ws_interceptor.py\" \"cd .. && python normalizer.py\" \"cd .. && python execution_brain.py\"",
+    "dev": "concurrently -k -n \"vite,interceptor,normalizer,executor\" -c \"blue,yellow,magenta,green\" \"vite --logLevel silent\" \"cd .. && python ws_interceptor.py\" \"cd .. && python normalizer.py\" \"cd .. && python execution_brain.py\"",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },

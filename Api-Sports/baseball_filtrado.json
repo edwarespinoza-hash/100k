@@ -1,0 +1,87 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Béisbol",
+    "total_eventos": 8,
+    "eventos": [
+        {
+            "id": 178681,
+            "hora_peru": "19:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Houston Astros",
+            "visitante": "Texas Rangers",
+            "estado": "FT",
+            "slug_busqueda": "houston astros texas rangers"
+        },
+        {
+            "id": 178669,
+            "hora_peru": "19:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "St.Louis Cardinals",
+            "visitante": "Kansas City Royals",
+            "estado": "FT",
+            "slug_busqueda": "st.louis cardinals kansas city royals"
+        },
+        {
+            "id": 178677,
+            "hora_peru": "19:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Colorado Rockies",
+            "visitante": "Arizona Diamondbacks",
+            "estado": "FT",
+            "slug_busqueda": "colorado rockies arizona diamondbacks"
+        },
+        {
+            "id": 178675,
+            "hora_peru": "20:38",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Los Angeles Angels",
+            "visitante": "Los Angeles Dodgers",
+            "estado": "FT",
+            "slug_busqueda": "los angeles angels los angeles dodgers"
+        },
+        {
+            "id": 178671,
+            "hora_peru": "20:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Seattle Mariners",
+            "visitante": "San Diego Padres",
+            "estado": "FT",
+            "slug_busqueda": "seattle mariners san diego padres"
+        },
+        {
+            "id": 178680,
+            "hora_peru": "20:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Athletics",
+            "visitante": "San Francisco Giants",
+            "estado": "FT",
+            "slug_busqueda": "athletics san francisco giants"
+        },
+        {
+            "id": 180853,
+            "hora_peru": "23:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Rakuten Gold. Eagles",
+            "visitante": "Fukuoka S. Hawks",
+            "estado": "FT",
+            "slug_busqueda": "rakuten gold. eagles fukuoka s. hawks"
+        },
+        {
+            "id": 180849,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Chiba Lotte Marines",
+            "visitante": "Orix Buffaloes",
+            "estado": "FT",
+            "slug_busqueda": "chiba lotte marines orix buffaloes"
+        }
+    ]
+}

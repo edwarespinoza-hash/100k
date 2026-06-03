@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-289094",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-289094",
+    "canal": "live",
+    "deporte": "Soccer",
+    "profit_esperado": 0.83,
+    "tiempo": "10 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Catania - Lecco",
+      "liga": "Italy - Serie C",
+      "search_keyword": "Catania",
+      "mercado": "AH1(-1.25)",
+      "cuota": 2.5,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Catania - Lecco",
+      "liga": "Italy. Italy. Seria C",
+      "search_keyword": "Catania",
+      "mercado": "AH2(1.25)",
+      "cuota": 1.69,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1779307688794,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1779307688794,
+    "inicio_analisis": 1779307689104.183,
+    "fin_analisis": 1779307695649.4536,
+    "duracion_ms": 6545
+  }
+}

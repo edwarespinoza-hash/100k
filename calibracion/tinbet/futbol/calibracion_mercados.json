@@ -1,0 +1,14 @@
+{
+    "mappings": {
+        "Team1 Win": "Resultado del Partido (1X2)",
+        "TO(N)": "Total de Goles Más/Menos",
+        "TU(N)": "Total de Goles Más/Menos",
+        "Team2 Win": "Resultado del Partido (1X2)",
+        "1X": "Doble Oportunidad",
+        "X2": "Doble Oportunidad",
+        "12": "Doble Oportunidad",
+        "1": "Resultado del Partido (1X2)",
+        "2": "Resultado del Partido (1X2)",
+        "X": "Resultado del Partido (1X2)"
+    }
+}

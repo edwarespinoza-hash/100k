@@ -166,12 +166,18 @@ def _parse_odds(raw: str) -> float:
         return 0.0
 
 
-def _stable_id(leg1_bookie: str, leg1_event: str, leg1_market: str,
-               leg2_bookie: str, leg2_market: str) -> str:
-    """ID determinístico: SHA-1 truncado a 12 chars + prefijo SB-"""
-    key = f"{leg1_bookie}|{leg1_event}|{leg1_market}|{leg2_bookie}|{leg2_market}"
-    digest = hashlib.sha1(key.encode()).hexdigest()[:12]
-    return f"SB-{digest.upper()}"
+def _stable_id(leg1_bookie: str, leg1_event: str, leg1_market: str, leg1_odds: float,
+               leg2_bookie: str, leg2_market: str, leg2_odds: float) -> str:
+    """ID determinístico: Prefijos de casas + Hash Numérico de 6 dígitos"""
+    b1_pref = leg1_bookie[:2].upper() if leg1_bookie else "XX"
+    b2_pref = leg2_bookie[:2].upper() if leg2_bookie else "XX"
+    
+    key = f"{leg1_bookie}|{leg1_event}|{leg1_market}|{leg1_odds}|{leg2_bookie}|{leg2_market}|{leg2_odds}"
+    
+    # Usar SHA-1 para asegurar consistencia determinística sin necesidad de almacenar registros,
+    # convertido a un número de exactamente 6 dígitos.
+    num_hash = int(hashlib.sha1(key.encode()).hexdigest(), 16) % 1000000
+    return f"{b1_pref}-{b2_pref}-{num_hash:06d}"
 
 
 _extractor = KeywordExtractor()
@@ -208,8 +214,8 @@ def build_payload(raw_item: dict, channel: str = "unknown") -> Optional[dict]:
 
         payload = {
             "id_oportunidad": _stable_id(
-                bookie_1, event_1, s1.get("market", ""),
-                bookie_2, s2.get("market", "")
+                bookie_1, event_1, s1.get("market", ""), _parse_odds(s1.get("odds", "0")),
+                bookie_2, s2.get("market", ""), _parse_odds(s2.get("odds", "0"))
             ),
             "canal":           channel,
             "deporte":         header.get("sportName", ""),

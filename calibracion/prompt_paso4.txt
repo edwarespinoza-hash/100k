@@ -1,0 +1,28 @@
+# Reglas Generales para la Programación del Paso 4 (Detección de Cuotas Finales)
+
+Este documento contiene las reglas estrictas universales que deben aplicarse cada vez que se cree un script de regla para cualquier mercado, en cualquier deporte y en cualquier casa de apuestas.
+
+## 1. Organización de Archivos
+- Las reglas de cada mercado deben almacenarse en archivos Python individuales.
+- Ruta obligatoria: `calibracion/[casa_de_apuestas]/[deporte]/reglas/[nombre_mercado_slug].py`
+- Ejemplo: `calibracion/tinbet/futbol/reglas/team1_win.py`
+
+## 2. Detección y Tiempos (Polling en lugar de Sleep)
+- **NO usar tiempos muertos fijos largos** (`time.sleep(2.0)`) para esperar que se dibuje un elemento en el DOM (como tras un despliegue).
+- **Inspección Constante (Polling):** Se debe usar un bucle en el servidor Python que evalúe repetidamente la página (ej. cada 0.1s - 0.2s) buscando el nuevo elemento.
+- **Timeout Máximo:** La inspección constante debe durar máximo **5 segundos**. Si el elemento no se dibuja en ese tiempo, la regla debe abortar y emitir un mensaje de `ERROR`.
+
+## 3. Comportamiento Humano Visual
+- **Tiempo de Reacción:** Una vez que el polling detecta exitosamente el objetivo, se debe aplicar una pausa aleatoria pequeña (ej. entre 0.1 y 0.3 segundos) simulando el tiempo que tardaría un humano con "vista rápida" en procesar visualmente el objetivo antes de mover el ratón.
+
+## 4. Eficiencia de Movimientos (Zero Waste)
+- No apuntar, ni hacer "hover", ni moverse hacia elementos a los que **NO** se les va a hacer clic.
+- Los movimientos deben ir directamente al elemento final de interés y a nada más.
+
+## 5. Clics Aleatorios y Descentrados (Margen 20%)
+- Al obtener las coordenadas del contenedor (botón o celda de cuota) donde se hará clic, el sistema **NO** debe calcular el centro exacto.
+- Se debe elegir un punto `(x, y)` **aleatorio** dentro de las dimensiones del botón.
+- **Margen de Seguridad:** Se debe dejar un margen del **20%** en todos los extremos (arriba, abajo, izquierda, derecha) del contenedor. Es decir, el área clickeable es el 60% interior de la caja.
+
+## 6. Velocidad de Hardware (Inalterada)
+- **NO modificar** la velocidad interna del Arduino ni enviar comandos de ajuste de velocidad (`S,<factor>`). Dejar que el firmware opere con su configuración natural. Solo enviar las instrucciones de movimiento `M` y click `C`.

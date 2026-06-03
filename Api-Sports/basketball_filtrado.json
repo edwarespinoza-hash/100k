@@ -1,0 +1,77 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Básquetbol",
+    "total_eventos": 7,
+    "eventos": [
+        {
+            "id": 464229,
+            "hora_peru": "11:00",
+            "pais": "Spain",
+            "liga": "ACB",
+            "local": "Breogan",
+            "visitante": "Basquet Girona",
+            "estado": "FT",
+            "slug_busqueda": "breogan basquet girona"
+        },
+        {
+            "id": 499323,
+            "hora_peru": "11:30",
+            "pais": "Germany",
+            "liga": "BBL",
+            "local": "Bamberg",
+            "visitante": "Ulm",
+            "estado": "FT",
+            "slug_busqueda": "bamberg ulm"
+        },
+        {
+            "id": 499328,
+            "hora_peru": "11:30",
+            "pais": "Italy",
+            "liga": "Lega A",
+            "local": "Olimpia Milano",
+            "visitante": "Reggiana",
+            "estado": "FT",
+            "slug_busqueda": "olimpia milano reggiana"
+        },
+        {
+            "id": 455173,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Boulazac",
+            "visitante": "Monaco",
+            "estado": "FT",
+            "slug_busqueda": "boulazac monaco"
+        },
+        {
+            "id": 455174,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "JL Bourg",
+            "visitante": "Gravelines-Dunkerque",
+            "estado": "FT",
+            "slug_busqueda": "jl bourg gravelines-dunkerque"
+        },
+        {
+            "id": 455175,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Le Mans",
+            "visitante": "Limoges",
+            "estado": "FT",
+            "slug_busqueda": "le mans limoges"
+        },
+        {
+            "id": 455176,
+            "hora_peru": "12:00",
+            "pais": "France",
+            "liga": "LNB",
+            "local": "Le Portel",
+            "visitante": "Dijon",
+            "estado": "FT",
+            "slug_busqueda": "le portel dijon"
+        }
+    ]
+}

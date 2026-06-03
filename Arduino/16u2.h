@@ -27,6 +27,7 @@ void loop() {
       else if (b == 0xFD) estado = 3; // Comando de Clic (Nuevo Protocolo)
       else if (b == 0xFC) estado = 5; // Comando de Escribir Carácter
       else if (b == 0xFB) estado = 6; // Comando de Tecla Especial
+      else if (b == 0xFA) estado = 7; // Comando de Scroll Wheel
       else Serial.write(b);           // Cualquier otra cosa (como "DONE\n") va al PC
     }
     else if (estado == 1) { 
@@ -66,6 +67,11 @@ void loop() {
       // Teclas especiales
       if (b == 1) Keyboard.write(KEY_ENTER);
       // Puedes añadir más teclas aquí si lo necesitas
+      estado = 0;
+    }
+    else if (estado == 7) {
+      // Scroll Wheel: el byte es int8_t (-127..127), negativo=arriba, positivo=abajo
+      Mouse.move(0, 0, (int8_t)b);
       estado = 0;
     }
   }

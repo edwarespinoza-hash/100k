@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-518915",
+  "status": "ERROR",
+  "error": "Oportunidad expiró antes de ser procesada.",
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-518915",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.73,
+    "tiempo": "3 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Bartone, Kamilla - Jankovic, Masa",
+      "liga": "ITF Women Kursumlijska Banja - R16",
+      "search_keyword": "Bartone",
+      "mercado": "Team1 Win",
+      "cuota": 2.17,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Kamilla Bartone - Masa Jankovic",
+      "liga": "ITF. ITF 15. Women. Kursumlijska Banja. Clay. Serbia",
+      "search_keyword": "Bartone",
+      "mercado": "Team2 Win",
+      "cuota": 1.88,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778746129382,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778746129382,
+    "inicio_analisis": 1778746136018.5623,
+    "fin_analisis": 1778746136018.5623,
+    "duracion_ms": 0
+  }
+}

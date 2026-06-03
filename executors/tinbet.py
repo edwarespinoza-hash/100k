@@ -185,6 +185,37 @@ def _activate_any_window(title_substring: str) -> bool:
     return True
 
 
+def _log_windows_with(search: str):
+    """
+    Diagnóstico: lista todas las ventanas visibles del SO cuyo título
+    contenga `search`, mostrando su clase y HWND.
+    """
+    search_lower = search.lower()
+    results = []
+
+    @ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.c_void_p, ctypes.c_void_p)
+    def enum_callback(hwnd, _lparam):
+        if not user32.IsWindowVisible(hwnd):
+            return True
+        length = user32.GetWindowTextLengthW(hwnd)
+        if length > 0:
+            buf = ctypes.create_unicode_buffer(length + 1)
+            user32.GetWindowTextW(hwnd, buf, length + 1)
+            if search_lower in buf.value.lower():
+                cls_buf = ctypes.create_unicode_buffer(256)
+                user32.GetClassNameW(hwnd, cls_buf, 256)
+                results.append((hwnd, buf.value[:80], cls_buf.value))
+        return True
+
+    user32.EnumWindows(enum_callback, 0)
+
+    if not results:
+        log(f"[TINBET][DIAG] No se encontró NINGUNA ventana con '{search}' en el título.")
+    else:
+        for hwnd, title, cls in results:
+            log(f"[TINBET][DIAG] HWND={hwnd} clase='{cls}' título='{title}'")
+
+
 class TinbetExecutor:
     """
     Executor para la casa de apuestas Tinbet.
@@ -204,24 +235,34 @@ class TinbetExecutor:
         try:
             # 0) Verificar que la página sigue abierta
             try:
+                log("[TINBET-DEBUG] Comprobando self.page.url...")
                 current_url = self.page.url
-            except Exception:
-                log("[TINBET] ⚠ Página de Tinbet ya no es válida.")
+                log(f"[TINBET-DEBUG] URL es: {current_url}")
+            except Exception as e:
+                log(f"[TINBET] ⚠ Página de Tinbet ya no es válida: {e}")
                 return False
 
             # 1) Traer pestaña al frente dentro del navegador (siempre)
             try:
-                await self.page.bring_to_front()
-            except Exception:
-                pass
+                log("[TINBET-DEBUG] Llamando a await self.page.bring_to_front()...")
+                await asyncio.wait_for(self.page.bring_to_front(), timeout=5.0)
+                log("[TINBET-DEBUG] bring_to_front() completado.")
+            except Exception as e:
+                log(f"[TINBET-DEBUG] Error en bring_to_front(): {e}")
 
             # 2) Obtener título actual de la página
             try:
-                page_title = await self.page.title()
-            except Exception:
+                log("[TINBET-DEBUG] Llamando a await self.page.title()...")
+                page_title = await asyncio.wait_for(self.page.title(), timeout=5.0)
+                log(f"[TINBET-DEBUG] title() completado: {page_title}")
+            except Exception as e:
+                log(f"[TINBET-DEBUG] Error en title(): {e}")
                 page_title = ""
 
             log(f"[TINBET] Forzando activación — título: '{page_title[:60]}'")
+
+            # Diagnóstico: listar ventanas con "tinbet" en el título
+            _log_windows_with("tinbet")
 
             # 3) Intentar activar ventana del SO — hasta 3 intentos
             for attempt in range(3):
@@ -242,7 +283,7 @@ class TinbetExecutor:
                     return True
 
                 log(f"[TINBET] Intento {attempt+1}/3 falló, reintentando...")
-                await asyncio.sleep(0.3)
+                await asyncio.sleep(0.5)
 
             log(f"[TINBET] ⚠ No se pudo activar ventana tras 3 intentos.")
             return False
@@ -255,13 +296,117 @@ class TinbetExecutor:
 #  SISTEMA DE VISIÓN — apuntar_a_cuota()
 # ══════════════════════════════════════════════════════════════════════════════
 
+async def scroll_con_arduino(
+    ser: serial.Serial,
+    elem_y: float,
+    elem_h: float,
+    viewport_h: float,
+    container_bbox: dict = None,
+    handshake_timeout: float = 5.0,
+    px_por_tick: int = 100,
+) -> int:
+    """
+    1. Mueve el mouse a un punto aleatorio dentro del contenedor de mercados
+       (Markets_container) usando M,dx,dy — sin clic, igual que haría un humano.
+    2. Si el centro del elemento está en la mitad inferior del viewport,
+       hace scroll hacia arriba con la rueda del ratón (Arduino HID) hasta que
+       quede en el 35% superior del viewport.
+    """
+    center_y = elem_y + elem_h / 2.0
+    target_y  = viewport_h * 0.35
+
+    if center_y <= target_y:
+        return 0
+
+    pixels_to_scroll = center_y - target_y
+    ticks_needed = int(pixels_to_scroll / px_por_tick) + 1
+    ticks_needed = min(ticks_needed, 30)
+
+    log(f"[TINBET][SCROLL] centro_y={center_y:.0f} target_y={target_y:.0f} | ticks={ticks_needed}")
+
+    def _esperar_done(ser, timeout):
+        deadline = time.monotonic() + timeout
+        buf = ""
+        while time.monotonic() < deadline:
+            if ser.in_waiting:
+                buf += ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+                if "DONE" in buf:
+                    return True
+            time.sleep(0.004)
+        return False
+
+    # ── PASO 1: mover el mouse al contenedor antes de scrollear ──────────────
+    if container_bbox:
+        try:
+            mx = container_bbox["x"]
+            my = container_bbox["y"]
+            mw = container_bbox["width"]
+            mh = container_bbox["height"]
+            margin_x = mw * 0.15
+            # El contenedor pasado es el superior estático (searchWrapper).
+            # Vamos al final de este contenedor (my + mh) y bajamos aleatoriamente unos píxeles
+            # para posicionarnos en un área segura antes de hacer scroll.
+            offset_y_random = random.uniform(30, 90)
+            
+            rand_x = random.uniform(mx + margin_x, mx + mw - margin_x)
+            rand_y = my + mh + offset_y_random
+            
+            # Limitar por si la ventana es muy pequeña (poco probable)
+            if rand_y > viewport_h * 0.85:
+                rand_y = viewport_h * 0.85
+            
+            abs_x = int(rand_x) + OFFSET_MONITOR_X
+            abs_y = int(rand_y) + OFFSET_MONITOR_Y
+            
+            pt = POINT()
+            user32.GetCursorPos(ctypes.byref(pt))
+            dx_m = abs_x - pt.x
+            dy_m = abs_y - pt.y
+            
+            cmd_move = f"M,{dx_m},{dy_m}\n"
+            log(f"[TINBET][SCROLL] Posicionando mouse en contenedor M,{dx_m},{dy_m}")
+            ser.reset_input_buffer()
+            ser.write(cmd_move.encode("ascii"))
+            if _esperar_done(ser, handshake_timeout):
+                log(f"[TINBET][SCROLL] Mouse posicionado OK.")
+                await asyncio.sleep(random.uniform(0.08, 0.18))
+            else:
+                log(f"[TINBET][SCROLL] Timeout al posicionar mouse.")
+        except Exception as e_mv:
+            log(f"[TINBET][SCROLL] Info: posicionamiento omitido ({e_mv})")
+    else:
+        log(f"[TINBET][SCROLL] Sin container_bbox - scrolleando sin reposicionar.")
+
+    # ── PASO 2: enviar ticks de scroll en lotes biomiméticos ─────────────────
+    tick_size = 3
+    remaining = ticks_needed
+    while remaining > 0:
+        batch = min(tick_size, remaining)
+        cmd = f"SW,-{batch}\n"
+        try:
+            ser.reset_input_buffer()
+            ser.write(cmd.encode("ascii"))
+        except Exception as e:
+            log(f"[TINBET][SCROLL] Error serial scroll: {e}")
+            break
+        if not _esperar_done(ser, handshake_timeout):
+            log(f"[TINBET][SCROLL] Timeout DONE en scroll")
+            break
+        remaining -= batch
+        await asyncio.sleep(random.uniform(0.04, 0.09))
+
+    log(f"[TINBET][SCROLL] Scroll completado.")
+    return ticks_needed
+
+
 async def apuntar_y_clicar_produccion(
     page,
     ser: serial.Serial,
     selector: str = None,
     timeout_ms: int = 8_000,
     handshake_timeout: float = 10.0,
-    elemento = None
+    elemento = None,
+    from_below: bool = False
 ) -> tuple[bool, str]:
     """Rutina de producción (Kill Shot): Aplica scatter aleatorio y ejecuta MC,dx,dy\\n"""
     try:
@@ -291,21 +436,65 @@ async def apuntar_y_clicar_produccion(
     abs_x = int(rel_x) + OFFSET_MONITOR_X
     abs_y = int(rel_y) + OFFSET_MONITOR_Y
 
-    # Diferencial actual
     pt = POINT()
     user32.GetCursorPos(ctypes.byref(pt))
     cur_x, cur_y = pt.x, pt.y
-    dx = abs_x - cur_x
-    dy = abs_y - cur_y
 
-    comando = f"MC,{dx},{dy}\n"
-    log(f"[TINBET][PRODUCCION] Enviando Kill Shot al Arduino → {comando.strip()}")
+    if from_below:
+        # ── Paso 1: Posicionarse 300px debajo del objetivo ──
+        abs_y_pre = abs_y + 300
+        dx1 = abs_x - cur_x
+        dy1 = abs_y_pre - cur_y
+
+        comando1 = f"M,{dx1},{dy1}\n"
+        log(f"[TINBET][PRODUCCION] Paso 1: Moviendo 300px debajo del objetivo → {comando1.strip()}")
+
+        try:
+            ser.reset_input_buffer()
+            ser.write(comando1.encode("ascii"))
+        except serial.SerialException as e:
+            return False, f"Error serial paso 1: {e}"
+
+        deadline = time.monotonic() + handshake_timeout
+        buffer = ""
+        paso1_ok = False
+        while time.monotonic() < deadline:
+            if ser.in_waiting:
+                chunk = ser.read(ser.in_waiting).decode("ascii", errors="ignore")
+                buffer += chunk
+                while "\n" in buffer:
+                    linea, buffer = buffer.split("\n", 1)
+                    linea = linea.strip()
+                    if linea == "DONE":
+                        paso1_ok = True
+                        break
+                    if linea == "DISABLED":
+                        return False, "Arduino DISABLED"
+            if paso1_ok:
+                break
+            time.sleep(0.005)
+
+        if not paso1_ok:
+            return False, "Timeout esperando DONE del paso 1"
+            
+        await asyncio.sleep(random.uniform(0.05, 0.15))
+
+        # ── Paso 2: Kill Shot final (subir los 300px y clickear) ──
+        user32.GetCursorPos(ctypes.byref(pt))
+        cur_x, cur_y = pt.x, pt.y
+
+    # Movimiento final y Clic
+    dx2 = abs_x - cur_x
+    dy2 = abs_y - cur_y
+
+    comando2 = f"MC,{dx2},{dy2}\n"
+    log(f"[TINBET][PRODUCCION] Enviando Kill Shot al objetivo → {comando2.strip()}")
 
     try:
         ser.reset_input_buffer()
-        ser.write(comando.encode("ascii"))
+        ser.write(comando2.encode("ascii"))
     except serial.SerialException as e:
-        return False, f"Error serial: {e}"
+        return False, f"Error serial paso 2: {e}"
 
     deadline = time.monotonic() + handshake_timeout
     buffer = ""
@@ -323,7 +512,7 @@ async def apuntar_y_clicar_produccion(
                     return False, "Arduino DISABLED"
         time.sleep(0.005)
 
-    return False, "Timeout esperando DONE del Arduino"
+    return False, "Timeout esperando DONE del Kill Shot"
 
 
 async def calibrar_elemento(

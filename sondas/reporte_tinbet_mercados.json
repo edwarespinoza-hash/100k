@@ -1,0 +1,366 @@
+[
+  {
+    "title": "Resultado del Partido (1X2)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Apuestas en vivo Handicap asiático (0–0)",
+    "isExpanded": true,
+    "saButtons": [
+      {
+        "text": "",
+        "isSelected": true,
+        "hasSliderIcon": false
+      },
+      {
+        "text": "",
+        "isSelected": false,
+        "hasSliderIcon": true
+      }
+    ],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Total de goles asiático",
+    "isExpanded": true,
+    "saButtons": [
+      {
+        "text": "",
+        "isSelected": true,
+        "hasSliderIcon": false
+      },
+      {
+        "text": "",
+        "isSelected": false,
+        "hasSliderIcon": true
+      }
+    ],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Total de Goles Más/Menos",
+    "isExpanded": true,
+    "saButtons": [
+      {
+        "text": "",
+        "isSelected": true,
+        "hasSliderIcon": false
+      },
+      {
+        "text": "",
+        "isSelected": false,
+        "hasSliderIcon": true
+      }
+    ],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Total de Córners Más/Menos",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Total de Córners Más/Menos 3 vías",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Primer Equipo en Anotar (1X2)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Panetolikos: Total de Goles Más/Menos",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Larissa: Total de Goles Más/Menos",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Siguiente Goleador",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Goleador en cualquier momento",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Ambos Equipos Marcan",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Apuesta sin Empate",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Marcador Exacto",
+    "isExpanded": true,
+    "saButtons": [
+      {
+        "text": "",
+        "isSelected": true,
+        "hasSliderIcon": false
+      },
+      {
+        "text": "",
+        "isSelected": false,
+        "hasSliderIcon": true
+      }
+    ],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Doble Oportunidad",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Número de Goles",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Marcador Correcto Múltiple",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Hándicap Europeo Alternativo",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Ganar a cero",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Goles exactos del equipo",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "11º Córner 2 Vías",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximo minuto (48:00-48:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximo minuto (49:00-49:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximo minuto (50:00-50:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximos 5 minutos (48:00-52:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximos 5 minutos (49:00-53:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Próximos 5 minutos (50:00-54:59)",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Resultado del rango 45:01 - 60:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Hándicap Asiático 45:01 - 60:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Más/Menos Goles 45:01 - 60:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Resultado del Rango 60:01 - 75:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Hándicap Asiático 60:01 - 75:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Más/Menos Goles 60:01 - 75:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Resultado del rango 75:01 - 90:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Hándicap Asiático 75:01 - 90:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Más/Menos Goles 75:01 - 90:00",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Margen ganador",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Jugador para anotar o asistir",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Jugador que anotará 3 o más goles",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  },
+  {
+    "title": "Jugador que anotará 2 o más goles",
+    "isExpanded": true,
+    "saButtons": [],
+    "selectionCount": 0,
+    "selections": [],
+    "ariaExpanded": "true"
+  }
+]

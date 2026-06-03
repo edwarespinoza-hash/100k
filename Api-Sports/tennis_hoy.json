@@ -1,0 +1,107 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Tenis",
+    "total_eventos": 10,
+    "eventos": [
+        {
+            "id": 2904,
+            "hora_peru": "17:35",
+            "pais": "BRA",
+            "liga": "ATP Tournament #21701 (R10)",
+            "local": "Mateus Alves",
+            "visitante": "Salvador Price",
+            "estado": "NS",
+            "slug_busqueda": "mateus alves salvador price"
+        },
+        {
+            "id": 2922,
+            "hora_peru": "16:05",
+            "pais": "BRA",
+            "liga": "ATP Tournament #21701 (R10)",
+            "local": "Luis Felipe Miguel",
+            "visitante": "Herman Hoeyeraal",
+            "estado": "NS",
+            "slug_busqueda": "luis felipe miguel herman hoeyeraal"
+        },
+        {
+            "id": 1584,
+            "hora_peru": "15:00",
+            "pais": "PAR",
+            "liga": "ATP Tournament #21662 (R10)",
+            "local": "Adolfo Daniel Vallejo",
+            "visitante": "Jaume Antoni Munar Clar",
+            "estado": "NS",
+            "slug_busqueda": "adolfo daniel vallejo jaume antoni munar clar"
+        },
+        {
+            "id": 1557,
+            "hora_peru": "13:05",
+            "pais": "SRB",
+            "liga": "ATP Tournament #21662 (R10)",
+            "local": "Miomir Kecmanovic",
+            "visitante": "Alejandro Tabilo",
+            "estado": "NS",
+            "slug_busqueda": "miomir kecmanovic alejandro tabilo"
+        },
+        {
+            "id": 1943,
+            "hora_peru": "13:05",
+            "pais": "DOM",
+            "liga": "ATP Tournament #21690 (R10)",
+            "local": "Nick Hardt",
+            "visitante": "Ilyas Milad Fahim",
+            "estado": "NS",
+            "slug_busqueda": "nick hardt ilyas milad fahim"
+        },
+        {
+            "id": 1957,
+            "hora_peru": "13:05",
+            "pais": "USA",
+            "liga": "ATP Tournament #21690 (R10)",
+            "local": "Ryan Colby",
+            "visitante": "Adhithya Ganesan",
+            "estado": "NS",
+            "slug_busqueda": "ryan colby adhithya ganesan"
+        },
+        {
+            "id": 1469,
+            "hora_peru": "13:00",
+            "pais": "GER",
+            "liga": "ATP Tournament #21328 (R1)",
+            "local": "Max Hans Rehberg",
+            "visitante": "Zachary Svajda",
+            "estado": "NS",
+            "slug_busqueda": "max hans rehberg zachary svajda"
+        },
+        {
+            "id": 1523,
+            "hora_peru": "13:00",
+            "pais": "N/A",
+            "liga": "ATP Tournament #21661 (R10)",
+            "local": "Arthur Reymond/Luca Sanchez",
+            "visitante": "Quentin Halys/Pierre-Hugues Herbert",
+            "estado": "NS",
+            "slug_busqueda": "arthur reymond/luca sanchez quentin halys/pierre-hugues herbert"
+        },
+        {
+            "id": 1287,
+            "hora_peru": "12:30",
+            "pais": "ITA",
+            "liga": "ATP Tournament #21326 (R10)",
+            "local": "Jannik Sinner",
+            "visitante": "Daniil Medvedev",
+            "estado": "NS",
+            "slug_busqueda": "jannik sinner daniil medvedev"
+        },
+        {
+            "id": 1518,
+            "hora_peru": "12:05",
+            "pais": "BEL",
+            "liga": "ATP Tournament #21661 (R10)",
+            "local": "Raphael Collignon",
+            "visitante": "Tallon Griekspoor",
+            "estado": "NS",
+            "slug_busqueda": "raphael collignon tallon griekspoor"
+        }
+    ]
+}

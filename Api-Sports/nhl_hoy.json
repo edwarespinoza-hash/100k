@@ -1,0 +1,227 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Hockey (NHL)",
+    "total_eventos": 22,
+    "eventos": [
+        {
+            "id": 425200,
+            "hora_peru": "19:05",
+            "pais": "USA",
+            "liga": "USHL",
+            "local": "Sioux Falls Stampede",
+            "visitante": "Muskegon Lumberjacks",
+            "estado": "FT",
+            "slug_busqueda": "sioux falls stampede muskegon lumberjacks"
+        },
+        {
+            "id": 425179,
+            "hora_peru": "20:30",
+            "pais": "Canada",
+            "liga": "WHL",
+            "local": "Prince Albert Raiders",
+            "visitante": "Everett Silvertips",
+            "estado": "FT",
+            "slug_busqueda": "prince albert raiders everett silvertips"
+        },
+        {
+            "id": 425185,
+            "hora_peru": "21:00",
+            "pais": "USA",
+            "liga": "AHL",
+            "local": "Coachella Valley Firebirds",
+            "visitante": "Colorado Eagles",
+            "estado": "FT",
+            "slug_busqueda": "coachella valley firebirds colorado eagles"
+        },
+        {
+            "id": 419803,
+            "hora_peru": "23:45",
+            "pais": "New-Zealand",
+            "liga": "NZIHL",
+            "local": "Botany Swarm",
+            "visitante": "Dunedin Thunder",
+            "estado": "FT",
+            "slug_busqueda": "botany swarm dunedin thunder"
+        },
+        {
+            "id": 424908,
+            "hora_peru": "01:45",
+            "pais": "Australia",
+            "liga": "AIHL",
+            "local": "Brisbane Lightning",
+            "visitante": "Sydney Bears",
+            "estado": "AOT",
+            "slug_busqueda": "brisbane lightning sydney bears"
+        },
+        {
+            "id": 419804,
+            "hora_peru": "02:00",
+            "pais": "New-Zealand",
+            "liga": "NZIHL",
+            "local": "Southern Stampede",
+            "visitante": "Canterbury Red Devils",
+            "estado": "AOT",
+            "slug_busqueda": "southern stampede canterbury red devils"
+        },
+        {
+            "id": 424909,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "AIHL",
+            "local": "CBR Brave",
+            "visitante": "Newcastle",
+            "estado": "FT",
+            "slug_busqueda": "cbr brave newcastle"
+        },
+        {
+            "id": 424910,
+            "hora_peru": "02:00",
+            "pais": "Australia",
+            "liga": "AIHL",
+            "local": "Melbourne Mustangs",
+            "visitante": "Sydney Ice Dogs",
+            "estado": "FT",
+            "slug_busqueda": "melbourne mustangs sydney ice dogs"
+        },
+        {
+            "id": 424911,
+            "hora_peru": "02:15",
+            "pais": "Australia",
+            "liga": "AIHL",
+            "local": "Adelaide",
+            "visitante": "Central Coast Rhinos",
+            "estado": "FT",
+            "slug_busqueda": "adelaide central coast rhinos"
+        },
+        {
+            "id": 425189,
+            "hora_peru": "05:00",
+            "pais": "Russia",
+            "liga": "MHL",
+            "local": "Loko",
+            "visitante": "MHC Spartak",
+            "estado": "FT",
+            "slug_busqueda": "loko mhc spartak"
+        },
+        {
+            "id": 396680,
+            "hora_peru": "05:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Slovakia",
+            "visitante": "Norway",
+            "estado": "FT",
+            "slug_busqueda": "slovakia norway"
+        },
+        {
+            "id": 396704,
+            "hora_peru": "05:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Great Britain",
+            "visitante": "Austria",
+            "estado": "FT",
+            "slug_busqueda": "great britain austria"
+        },
+        {
+            "id": 425567,
+            "hora_peru": "07:00",
+            "pais": "Russia",
+            "liga": "VHL",
+            "local": "HC Yugra",
+            "visitante": "Khimik",
+            "estado": "FT",
+            "slug_busqueda": "hc yugra khimik"
+        },
+        {
+            "id": 396712,
+            "hora_peru": "09:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Italy",
+            "visitante": "Canada",
+            "estado": "FT",
+            "slug_busqueda": "italy canada"
+        },
+        {
+            "id": 396725,
+            "hora_peru": "09:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Hungary",
+            "visitante": "Finland",
+            "estado": "FT",
+            "slug_busqueda": "hungary finland"
+        },
+        {
+            "id": 425198,
+            "hora_peru": "13:00",
+            "pais": "USA",
+            "liga": "PWHL Women",
+            "local": "Montreal Victoire W",
+            "visitante": "Ottawa Charge W",
+            "estado": "AOT",
+            "slug_busqueda": "montreal victoire w ottawa charge w"
+        },
+        {
+            "id": 396692,
+            "hora_peru": "13:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Switzerland",
+            "visitante": "Latvia",
+            "estado": "FT",
+            "slug_busqueda": "switzerland latvia"
+        },
+        {
+            "id": 396716,
+            "hora_peru": "13:20",
+            "pais": "World",
+            "liga": "World Championship",
+            "local": "Slovenia",
+            "visitante": "Czech Republic",
+            "estado": "AOT",
+            "slug_busqueda": "slovenia czech republic"
+        },
+        {
+            "id": 425168,
+            "hora_peru": "18:00",
+            "pais": "USA",
+            "liga": "AHL",
+            "local": "Grand Rapids Griffins",
+            "visitante": "Chicago Wolves",
+            "estado": "AOT",
+            "slug_busqueda": "grand rapids griffins chicago wolves"
+        },
+        {
+            "id": 425181,
+            "hora_peru": "18:00",
+            "pais": "USA",
+            "liga": "AHL",
+            "local": "Cleveland Monsters",
+            "visitante": "Toronto Marlies",
+            "estado": "FT",
+            "slug_busqueda": "cleveland monsters toronto marlies"
+        },
+        {
+            "id": 425201,
+            "hora_peru": "18:05",
+            "pais": "USA",
+            "liga": "USHL",
+            "local": "Sioux Falls Stampede",
+            "visitante": "Muskegon Lumberjacks",
+            "estado": "FT",
+            "slug_busqueda": "sioux falls stampede muskegon lumberjacks"
+        },
+        {
+            "id": 425196,
+            "hora_peru": "18:10",
+            "pais": "USA",
+            "liga": "ECHL",
+            "local": "Wheeling Nailers",
+            "visitante": "Maine Mariners",
+            "estado": "AOT",
+            "slug_busqueda": "wheeling nailers maine mariners"
+        }
+    ]
+}

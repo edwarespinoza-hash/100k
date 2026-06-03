@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "TI-PI-735988",
+  "status": "ERROR",
+  "error": "Evento expiró del radar en vivo durante la ejecución.",
+  "oportunidad": {
+    "id_oportunidad": "TI-PI-735988",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.89,
+    "tiempo": "4 sec",
+    "leg_1": {
+      "bookie": "tinbet",
+      "evento": "Luciano Darderi - Yannick Hanfmann",
+      "liga": "ATP. ATP 500. Hamburg. Clay. Germany",
+      "search_keyword": "Darderi",
+      "mercado": "AH1(-1.5)",
+      "cuota": 1.72,
+      "direccion_cuota": "up"
+    },
+    "leg_2": {
+      "bookie": "pinnacle",
+      "evento": "Darderi, Luciano - Hanfmann, Yannick",
+      "liga": "ATP Hamburg - R16",
+      "search_keyword": "Darderi",
+      "mercado": "AH2(1.5)",
+      "cuota": 2.44,
+      "direccion_cuota": "down"
+    },
+    "click_ts": 1779308493358,
+    "auto_enqueued": false
+  },
+  "timestamps": {
+    "encolado": 1779308493358,
+    "inicio_analisis": 1779308493563.7803,
+    "fin_analisis": 1779308497097.7708,
+    "duracion_ms": 3533
+  }
+}

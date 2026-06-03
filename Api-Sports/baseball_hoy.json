@@ -1,0 +1,967 @@
+{
+    "fecha": "2026-05-16",
+    "deporte": "Béisbol",
+    "total_eventos": 96,
+    "eventos": [
+        {
+            "id": 175490,
+            "hora_peru": "19:05",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Round Rock Express",
+            "visitante": "Sacramento River Cats",
+            "estado": "FT",
+            "slug_busqueda": "round rock express sacramento river cats"
+        },
+        {
+            "id": 176426,
+            "hora_peru": "19:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Omaha Storm Chasers",
+            "visitante": "Toledo Mud Hens",
+            "estado": "FT",
+            "slug_busqueda": "omaha storm chasers toledo mud hens"
+        },
+        {
+            "id": 176428,
+            "hora_peru": "19:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Memphis Redbirds",
+            "visitante": "Jacksonville Jumbo Shrimp",
+            "estado": "FT",
+            "slug_busqueda": "memphis redbirds jacksonville jumbo shrimp"
+        },
+        {
+            "id": 178681,
+            "hora_peru": "19:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Houston Astros",
+            "visitante": "Texas Rangers",
+            "estado": "FT",
+            "slug_busqueda": "houston astros texas rangers"
+        },
+        {
+            "id": 178669,
+            "hora_peru": "19:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "St.Louis Cardinals",
+            "visitante": "Kansas City Royals",
+            "estado": "FT",
+            "slug_busqueda": "st.louis cardinals kansas city royals"
+        },
+        {
+            "id": 175488,
+            "hora_peru": "19:35",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Albuquerque Isotopes",
+            "visitante": "Oklahoma City Dodgers",
+            "estado": "FT",
+            "slug_busqueda": "albuquerque isotopes oklahoma city dodgers"
+        },
+        {
+            "id": 175491,
+            "hora_peru": "19:35",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Salt Lake Bees",
+            "visitante": "El Paso Chihuahuas",
+            "estado": "FT",
+            "slug_busqueda": "salt lake bees el paso chihuahuas"
+        },
+        {
+            "id": 178677,
+            "hora_peru": "19:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Colorado Rockies",
+            "visitante": "Arizona Diamondbacks",
+            "estado": "FT",
+            "slug_busqueda": "colorado rockies arizona diamondbacks"
+        },
+        {
+            "id": 182436,
+            "hora_peru": "20:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Veracruz",
+            "visitante": "Puebla",
+            "estado": "FT",
+            "slug_busqueda": "veracruz puebla"
+        },
+        {
+            "id": 182439,
+            "hora_peru": "20:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Queretaro",
+            "visitante": "Bravos de Leon",
+            "estado": "FT",
+            "slug_busqueda": "queretaro bravos de leon"
+        },
+        {
+            "id": 182442,
+            "hora_peru": "20:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Dos Laredos",
+            "visitante": "Chihuahua",
+            "estado": "FT",
+            "slug_busqueda": "dos laredos chihuahua"
+        },
+        {
+            "id": 182443,
+            "hora_peru": "20:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Diablos Rojos",
+            "visitante": "Quintana Roo",
+            "estado": "FT",
+            "slug_busqueda": "diablos rojos quintana roo"
+        },
+        {
+            "id": 175489,
+            "hora_peru": "20:05",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Reno Aces",
+            "visitante": "Las Vegas Aviators",
+            "estado": "FT",
+            "slug_busqueda": "reno aces las vegas aviators"
+        },
+        {
+            "id": 182438,
+            "hora_peru": "20:10",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Caliente de Durango",
+            "visitante": "Aguascalientes",
+            "estado": "FT",
+            "slug_busqueda": "caliente de durango aguascalientes"
+        },
+        {
+            "id": 182434,
+            "hora_peru": "20:30",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Tabasco",
+            "visitante": "Campeche",
+            "estado": "FT",
+            "slug_busqueda": "tabasco campeche"
+        },
+        {
+            "id": 182435,
+            "hora_peru": "20:30",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Yucatan",
+            "visitante": "Oaxaca",
+            "estado": "FT",
+            "slug_busqueda": "yucatan oaxaca"
+        },
+        {
+            "id": 182440,
+            "hora_peru": "20:30",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Monterrey",
+            "visitante": "Laguna",
+            "estado": "FT",
+            "slug_busqueda": "monterrey laguna"
+        },
+        {
+            "id": 178675,
+            "hora_peru": "20:38",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Los Angeles Angels",
+            "visitante": "Los Angeles Dodgers",
+            "estado": "FT",
+            "slug_busqueda": "los angeles angels los angeles dodgers"
+        },
+        {
+            "id": 178671,
+            "hora_peru": "20:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Seattle Mariners",
+            "visitante": "San Diego Padres",
+            "estado": "FT",
+            "slug_busqueda": "seattle mariners san diego padres"
+        },
+        {
+            "id": 178680,
+            "hora_peru": "20:40",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Athletics",
+            "visitante": "San Francisco Giants",
+            "estado": "FT",
+            "slug_busqueda": "athletics san francisco giants"
+        },
+        {
+            "id": 182441,
+            "hora_peru": "20:45",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Monclova",
+            "visitante": "Jalisco",
+            "estado": "FT",
+            "slug_busqueda": "monclova jalisco"
+        },
+        {
+            "id": 175492,
+            "hora_peru": "21:05",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Tacoma Rainiers",
+            "visitante": "Sugar Land",
+            "estado": "FT",
+            "slug_busqueda": "tacoma rainiers sugar land"
+        },
+        {
+            "id": 182437,
+            "hora_peru": "21:35",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Toros de Tijuana",
+            "visitante": "Saltillo",
+            "estado": "FT",
+            "slug_busqueda": "toros de tijuana saltillo"
+        },
+        {
+            "id": 180853,
+            "hora_peru": "23:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Rakuten Gold. Eagles",
+            "visitante": "Fukuoka S. Hawks",
+            "estado": "FT",
+            "slug_busqueda": "rakuten gold. eagles fukuoka s. hawks"
+        },
+        {
+            "id": 180849,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Chiba Lotte Marines",
+            "visitante": "Orix Buffaloes",
+            "estado": "FT",
+            "slug_busqueda": "chiba lotte marines orix buffaloes"
+        },
+        {
+            "id": 180850,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Chunichi Dragons",
+            "visitante": "Yakult Swallows",
+            "estado": "FT",
+            "slug_busqueda": "chunichi dragons yakult swallows"
+        },
+        {
+            "id": 180851,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Hanshin Tigers",
+            "visitante": "Hiroshima Carp",
+            "estado": "FT",
+            "slug_busqueda": "hanshin tigers hiroshima carp"
+        },
+        {
+            "id": 180852,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Nippon Ham Fighters",
+            "visitante": "Seibu Lions",
+            "estado": "FT",
+            "slug_busqueda": "nippon ham fighters seibu lions"
+        },
+        {
+            "id": 180854,
+            "hora_peru": "00:00",
+            "pais": "Japan",
+            "liga": "NPB",
+            "local": "Yomiuri Giants",
+            "visitante": "Yokohama BayStars",
+            "estado": "FT",
+            "slug_busqueda": "yomiuri giants yokohama baystars"
+        },
+        {
+            "id": 181618,
+            "hora_peru": "00:00",
+            "pais": "South-Korea",
+            "liga": "KBO",
+            "local": "KT Wiz Suwon",
+            "visitante": "Hanwha Eagles",
+            "estado": "FT",
+            "slug_busqueda": "kt wiz suwon hanwha eagles"
+        },
+        {
+            "id": 181617,
+            "hora_peru": "03:00",
+            "pais": "South-Korea",
+            "liga": "KBO",
+            "local": "Doosan Bears",
+            "visitante": "Lotte Giants",
+            "estado": "FT",
+            "slug_busqueda": "doosan bears lotte giants"
+        },
+        {
+            "id": 181619,
+            "hora_peru": "03:00",
+            "pais": "South-Korea",
+            "liga": "KBO",
+            "local": "NC Dinos",
+            "visitante": "Kiwoom Heroes",
+            "estado": "FT",
+            "slug_busqueda": "nc dinos kiwoom heroes"
+        },
+        {
+            "id": 181620,
+            "hora_peru": "03:00",
+            "pais": "South-Korea",
+            "liga": "KBO",
+            "local": "Samsung Lions",
+            "visitante": "KIA Tigers",
+            "estado": "FT",
+            "slug_busqueda": "samsung lions kia tigers"
+        },
+        {
+            "id": 181621,
+            "hora_peru": "03:00",
+            "pais": "South-Korea",
+            "liga": "KBO",
+            "local": "SSG Landers",
+            "visitante": "LG Twins",
+            "estado": "FT",
+            "slug_busqueda": "ssg landers lg twins"
+        },
+        {
+            "id": 184057,
+            "hora_peru": "03:05",
+            "pais": "Taiwan",
+            "liga": "CPBL",
+            "local": "Uni Lions",
+            "visitante": "Chinatrust Brothers",
+            "estado": "FT",
+            "slug_busqueda": "uni lions chinatrust brothers"
+        },
+        {
+            "id": 183564,
+            "hora_peru": "04:00",
+            "pais": "Austria",
+            "liga": "Bundesliga",
+            "local": "Traiskirchen",
+            "visitante": "Vienna Metrostars",
+            "estado": "FT",
+            "slug_busqueda": "traiskirchen vienna metrostars"
+        },
+        {
+            "id": 184058,
+            "hora_peru": "04:05",
+            "pais": "Taiwan",
+            "liga": "CPBL",
+            "local": "Fubon Guardians",
+            "visitante": "TSG Hawks",
+            "estado": "FT",
+            "slug_busqueda": "fubon guardians tsg hawks"
+        },
+        {
+            "id": 184059,
+            "hora_peru": "04:05",
+            "pais": "Taiwan",
+            "liga": "CPBL",
+            "local": "Wei Chuan Dragons",
+            "visitante": "Rakuten Monkeys",
+            "estado": "FT",
+            "slug_busqueda": "wei chuan dragons rakuten monkeys"
+        },
+        {
+            "id": 184617,
+            "hora_peru": "05:00",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "UVV",
+            "visitante": "L&D Amsterdam",
+            "estado": "FT",
+            "slug_busqueda": "uvv l&d amsterdam"
+        },
+        {
+            "id": 184618,
+            "hora_peru": "05:00",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "Hoofddorp Pioniers",
+            "visitante": "Twins",
+            "estado": "FT",
+            "slug_busqueda": "hoofddorp pioniers twins"
+        },
+        {
+            "id": 184619,
+            "hora_peru": "05:00",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "Neptunus",
+            "visitante": "Corendon Kinheim",
+            "estado": "FT",
+            "slug_busqueda": "neptunus corendon kinheim"
+        },
+        {
+            "id": 183314,
+            "hora_peru": "06:00",
+            "pais": "Czech-Republic",
+            "liga": "Extraliga",
+            "local": "Eagles Prague",
+            "visitante": "Kotlarka Prague",
+            "estado": "FT",
+            "slug_busqueda": "eagles prague kotlarka prague"
+        },
+        {
+            "id": 183315,
+            "hora_peru": "06:00",
+            "pais": "Czech-Republic",
+            "liga": "Extraliga",
+            "local": "SaBaT Prague",
+            "visitante": "Hluboka",
+            "estado": "FT",
+            "slug_busqueda": "sabat prague hluboka"
+        },
+        {
+            "id": 183565,
+            "hora_peru": "06:00",
+            "pais": "Austria",
+            "liga": "Bundesliga",
+            "local": "Hard Bulls",
+            "visitante": "Schwechat",
+            "estado": "FT",
+            "slug_busqueda": "hard bulls schwechat"
+        },
+        {
+            "id": 183842,
+            "hora_peru": "06:00",
+            "pais": "Germany",
+            "liga": "Bundesliga South",
+            "local": "Heidenheim",
+            "visitante": "Stuttgart",
+            "estado": "FT",
+            "slug_busqueda": "heidenheim stuttgart"
+        },
+        {
+            "id": 183566,
+            "hora_peru": "06:30",
+            "pais": "Austria",
+            "liga": "Bundesliga",
+            "local": "Traiskirchen",
+            "visitante": "Vienna Metrostars",
+            "estado": "FT",
+            "slug_busqueda": "traiskirchen vienna metrostars"
+        },
+        {
+            "id": 183780,
+            "hora_peru": "07:00",
+            "pais": "Germany",
+            "liga": "Bundesliga North",
+            "local": "Cologne",
+            "visitante": "Paderborn",
+            "estado": "FT",
+            "slug_busqueda": "cologne paderborn"
+        },
+        {
+            "id": 183313,
+            "hora_peru": "07:30",
+            "pais": "Czech-Republic",
+            "liga": "Extraliga",
+            "local": "Draci Brno",
+            "visitante": "Hrosi Brno",
+            "estado": "FT",
+            "slug_busqueda": "draci brno hrosi brno"
+        },
+        {
+            "id": 184620,
+            "hora_peru": "07:30",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "Neptunus",
+            "visitante": "Corendon Kinheim",
+            "estado": "FT",
+            "slug_busqueda": "neptunus corendon kinheim"
+        },
+        {
+            "id": 184621,
+            "hora_peru": "07:30",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "Hoofddorp Pioniers",
+            "visitante": "Twins",
+            "estado": "FT",
+            "slug_busqueda": "hoofddorp pioniers twins"
+        },
+        {
+            "id": 184622,
+            "hora_peru": "07:30",
+            "pais": "Netherlands",
+            "liga": "Hoofdklasse",
+            "local": "UVV",
+            "visitante": "L&D Amsterdam",
+            "estado": "FT",
+            "slug_busqueda": "uvv l&d amsterdam"
+        },
+        {
+            "id": 183166,
+            "hora_peru": "08:00",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Reggio Emilia",
+            "visitante": "BBC Grosseto",
+            "estado": "FT",
+            "slug_busqueda": "reggio emilia bbc grosseto"
+        },
+        {
+            "id": 183163,
+            "hora_peru": "08:30",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Macerata",
+            "visitante": "Crocetta",
+            "estado": "FT",
+            "slug_busqueda": "macerata crocetta"
+        },
+        {
+            "id": 183165,
+            "hora_peru": "08:30",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Parma",
+            "visitante": "BSC Grosseto",
+            "estado": "FT",
+            "slug_busqueda": "parma bsc grosseto"
+        },
+        {
+            "id": 183567,
+            "hora_peru": "08:30",
+            "pais": "Austria",
+            "liga": "Bundesliga",
+            "local": "Hard Bulls",
+            "visitante": "Schwechat",
+            "estado": "FT",
+            "slug_busqueda": "hard bulls schwechat"
+        },
+        {
+            "id": 183164,
+            "hora_peru": "09:00",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Nettuno",
+            "visitante": "Collecchio",
+            "estado": "FT",
+            "slug_busqueda": "nettuno collecchio"
+        },
+        {
+            "id": 183843,
+            "hora_peru": "09:00",
+            "pais": "Germany",
+            "liga": "Bundesliga South",
+            "local": "Gauting",
+            "visitante": "Regensburg",
+            "estado": "FT",
+            "slug_busqueda": "gauting regensburg"
+        },
+        {
+            "id": 183679,
+            "hora_peru": "09:30",
+            "pais": "Sweden",
+            "liga": "Elitserien",
+            "local": "Leksand",
+            "visitante": "Rattvik",
+            "estado": "FT",
+            "slug_busqueda": "leksand rattvik"
+        },
+        {
+            "id": 183781,
+            "hora_peru": "10:00",
+            "pais": "Germany",
+            "liga": "Bundesliga North",
+            "local": "Dortmund",
+            "visitante": "Hamburg",
+            "estado": "FT",
+            "slug_busqueda": "dortmund hamburg"
+        },
+        {
+            "id": 183316,
+            "hora_peru": "11:00",
+            "pais": "Czech-Republic",
+            "liga": "Extraliga",
+            "local": "Trebic",
+            "visitante": "Ostrava",
+            "estado": "FT",
+            "slug_busqueda": "trebic ostrava"
+        },
+        {
+            "id": 183782,
+            "hora_peru": "11:00",
+            "pais": "Germany",
+            "liga": "Bundesliga North",
+            "local": "Bonn",
+            "visitante": "Hunstetten",
+            "estado": "FT",
+            "slug_busqueda": "bonn hunstetten"
+        },
+        {
+            "id": 183844,
+            "hora_peru": "11:00",
+            "pais": "Germany",
+            "liga": "Bundesliga South",
+            "local": "Munchen-Haar",
+            "visitante": "Mainz",
+            "estado": "FT",
+            "slug_busqueda": "munchen-haar mainz"
+        },
+        {
+            "id": 176437,
+            "hora_peru": "12:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Buffalo Bisons",
+            "visitante": "Worcester",
+            "estado": "FT",
+            "slug_busqueda": "buffalo bisons worcester"
+        },
+        {
+            "id": 178691,
+            "hora_peru": "12:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Detroit Tigers",
+            "visitante": "Toronto Blue Jays",
+            "estado": "FT",
+            "slug_busqueda": "detroit tigers toronto blue jays"
+        },
+        {
+            "id": 183168,
+            "hora_peru": "13:00",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Reggio Emilia",
+            "visitante": "BBC Grosseto",
+            "estado": "FT",
+            "slug_busqueda": "reggio emilia bbc grosseto"
+        },
+        {
+            "id": 183171,
+            "hora_peru": "13:00",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "San Marino",
+            "visitante": "Bologna",
+            "estado": "FT",
+            "slug_busqueda": "san marino bologna"
+        },
+        {
+            "id": 178685,
+            "hora_peru": "13:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "St.Louis Cardinals",
+            "visitante": "Kansas City Royals",
+            "estado": "FT",
+            "slug_busqueda": "st.louis cardinals kansas city royals"
+        },
+        {
+            "id": 183167,
+            "hora_peru": "13:30",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Parma",
+            "visitante": "BSC Grosseto",
+            "estado": "FT",
+            "slug_busqueda": "parma bsc grosseto"
+        },
+        {
+            "id": 183169,
+            "hora_peru": "13:30",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Macerata",
+            "visitante": "Crocetta",
+            "estado": "FT",
+            "slug_busqueda": "macerata crocetta"
+        },
+        {
+            "id": 183170,
+            "hora_peru": "13:30",
+            "pais": "Italy",
+            "liga": "Serie A1",
+            "local": "Nettuno",
+            "visitante": "Collecchio",
+            "estado": "FT",
+            "slug_busqueda": "nettuno collecchio"
+        },
+        {
+            "id": 185154,
+            "hora_peru": "14:00",
+            "pais": "Venezuela",
+            "liga": "LMBP",
+            "local": "Marineros de Carabobo",
+            "visitante": "Senadores de Caracas",
+            "estado": "FT",
+            "slug_busqueda": "marineros de carabobo senadores de caracas"
+        },
+        {
+            "id": 176434,
+            "hora_peru": "14:07",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "St. Paul",
+            "visitante": "Columbus Clippers",
+            "estado": "FT",
+            "slug_busqueda": "st. paul columbus clippers"
+        },
+        {
+            "id": 178692,
+            "hora_peru": "14:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Colorado Rockies",
+            "visitante": "Arizona Diamondbacks",
+            "estado": "FT",
+            "slug_busqueda": "colorado rockies arizona diamondbacks"
+        },
+        {
+            "id": 178683,
+            "hora_peru": "15:05",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Washington Nationals",
+            "visitante": "Baltimore Orioles",
+            "estado": "FT",
+            "slug_busqueda": "washington nationals baltimore orioles"
+        },
+        {
+            "id": 178687,
+            "hora_peru": "15:05",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Pittsburgh Pirates",
+            "visitante": "Philadelphia Phillies",
+            "estado": "FT",
+            "slug_busqueda": "pittsburgh pirates philadelphia phillies"
+        },
+        {
+            "id": 178684,
+            "hora_peru": "15:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Tampa Bay Rays",
+            "visitante": "Miami Marlins",
+            "estado": "FT",
+            "slug_busqueda": "tampa bay rays miami marlins"
+        },
+        {
+            "id": 185153,
+            "hora_peru": "16:00",
+            "pais": "Venezuela",
+            "liga": "LMBP",
+            "local": "Caciques de Distrito",
+            "visitante": "Delfines de La Guaira",
+            "estado": "FT",
+            "slug_busqueda": "caciques de distrito delfines de la guaira"
+        },
+        {
+            "id": 185155,
+            "hora_peru": "16:00",
+            "pais": "Venezuela",
+            "liga": "LMBP",
+            "local": "Centauros de La Guaira",
+            "visitante": "Guerreros de Lara",
+            "estado": "FT",
+            "slug_busqueda": "centauros de la guaira guerreros de lara"
+        },
+        {
+            "id": 185156,
+            "hora_peru": "16:00",
+            "pais": "Venezuela",
+            "liga": "LMBP",
+            "local": "Samanes de Aragua",
+            "visitante": "Lideres de Miranda",
+            "estado": "FT",
+            "slug_busqueda": "samanes de aragua lideres de miranda"
+        },
+        {
+            "id": 182453,
+            "hora_peru": "17:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Diablos Rojos",
+            "visitante": "Quintana Roo",
+            "estado": "FT",
+            "slug_busqueda": "diablos rojos quintana roo"
+        },
+        {
+            "id": 176435,
+            "hora_peru": "17:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Scranton/WB",
+            "visitante": "Syracuse Mets",
+            "estado": "FT",
+            "slug_busqueda": "scranton/wb syracuse mets"
+        },
+        {
+            "id": 176441,
+            "hora_peru": "17:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Gwinnett Stripers",
+            "visitante": "Durham Bulls",
+            "estado": "FT",
+            "slug_busqueda": "gwinnett stripers durham bulls"
+        },
+        {
+            "id": 176442,
+            "hora_peru": "17:05",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Charlotte Knights",
+            "visitante": "Norfolk Tides",
+            "estado": "FT",
+            "slug_busqueda": "charlotte knights norfolk tides"
+        },
+        {
+            "id": 178693,
+            "hora_peru": "17:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Cleveland Guardians",
+            "visitante": "Cincinnati Reds",
+            "estado": "FT",
+            "slug_busqueda": "cleveland guardians cincinnati reds"
+        },
+        {
+            "id": 176436,
+            "hora_peru": "17:45",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Rochester Red Wings",
+            "visitante": "Lehigh Valley IronPigs",
+            "estado": "FT",
+            "slug_busqueda": "rochester red wings lehigh valley ironpigs"
+        },
+        {
+            "id": 182450,
+            "hora_peru": "18:00",
+            "pais": "Mexico",
+            "liga": "LMB",
+            "local": "Monterrey",
+            "visitante": "Laguna",
+            "estado": "FT",
+            "slug_busqueda": "monterrey laguna"
+        },
+        {
+            "id": 175496,
+            "hora_peru": "18:05",
+            "pais": "USA",
+            "liga": "PCL",
+            "local": "Reno Aces",
+            "visitante": "Las Vegas Aviators",
+            "estado": "FT",
+            "slug_busqueda": "reno aces las vegas aviators"
+        },
+        {
+            "id": 178682,
+            "hora_peru": "18:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Minnesota Twins",
+            "visitante": "Milwaukee Brewers",
+            "estado": "FT",
+            "slug_busqueda": "minnesota twins milwaukee brewers"
+        },
+        {
+            "id": 178690,
+            "hora_peru": "18:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Houston Astros",
+            "visitante": "Texas Rangers",
+            "estado": "FT",
+            "slug_busqueda": "houston astros texas rangers"
+        },
+        {
+            "id": 178694,
+            "hora_peru": "18:10",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Chicago White Sox",
+            "visitante": "Chicago Cubs",
+            "estado": "FT",
+            "slug_busqueda": "chicago white sox chicago cubs"
+        },
+        {
+            "id": 176440,
+            "hora_peru": "18:15",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Louisville Bats",
+            "visitante": "Indianapolis Indians",
+            "estado": "POST",
+            "slug_busqueda": "louisville bats indianapolis indians"
+        },
+        {
+            "id": 178686,
+            "hora_peru": "18:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Seattle Mariners",
+            "visitante": "San Diego Padres",
+            "estado": "FT",
+            "slug_busqueda": "seattle mariners san diego padres"
+        },
+        {
+            "id": 178688,
+            "hora_peru": "18:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "New York Mets",
+            "visitante": "New York Yankees",
+            "estado": "FT",
+            "slug_busqueda": "new york mets new york yankees"
+        },
+        {
+            "id": 178695,
+            "hora_peru": "18:15",
+            "pais": "USA",
+            "liga": "MLB",
+            "local": "Atlanta Braves",
+            "visitante": "Boston Red Sox",
+            "estado": "FT",
+            "slug_busqueda": "atlanta braves boston red sox"
+        },
+        {
+            "id": 176438,
+            "hora_peru": "18:35",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Nashville Sounds",
+            "visitante": "Iowa Cubs",
+            "estado": "FT",
+            "slug_busqueda": "nashville sounds iowa cubs"
+        },
+        {
+            "id": 176439,
+            "hora_peru": "18:35",
+            "pais": "USA",
+            "liga": "IL",
+            "local": "Memphis Redbirds",
+            "visitante": "Jacksonville Jumbo Shrimp",
+            "estado": "FT",
+            "slug_busqueda": "memphis redbirds jacksonville jumbo shrimp"
+        }
+    ]
+}

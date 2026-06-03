@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-716647",
+  "status": "ERROR",
+  "error": "Evento expiró del radar en vivo durante la ejecución.",
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-716647",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.44,
+    "tiempo": "1 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Philippov, Evgeny - Binda, Alexandr",
+      "liga": "ITF Men Kutaisi - R16",
+      "search_keyword": "Philippov",
+      "mercado": "AH1(0.5)",
+      "cuota": 3.04,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Evgeny Philippov - Alexandr Binda",
+      "liga": "ITF. ITF 25. Kutaisi. Hard. Georgia",
+      "search_keyword": "Philippov",
+      "mercado": "AH2(-0.5)",
+      "cuota": 1.5,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778746051284,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778746051284,
+    "inicio_analisis": 1778746051483.2246,
+    "fin_analisis": 1778746054989.907,
+    "duracion_ms": 3506
+  }
+}

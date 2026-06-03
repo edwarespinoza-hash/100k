@@ -1,0 +1,38 @@
+{
+  "id_oportunidad": "PI-TI-549099",
+  "status": "COINCIDIO",
+  "error": null,
+  "oportunidad": {
+    "id_oportunidad": "PI-TI-549099",
+    "canal": "live",
+    "deporte": "Tennis",
+    "profit_esperado": 0.64,
+    "tiempo": "4 sec",
+    "leg_1": {
+      "bookie": "pinnacle",
+      "evento": "Colmegna, Martina - Sevcikova, Linda",
+      "liga": "ITF Women Klagenfurt - QF",
+      "search_keyword": "Colmegna",
+      "mercado": "AH1(-2.5)",
+      "cuota": 1.45,
+      "direccion_cuota": "down"
+    },
+    "leg_2": {
+      "bookie": "tinbet",
+      "evento": "Martina Colmegna - Linda Sevcikova",
+      "liga": "ITF. ITF 15. Women. Klagenfurt. Clay. Austria",
+      "search_keyword": "Colmegna",
+      "mercado": "AH2(2.5)",
+      "cuota": 3.3,
+      "direccion_cuota": "up"
+    },
+    "click_ts": 1778746180246,
+    "auto_enqueued": true
+  },
+  "timestamps": {
+    "encolado": 1778746180246,
+    "inicio_analisis": 1778746180344.7502,
+    "fin_analisis": 1778746188373.7812,
+    "duracion_ms": 8029
+  }
+}

@@ -19,6 +19,9 @@ import time
 from pathlib import Path
 from typing import Optional
 
+# ── MARCADOR_DE_LOGS: Cambia esto a True para ver todos los logs en el terminal ──
+SHOW_DEBUG_LOGS = False
+
 # ── Ficheros ─────────────────────────────────────────────────────────────────
 INPUT_FILE  = Path("raw_frames.jsonl")
 OUTPUT_FILE = Path("normalized_events.jsonl")
@@ -174,7 +177,8 @@ def normalize(raw_frame: dict) -> Optional[list[dict]]:
 
 # ── Main: tail en tiempo real ─────────────────────────────────────────────────
 def tail_and_normalize():
-    print(f"[SYSTEM] Normalizador activo. Leyendo {INPUT_FILE} ...")
+    if SHOW_DEBUG_LOGS:
+        print(f"[SYSTEM] Normalizador activo. Leyendo {INPUT_FILE} ...")
     OUTPUT_FILE.write_text("")   # Limpiar salida anterior
 
     while not INPUT_FILE.exists():
@@ -203,14 +207,15 @@ def tail_and_normalize():
                         out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
                         profit_str = f"{record['profit']:+.2f}%"
                         tag = "[+]" if record["profit"] > 0 else "[*]"
-                        print(
-                            f"{tag} [{record['tipo'].upper()}] "
-                            f"{record['evento'][:40]:<40} | "
-                            f"1:{record['casa_1']} "
-                            f"{'X:'+str(record['casa_x'])+' ' if record['casa_x'] else ''}"
-                            f"2:{record['casa_2']} | "
-                            f"Profit: {profit_str}"
-                        )
+                        if SHOW_DEBUG_LOGS:
+                            print(
+                                f"{tag} [{record['tipo'].upper()}] "
+                                f"{record['evento'][:40]:<40} | "
+                                f"1:{record['casa_1']} "
+                                f"{'X:'+str(record['casa_x'])+' ' if record['casa_x'] else ''}"
+                                f"2:{record['casa_2']} | "
+                                f"Profit: {profit_str}"
+                            )
 
 
 if __name__ == "__main__":

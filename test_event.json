@@ -1,18 +1,18 @@
 {
   "canal": "live",
-  "deporte": "Tennis",
+  "deporte": "Soccer",
   "leg_1": {
     "bookie": "pinnacle",
-    "evento": "Barbora Palicova vs Kristina Liutova",
-    "search_keyword": "Palicova",
-    "mercado": "Team(2) Win",
-    "cuota": 2.490
+    "evento": "Ludogorets Razgrad vs Levski Sofia",
+    "search_keyword": "Ludogorets",
+    "mercado": "TO(1.5) for Team 1",
+    "cuota": 2.250
   },
   "leg_2": {
     "bookie": "tinbet",
-    "evento": "Barbora Palicova vs Kristina Liutova",
-    "search_keyword": "Palicova",
-    "mercado": "Team(1) Win",
-    "cuota": 1.456
+    "evento": "Ludogorets Razgrad vs Levski Sofia",
+    "search_keyword": "Ludogorets",
+    "mercado": "TU(1.5) for Team 1",
+    "cuota": 1.960
   }
 }

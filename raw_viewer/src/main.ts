@@ -289,8 +289,17 @@ function reconcileSection(id: SectionId) {
     const k = st.slotKeys[i]
     if (k !== null && visible.has(k)) {
       const newItem = visible.get(k)!
-      st.itemMap.set(k, newItem)
-      setSlotCard(id, i, newItem)
+      const oldItem = st.itemMap.get(k)
+      
+      if (!oldItem || JSON.stringify(oldItem) !== JSON.stringify(newItem)) {
+        st.itemMap.set(k, newItem)
+        const el = document.getElementById(`${id}-slot-${i}`)
+        if (el && el.querySelector('.sb-card')) {
+          updateCard(el.querySelector('.sb-card') as HTMLElement, newItem)
+        } else {
+          setSlotCard(id, i, newItem)
+        }
+      }
     }
   }
 
@@ -386,6 +395,7 @@ function buildCard(item: Item, isReserved: boolean = false): HTMLElement {
       <span class="sb-profit ${h.percent_color === 'grey' ? 'grey' : ''}">${h.percent}</span>
       <span class="sb-sport">${h.sportName}</span>
       ${h.middle_value ? `<span class="sb-mid">${h.middle_value}</span>` : ''}
+      <span class="sb-code" style="font-size:0.7rem; color:#a855f7; margin-left:4px; font-weight:600; font-family:monospace;" title="Código Único de Oportunidad">${item.id_oportunidad || ''}</span>
       <span class="sb-time">⏱ ${h.time || '—'}</span>
       <button class="btn-start" title="Iniciar análisis en Pinnacle" style="margin-left: auto; background: #059669; color: white; border: none; border-radius: 4px; padding: 2px 8px; font-size: 0.7rem; font-weight: 600; cursor: pointer;">Iniciar</button>
       <button class="btn-remove" title="Quitar de análisis">Eliminar</button>
@@ -417,6 +427,7 @@ function buildCard(item: Item, isReserved: boolean = false): HTMLElement {
       <span class="sb-profit ${h.percent_color === 'grey' ? 'grey' : ''}">${h.percent}</span>
       <span class="sb-sport">${h.sportName}</span>
       ${h.middle_value ? `<span class="sb-mid">${h.middle_value}</span>` : ''}
+      <span class="sb-code" style="font-size:0.7rem; color:#a855f7; margin-left:4px; font-weight:600; font-family:monospace;" title="Código Único de Oportunidad">${item.id_oportunidad || ''}</span>
       <span class="sb-time">⏱ ${h.time || '—'}</span>
       <button class="btn-analyze" title="Fijar en sección de análisis">Analizar</button>
     `
@@ -468,6 +479,50 @@ function buildCard(item: Item, isReserved: boolean = false): HTMLElement {
     card.appendChild(row)
   }
   return card
+}
+
+function updateCard(card: HTMLElement, item: Item) {
+  const h = item.header;
+  const profitEl = card.querySelector('.sb-profit');
+  if (profitEl && profitEl.textContent !== h.percent) {
+    profitEl.textContent = h.percent;
+    profitEl.className = `sb-profit ${h.percent_color === 'grey' ? 'grey' : ''}`;
+  }
+  const midEl = card.querySelector('.sb-mid');
+  if (midEl && h.middle_value) {
+    if (midEl.textContent !== h.middle_value) midEl.textContent = h.middle_value;
+  }
+  const timeEl = card.querySelector('.sb-time');
+  if (timeEl && timeEl.textContent !== `⏱ ${h.time || '—'}`) {
+    timeEl.textContent = `⏱ ${h.time || '—'}`;
+  }
+
+  const sections = card.querySelectorAll('.sb-section');
+  for (let i = 0; i < sections.length; i++) {
+    const sec = item.sections[i];
+    if (!sec) continue;
+    const row = sections[i];
+    
+    const oddsEl = row.querySelector('.odds-val');
+    if (oddsEl && oddsEl.textContent !== String(sec.odds)) {
+      oddsEl.textContent = String(sec.odds);
+    }
+    
+    const up = sec.arrowClass?.includes('up');
+    const down = sec.arrowClass?.includes('down');
+    let arrHtml = up ? '<span class="arr up">&#x25B2;</span>' : down ? '<span class="arr down">&#x25BC;</span>' : '';
+    const oddsBox = row.querySelector('.odds-box');
+    if (oddsBox) {
+        const existingArr = oddsBox.querySelector('.arr');
+        if (!existingArr && arrHtml) {
+            oddsBox.insertAdjacentHTML('beforeend', arrHtml);
+        } else if (existingArr && !arrHtml) {
+            existingArr.remove();
+        } else if (existingArr && arrHtml && existingArr.outerHTML !== arrHtml) {
+            existingArr.outerHTML = arrHtml;
+        }
+    }
+  }
 }
 
 // ── Ingest snapshot ───────────────────────────────────────────────────
